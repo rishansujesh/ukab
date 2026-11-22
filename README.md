@@ -1,63 +1,104 @@
-# UKAB Scaffold
+# UKAB
 
-UKAB (UFC-Kalshi Algorithmic Bettor) is a local end-to-end system that ingests UFC data, builds leakage-safe pre-fight fighter snapshots, estimates calibrated win probabilities with uncertainty, compares those probabilities against Kalshi market prices for edge after costs, and supports human-approved, risk-controlled execution with full logging.
+UKAB (UFC-Kalshi Algorithmic Bettor) is a local backend for UFC data ingestion and modeling.
+Current repo scope covers:
 
-## Python Version
+- FastAPI service (`/health`, `/db/health`)
+- Postgres + Alembic schema management
+- Raw UFCStats fetch + parsing flow for events and event detail pages
 
-This scaffold is pinned to Python **3.12**.
+## Requirements
 
-## Project Layout
+- Python `3.12`
+- `uv`
+- Docker + Docker Compose
 
-```text
-ukab/
-  app/
-    __init__.py
-    core/
-      __init__.py
-  tests/
-    __init__.py
-    test_smoke.py
-```
+## Setup
 
-## Setup (uv)
+1. Install dependencies:
 
 ```bash
-# from the repository root
 uv sync --python 3.12
 ```
 
-## Development Commands
+2. Create your env file:c
 
 ```bash
-# format
-uv run ruff format ukab
-
-# lint
-uv run ruff check ukab
-
-# type check
-uv run mypy ukab
-
-# tests
-uv run pytest
+cp .env.example .env
 ```
 
-## Run API
+3. Start Postgres (mapped to host `5433`):
+
+```bash
+docker compose up -d postgres
+```
+
+or:
+
+```bash
+make db-up
+```
+
+4. Run migrations:
+
+```bash
+uv run alembic upgrade head
+```
+
+or:
+
+```bash
+make db-upgrade
+```
+
+## Run The API
 
 ```bash
 uv run uvicorn ukab.app.main:app --reload --port 8000
 ```
 
-## Test (quiet)
+Health checks:
+
+- `GET http://127.0.0.1:8000/health`
+- `GET http://127.0.0.1:8000/db/health`
+
+## UFCStats Ingestion Commands
+
+Fetch and store the UFCStats completed-events index page:
 
 ```bash
-uv run pytest -q
+uv run python -m ukab.app.cli.fetch_raw --url "http://ufcstats.com/statistics/events/completed?page=all"
 ```
 
-Note: local Docker Postgres is mapped to host port `5433`; set that in your `.env` `DATABASE_URL`.
+List parsed event URLs from latest stored completed-events page:
 
-## LibreSpeed Deployment
+```bash
+uv run python -m ukab.app.cli.list_events
+```
 
-LibreSpeed is hosted separately on a GCP VM in backend mode, not inside this main app runtime.
-The React frontend will call that VM for speed tests, while Flask remains the system of record for submissions.
-Deployment files are in `deployment/librespeed/`.
+Fetch and store raw event detail pages (default source: latest completed-events index):
+
+```bash
+uv run python -m ukab.app.cli.fetch_events --limit 5
+```
+
+## Useful Database Commands
+
+```bash
+make db-up
+make db-logs
+make db-current
+make db-history
+make db-downgrade
+make db-down
+```
+
+## Dev/Test Commands
+
+```bash
+uv run ruff format ukab
+uv run ruff check ukab
+uv run mypy ukab
+uv run pytest
+uv run pytest -q
+```
