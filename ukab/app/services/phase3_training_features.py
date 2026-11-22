@@ -20,12 +20,21 @@ def _to_float(value: object) -> float:
     return 0.0
 
 
-def _diff(a: object, b: object) -> float:
-    return round(_to_float(a) - _to_float(b), 6)
+def _diff(a: object, b: object) -> float | None:
+    if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
+        return None
+    return round(float(a) - float(b), 6)
 
 
 def _round(value: float) -> float:
     return round(value, 6)
+
+
+def _reach_stance_interaction(a: dict[str, Any], b: dict[str, Any]) -> float | None:
+    reach = _diff(a["reach_cm"], b["reach_cm"])
+    if reach is None or not a["stance"] or not b["stance"]:
+        return None
+    return _round(reach * _is_open_stance(a["stance"], b["stance"]))
 
 
 def _is_open_stance(a: object, b: object) -> float:
@@ -48,13 +57,13 @@ def _get_snapshot(connection: Connection, bout_id: int, fighter_id: int) -> dict
                 FighterSnapshot.stance,
                 FighterSnapshot.current_win_streak,
                 FighterSnapshot.current_loss_streak,
-            FighterSnapshot.sig_str_landed_per_min,
-            FighterSnapshot.sig_str_absorbed_per_min,
-            FighterSnapshot.sig_str_differential_per_min,
-            FighterSnapshot.sig_str_accuracy_pct,
-            FighterSnapshot.sig_str_defense_proxy_pct,
-            FighterSnapshot.kd_for_per_15,
-            FighterSnapshot.kd_against_per_15,
+                FighterSnapshot.sig_str_landed_per_min,
+                FighterSnapshot.sig_str_absorbed_per_min,
+                FighterSnapshot.sig_str_differential_per_min,
+                FighterSnapshot.sig_str_accuracy_pct,
+                FighterSnapshot.sig_str_defense_proxy_pct,
+                FighterSnapshot.kd_for_per_15,
+                FighterSnapshot.kd_against_per_15,
                 FighterSnapshot.td_landed_per_15,
                 FighterSnapshot.td_accuracy_pct,
                 FighterSnapshot.td_absorbed_per_15,
@@ -210,10 +219,7 @@ def build_training_features() -> dict[str, int]:
                         _to_float(snap_b["sig_str_landed_per_min"])
                         * _to_float(snap_a["sig_str_defense_proxy_pct"])
                     ),
-                    "reach_diff_x_stance_open_flag": _round(
-                        _diff(snap_a["reach_cm"], snap_b["reach_cm"])
-                        * _is_open_stance(snap_a["stance"], snap_b["stance"])
-                    ),
+                    "reach_diff_x_stance_open_flag": _reach_stance_interaction(snap_a, snap_b),
                     "either_low_sample_flag": bool(a_low or b_low),
                     "both_low_sample_flag": bool(a_low and b_low),
                     "fighter_a_debut_flag": bool(int(snap_a["prior_bouts_count"]) == 0),

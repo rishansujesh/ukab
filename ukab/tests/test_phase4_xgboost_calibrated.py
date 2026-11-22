@@ -157,6 +157,7 @@ def test_xgboost_calibrated_smoke_isotonic_and_sigmoid(
         assert Path(result["metrics_path"]).exists()
         assert Path(result["base_model_path"]).exists()
         assert Path(result["calibrator_path"]).exists()
+        assert (out_dir / "imputer.joblib").exists()
         assert Path(result["predictions_examples_path"]).exists()
         assert Path(result["predictions_bout_level_path"]).exists()
         assert Path(result["report_path"]).exists()

@@ -402,6 +402,7 @@ def train_xgboost_calibrated(options: XGBoostCalibratedTrainOptions) -> dict[str
 
     model.save_model(base_model_path)
     joblib.dump(calibrator, calibrator_path)
+    joblib.dump(imputer, out / "imputer.joblib")
     _write_json(feature_columns_path, {"feature_columns": dataset.feature_columns})
     _write_example_predictions(examples_path, test_examples, raw_test_prob, cal_test_prob)
     _write_bout_predictions(bout_path, bout_rows)

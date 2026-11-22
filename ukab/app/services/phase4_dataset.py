@@ -20,6 +20,7 @@ from sqlalchemy.orm import aliased
 from ukab.app.core.sa_db import get_engine
 from ukab.app.models.bout import Bout
 from ukab.app.models.bout_training_feature import BoutTrainingFeature
+from ukab.app.models.event import Event
 from ukab.app.models.fighter import Fighter
 
 EXCLUDED_FEATURE_COLUMNS = {
@@ -45,6 +46,13 @@ SWAP_KEYS = [
 class PreparedDataset:
     rows: list[dict[str, Any]]
     feature_columns: list[str]
+
+
+FEATURE_SCHEMA_VERSION = "phase4-v2-directional-reach"
+
+
+def _is_directional_feature(name: str) -> bool:
+    return name.endswith("_diff") or name == "reach_diff_x_stance_open_flag"
 
 
 def _normalize_name(value: str) -> str:
@@ -86,7 +94,7 @@ def _neutralize_row(canonical_row: dict[str, Any], cols: list[str]) -> dict[str,
             row[right] = canonical_row.get(left)
         for key in cols:
             value = canonical_row.get(key)
-            if key.endswith("_diff") and isinstance(value, (int, float)):
+            if _is_directional_feature(key) and isinstance(value, (int, float)):
                 row[key] = -float(value)
         row["model_fighter_a_id"] = b_id
         row["model_fighter_b_id"] = a_id
@@ -117,9 +125,33 @@ def load_dataset(start_date: date, end_date: date | None) -> PreparedDataset:
         select(*selected)
         .select_from(BoutTrainingFeature)
         .join(Bout, Bout.id == BoutTrainingFeature.bout_id)
+        .join(Event, Event.id == Bout.event_id)
         .join(fighter_a, fighter_a.id == BoutTrainingFeature.fighter_a_id)
         .join(fighter_b, fighter_b.id == BoutTrainingFeature.fighter_b_id)
         .where(BoutTrainingFeature.event_date >= start_date)
+        .where(BoutTrainingFeature.event_date == Event.event_date)
+        .where(
+            (
+                (BoutTrainingFeature.fighter_a_id == Bout.fighter_a_id)
+                & (BoutTrainingFeature.fighter_b_id == Bout.fighter_b_id)
+            )
+            | (
+                (BoutTrainingFeature.fighter_a_id == Bout.fighter_b_id)
+                & (BoutTrainingFeature.fighter_b_id == Bout.fighter_a_id)
+            )
+        )
+        .where(Bout.round_ended.is_not(None))
+        .where(Bout.time_ended_seconds.is_not(None))
+        .where(
+            (
+                (Bout.winner_fighter_id == BoutTrainingFeature.fighter_a_id)
+                & (BoutTrainingFeature.label_fighter_a_win == 1)
+            )
+            | (
+                (Bout.winner_fighter_id == BoutTrainingFeature.fighter_b_id)
+                & (BoutTrainingFeature.label_fighter_a_win == 0)
+            )
+        )
         .where(BoutTrainingFeature.label_fighter_a_win.is_not(None))
         .where(BoutTrainingFeature.bout_id.is_not(None))
         .where(BoutTrainingFeature.fighter_a_id.is_not(None))
@@ -135,37 +167,49 @@ def load_dataset(start_date: date, end_date: date | None) -> PreparedDataset:
     return PreparedDataset(rows=neutral_rows, feature_columns=cols)
 
 
+def validate_rows(rows: list[dict[str, Any]]) -> None:
+    if not rows:
+        raise ValueError("No modeling rows.")
+    ids = [int(r["bout_id"]) for r in rows]
+    if len(set(ids)) != len(ids):
+        raise ValueError("Duplicate bout IDs in modeling dataset.")
+    if any(r["label_model_fighter_a_win"] not in (0, 1) for r in rows):
+        raise ValueError("Winner labels must be binary.")
+    if any(a["event_date"] > b["event_date"] for a, b in zip(rows, rows[1:])):
+        raise ValueError("Modeling rows must be sorted chronologically.")
+
+
+def _date_boundaries(rows: list[dict[str, Any]]) -> list[int]:
+    validate_rows(rows)
+    return [i for i in range(1, len(rows)) if rows[i - 1]["event_date"] < rows[i]["event_date"]]
+
+
 def split_rows(
     rows: list[dict[str, Any]], test_size: float
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
-    if len(rows) < 2:
-        raise ValueError("Need at least 2 original neutral bout rows for train/test split.")
-    split_idx = int(round(len(rows) * (1.0 - test_size)))
-    split_idx = max(1, min(split_idx, len(rows) - 1))
-    return rows[:split_idx], rows[split_idx:]
+    if not 0 < test_size < 1:
+        raise ValueError("test_size must be between zero and one.")
+    boundaries = _date_boundaries(rows)
+    if not boundaries:
+        raise ValueError("Need at least two distinct event dates.")
+    cut = min(boundaries, key=lambda i: abs(i - len(rows) * (1 - test_size)))
+    return rows[:cut], rows[cut:]
 
 
 def split_rows_train_cal_test(
     rows: list[dict[str, Any]], train_frac: float, calibration_frac: float
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
-    if len(rows) < 3:
-        raise ValueError("Need at least 3 original neutral bout rows for train/calibration/test.")
-    if train_frac <= 0.0 or calibration_frac <= 0.0:
-        raise ValueError("train_frac and calibration_frac must be > 0.")
-    if train_frac + calibration_frac >= 1.0:
-        raise ValueError("train_frac + calibration_frac must be < 1.0.")
-
-    n_rows = len(rows)
-    train_end = int(round(n_rows * train_frac))
-    cal_end = int(round(n_rows * (train_frac + calibration_frac)))
-
-    train_end = max(1, min(train_end, n_rows - 2))
-    cal_end = max(train_end + 1, min(cal_end, n_rows - 1))
-
-    train_rows = rows[:train_end]
-    calibration_rows = rows[train_end:cal_end]
-    test_rows = rows[cal_end:]
-    return train_rows, calibration_rows, test_rows
+    if train_frac <= 0 or calibration_frac <= 0 or train_frac + calibration_frac >= 1:
+        raise ValueError("Positive train/calibration fractions must sum to less than one.")
+    boundaries = _date_boundaries(rows)
+    if len(boundaries) < 2:
+        raise ValueError("Need at least three distinct event dates.")
+    train_end = min(boundaries[:-1], key=lambda i: abs(i - len(rows) * train_frac))
+    cal_end = min(
+        (i for i in boundaries if i > train_end),
+        key=lambda i: abs(i - len(rows) * (train_frac + calibration_frac)),
+    )
+    return rows[:train_end], rows[train_end:cal_end], rows[cal_end:]
 
 
 def mirror_row(row: dict[str, Any]) -> dict[str, Any]:
@@ -176,7 +220,7 @@ def mirror_row(row: dict[str, Any]) -> dict[str, Any]:
         mirrored[left] = row.get(right)
         mirrored[right] = row.get(left)
     for key, value in row.items():
-        if key.endswith("_diff") and isinstance(value, (int, float)):
+        if _is_directional_feature(key) and isinstance(value, (int, float)):
             mirrored[key] = -float(value)
     return mirrored
 

@@ -144,8 +144,8 @@ def _fighter_id_for_row(
     fighter_name = fighter_name_obj if isinstance(fighter_name_obj, str) else ""
     if fighter_name and fighter_name in fighter_name_to_id:
         return fighter_name_to_id[fighter_name]
-    if fallback_index < len(fallback_fighter_ids):
-        return fallback_fighter_ids[fallback_index]
+    # Never silently assign unknown names by position or round parity. Those
+    # guesses can attach both fighters' statistics to the same identity.
     raise RuntimeError(f"Could not map fighter for parsed row: {row}")
 
 
