@@ -1,0 +1,22 @@
+warning: `VIRTUAL_ENV=.bootstrap` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+FETCH_FIGHT_FAILURE url=http://ufcstats.com/fight-details/7200343d2e957cf3 error=Request failed for http://ufcstats.com/fight-details/7200343d2e957cf3: timed out
+FETCH_FIGHTER_FAILURE url=http://ufcstats.com/fighter-details/e5549c82bfb5582d error=Request failed for http://ufcstats.com/fighter-details/e5549c82bfb5582d: timed out
+BACKFILL_UFCSTATS_HISTORY_DONE
+completed_event_urls_seen=771
+event_urls_selected=771
+event_pages_fetched=522
+event_pages_already_stored=249
+events_persisted=771
+bouts_created=8339
+bouts_updated=324
+fight_pages_fetched=8338
+fight_pages_already_stored=324
+fight_stats_persisted=8634
+fight_results_persisted_or_seen=8338
+fighter_pages_fetched=2531
+fighter_pages_already_stored=154
+fighter_details_parsed=2685
+eligible_bouts=7596
+fighter_snapshots=15192
+training_feature_rows=7596
+failures=2

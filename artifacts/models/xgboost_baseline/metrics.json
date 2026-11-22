@@ -1,0 +1,177 @@
+{
+  "modeling_window": {
+    "start_date": "2013-01-01",
+    "end_date": null
+  },
+  "xgboost_params": {
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "n_estimators": 300,
+    "learning_rate": 0.03,
+    "max_depth": 3,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "pairwise_mirroring_enabled": true,
+  "neutral_orientation_enabled": true,
+  "neutral_orientation_rule": "alphabetical_full_name",
+  "rows": {
+    "original_modeling_rows": 5468,
+    "train_bouts": 4374,
+    "test_bouts": 1094,
+    "train_examples_after_mirroring": 8748,
+    "test_examples_after_mirroring": 2188
+  },
+  "date_ranges": {
+    "train_date_min": "2013-01-19",
+    "train_date_max": "2023-09-09",
+    "test_date_min": "2023-09-09",
+    "test_date_max": "2026-04-25"
+  },
+  "train_metrics_examples": {
+    "accuracy": 0.7167352537722909,
+    "log_loss": 0.5677563797054473,
+    "brier_score": 0.19248071312904358,
+    "roc_auc": 0.8038118164679722,
+    "majority_baseline_accuracy": 0.5,
+    "positive_class_rate": 0.5,
+    "confusion_matrix": [
+      [
+        3125,
+        1249
+      ],
+      [
+        1229,
+        3145
+      ]
+    ],
+    "probability_quantiles": {
+      "min": 0.022559205070137978,
+      "p10": 0.3020974099636078,
+      "p25": 0.3954164981842041,
+      "p50": 0.5012795925140381,
+      "p75": 0.6036705374717712,
+      "p90": 0.6951934099197388,
+      "max": 0.9708095192909241
+    }
+  },
+  "test_metrics_examples": {
+    "accuracy": 0.6919561243144424,
+    "log_loss": 0.5916646886240249,
+    "brier_score": 0.20188097655773163,
+    "roc_auc": 0.7799439522206886,
+    "majority_baseline_accuracy": 0.5,
+    "positive_class_rate": 0.5,
+    "confusion_matrix": [
+      [
+        755,
+        339
+      ],
+      [
+        335,
+        759
+      ]
+    ],
+    "probability_quantiles": {
+      "min": 0.10944002866744995,
+      "p10": 0.3167036771774292,
+      "p25": 0.39659225940704346,
+      "p50": 0.5008240938186646,
+      "p75": 0.6045653223991394,
+      "p90": 0.6788419485092163,
+      "max": 0.8644469380378723
+    }
+  },
+  "test_metrics_bout_level": {
+    "bout_level_test_accuracy": 0.6864716636197441,
+    "bout_level_test_log_loss": 0.5914245743522897,
+    "bout_level_test_brier": 0.20174234496939958,
+    "bout_level_test_auc": 0.7798445242960145,
+    "bout_level_neutral_majority_baseline_accuracy": 0.5310786106032908,
+    "neutral_label_positive_rate_test": 0.4689213893967093,
+    "bout_level_canonical_winner_biased_majority_baseline_accuracy_diagnostic": 0.9890310786106032
+  },
+  "label_balance_diagnostics": {
+    "canonical_label_positive_rate_train_original_bouts": 1.0,
+    "canonical_label_positive_rate_test_original_bouts": 0.9890310786106032,
+    "neutral_label_positive_rate_train_original_bouts": 0.5034293552812071,
+    "neutral_label_positive_rate_test_original_bouts": 0.4689213893967093,
+    "mirrored_train_positive_rate": 0.5,
+    "mirrored_test_positive_rate": 0.5
+  },
+  "features_used": 38,
+  "top_feature_importances": [
+    {
+      "feature": "reach_diff_x_stance_open_flag",
+      "importance": 0.18709303438663483
+    },
+    {
+      "feature": "reach_cm_diff",
+      "importance": 0.08074014633893967
+    },
+    {
+      "feature": "striking_composite_v1_diff",
+      "importance": 0.054072700440883636
+    },
+    {
+      "feature": "age_diff",
+      "importance": 0.05350257456302643
+    },
+    {
+      "feature": "sig_str_differential_per_min_diff",
+      "importance": 0.05149776116013527
+    },
+    {
+      "feature": "win_streak_diff",
+      "importance": 0.03467831760644913
+    },
+    {
+      "feature": "td_landed_per_15_diff",
+      "importance": 0.02623303234577179
+    },
+    {
+      "feature": "kd_against_per_15_diff",
+      "importance": 0.024813484400510788
+    },
+    {
+      "feature": "total_rounds_fought_diff",
+      "importance": 0.02324414998292923
+    },
+    {
+      "feature": "fighter_b_prior_ufc_minutes",
+      "importance": 0.022482849657535553
+    },
+    {
+      "feature": "fighter_a_prior_ufc_minutes",
+      "importance": 0.02240445278584957
+    },
+    {
+      "feature": "b_striking_x_a_striking_defense",
+      "importance": 0.021864790469408035
+    },
+    {
+      "feature": "a_td_offense_x_b_td_defense",
+      "importance": 0.02170858159661293
+    },
+    {
+      "feature": "a_striking_x_b_striking_defense",
+      "importance": 0.021083761006593704
+    },
+    {
+      "feature": "b_td_offense_x_a_td_defense",
+      "importance": 0.02001342549920082
+    }
+  ],
+  "logistic_baseline_reference": {
+    "test_log_loss": 0.648596,
+    "test_brier": 0.228621,
+    "test_auc": 0.668452,
+    "bout_level_test_log_loss": 0.648596,
+    "bout_level_test_brier": 0.228621,
+    "bout_level_test_auc": 0.628774
+  }
+}

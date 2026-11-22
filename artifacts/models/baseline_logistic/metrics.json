@@ -1,0 +1,196 @@
+{
+  "modeling_window": {
+    "start_date": "2013-01-01",
+    "end_date": null
+  },
+  "pairwise_mirroring_enabled": true,
+  "neutral_orientation_enabled": true,
+  "neutral_orientation_rule": "alphabetical_full_name",
+  "rows": {
+    "original_modeling_rows": 5468,
+    "train_bouts": 4374,
+    "test_bouts": 1094,
+    "train_examples_after_mirroring": 8748,
+    "test_examples_after_mirroring": 2188
+  },
+  "date_ranges": {
+    "train_date_min": "2013-01-19",
+    "train_date_max": "2023-09-09",
+    "test_date_min": "2023-09-09",
+    "test_date_max": "2026-04-25"
+  },
+  "train_metrics_examples": {
+    "accuracy": 0.6273433927754916,
+    "log_loss": 0.6367197852150245,
+    "brier_score": 0.22428106655180496,
+    "roc_auc": 0.6765318780029725,
+    "majority_baseline_accuracy": 0.5,
+    "positive_class_rate": 0.5,
+    "confusion_matrix": [
+      [
+        2744,
+        1630
+      ],
+      [
+        1630,
+        2744
+      ]
+    ],
+    "probability_quantiles": {
+      "min": 0.004582995133652421,
+      "p10": 0.3167858348689804,
+      "p25": 0.4073749804382153,
+      "p50": 0.500002372636018,
+      "p75": 0.5926244482482329,
+      "p90": 0.6832260860852999,
+      "max": 0.995416772808925
+    }
+  },
+  "test_metrics_examples": {
+    "accuracy": 0.6243144424131627,
+    "log_loss": 0.6486007678498354,
+    "brier_score": 0.22862395731989685,
+    "roc_auc": 0.6684173938618156,
+    "majority_baseline_accuracy": 0.5,
+    "positive_class_rate": 0.5,
+    "confusion_matrix": [
+      [
+        683,
+        411
+      ],
+      [
+        411,
+        683
+      ]
+    ],
+    "probability_quantiles": {
+      "min": 0.0651719620109106,
+      "p10": 0.34011061226755407,
+      "p25": 0.4131522525176749,
+      "p50": 0.49999683829489894,
+      "p75": 0.5868462671376361,
+      "p90": 0.659897035615804,
+      "max": 0.9348287725680062
+    }
+  },
+  "test_metrics_bout_level": {
+    "bout_level_test_accuracy": 0.6243144424131627,
+    "bout_level_test_log_loss": 0.648600767819517,
+    "bout_level_test_brier": 0.22862395730503687,
+    "bout_level_test_auc": 0.6664787806195542,
+    "bout_level_neutral_majority_baseline_accuracy": 0.5310786106032908,
+    "neutral_label_positive_rate_test": 0.4689213893967093,
+    "bout_level_canonical_winner_biased_majority_baseline_accuracy_diagnostic": 0.9890310786106032
+  },
+  "label_balance_diagnostics": {
+    "canonical_label_positive_rate_train_original_bouts": 1.0,
+    "canonical_label_positive_rate_test_original_bouts": 0.9890310786106032,
+    "neutral_label_positive_rate_train_original_bouts": 0.5034293552812071,
+    "neutral_label_positive_rate_test_original_bouts": 0.4689213893967093,
+    "mirrored_train_positive_rate": 0.5,
+    "mirrored_test_positive_rate": 0.5
+  },
+  "features_used": 38,
+  "top_coefficients": {
+    "top_positive": [
+      {
+        "feature": "total_rounds_fought_diff",
+        "coefficient": 0.6790595704500072
+      },
+      {
+        "feature": "reach_cm_diff",
+        "coefficient": 0.630334710531624
+      },
+      {
+        "feature": "striking_composite_v1_diff",
+        "coefficient": 0.5471106110959452
+      },
+      {
+        "feature": "fighter_a_debut_flag",
+        "coefficient": 0.18921678226739397
+      },
+      {
+        "feature": "win_streak_diff",
+        "coefficient": 0.1294113573459739
+      },
+      {
+        "feature": "fighter_b_prior_bouts_count",
+        "coefficient": 0.10864381300870801
+      },
+      {
+        "feature": "fighter_b_prior_ufc_minutes",
+        "coefficient": 0.09338335358708645
+      },
+      {
+        "feature": "sig_str_differential_per_min_diff",
+        "coefficient": 0.08307169853983346
+      },
+      {
+        "feature": "kd_against_per_15_diff",
+        "coefficient": 0.07174853437083044
+      },
+      {
+        "feature": "a_td_offense_x_b_td_defense",
+        "coefficient": 0.056404779165055687
+      },
+      {
+        "feature": "sub_att_per_15_diff",
+        "coefficient": 0.051647967680706945
+      },
+      {
+        "feature": "td_landed_per_15_diff",
+        "coefficient": 0.04950212827459384
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "age_diff",
+        "coefficient": -0.3815854416394144
+      },
+      {
+        "feature": "prior_bouts_count_diff",
+        "coefficient": -0.19006682489170865
+      },
+      {
+        "feature": "fighter_b_debut_flag",
+        "coefficient": -0.18922087776735208
+      },
+      {
+        "feature": "kd_for_per_15_diff",
+        "coefficient": -0.1799860436091561
+      },
+      {
+        "feature": "prior_ufc_minutes_diff",
+        "coefficient": -0.16105693052767242
+      },
+      {
+        "feature": "sig_str_accuracy_pct_diff",
+        "coefficient": -0.13734536055169233
+      },
+      {
+        "feature": "fighter_a_prior_bouts_count",
+        "coefficient": -0.1086390900097453
+      },
+      {
+        "feature": "fighter_a_prior_ufc_minutes",
+        "coefficient": -0.09337874033558405
+      },
+      {
+        "feature": "height_cm_diff",
+        "coefficient": -0.09180955626012795
+      },
+      {
+        "feature": "b_td_offense_x_a_td_defense",
+        "coefficient": -0.056402277784881695
+      },
+      {
+        "feature": "td_accuracy_pct_diff",
+        "coefficient": -0.04722802561985292
+      },
+      {
+        "feature": "sig_str_absorbed_per_min_diff",
+        "coefficient": -0.042934368058465296
+      }
+    ]
+  }
+}
