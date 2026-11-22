@@ -1,0 +1,173 @@
+{
+  "source": "artifacts/models/xgboost_calibrated",
+  "bouts": 1094,
+  "computed_calibrated_metrics": {
+    "accuracy": 0.7276051188299817,
+    "log_loss": 0.524028371086765,
+    "brier_score": 0.17693628939428266,
+    "roc_auc": 0.8098073161484702,
+    "majority_baseline_accuracy": 0.5310786106032908,
+    "positive_class_rate": 0.4689213893967093,
+    "confusion_matrix": [
+      [
+        432,
+        149
+      ],
+      [
+        149,
+        364
+      ]
+    ],
+    "probability_quantiles": {
+      "min": 0.0,
+      "p10": 0.10812752581948809,
+      "p25": 0.2854680767724246,
+      "p50": 0.4633749674733282,
+      "p75": 0.7059506875296349,
+      "p90": 0.8641013657371346,
+      "max": 1.0
+    },
+    "ece": 0.0373198244485894,
+    "mce": 0.05469267190664326,
+    "reliability_bins": [
+      {
+        "bin_index": 0,
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "count": 93,
+        "mean_predicted_probability": 0.05428185641441883,
+        "observed_win_rate": 0.053763440860215055,
+        "calibration_error_abs": 0.0005184155542037744
+      },
+      {
+        "bin_index": 1,
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "count": 119,
+        "mean_predicted_probability": 0.1385846390177265,
+        "observed_win_rate": 0.19327731092436976,
+        "calibration_error_abs": 0.05469267190664326
+      },
+      {
+        "bin_index": 2,
+        "bin_lower": 0.2,
+        "bin_upper": 0.30000000000000004,
+        "count": 107,
+        "mean_predicted_probability": 0.2592940910293468,
+        "observed_win_rate": 0.2336448598130841,
+        "calibration_error_abs": 0.025649231216262697
+      },
+      {
+        "bin_index": 3,
+        "bin_lower": 0.30000000000000004,
+        "bin_upper": 0.4,
+        "count": 101,
+        "mean_predicted_probability": 0.3476099060832395,
+        "observed_win_rate": 0.3069306930693069,
+        "calibration_error_abs": 0.04067921301393257
+      },
+      {
+        "bin_index": 4,
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "count": 161,
+        "mean_predicted_probability": 0.45019039796239163,
+        "observed_win_rate": 0.40372670807453415,
+        "calibration_error_abs": 0.046463689887857484
+      },
+      {
+        "bin_index": 5,
+        "bin_lower": 0.5,
+        "bin_upper": 0.6000000000000001,
+        "count": 163,
+        "mean_predicted_probability": 0.5392692739046134,
+        "observed_win_rate": 0.5030674846625767,
+        "calibration_error_abs": 0.036201789242036764
+      },
+      {
+        "bin_index": 6,
+        "bin_lower": 0.6000000000000001,
+        "bin_upper": 0.7000000000000001,
+        "count": 69,
+        "mean_predicted_probability": 0.6437489947988844,
+        "observed_win_rate": 0.6811594202898551,
+        "calibration_error_abs": 0.03741042549097073
+      },
+      {
+        "bin_index": 7,
+        "bin_lower": 0.7000000000000001,
+        "bin_upper": 0.8,
+        "count": 109,
+        "mean_predicted_probability": 0.7396728986307229,
+        "observed_win_rate": 0.6880733944954128,
+        "calibration_error_abs": 0.051599504135310115
+      },
+      {
+        "bin_index": 8,
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "count": 103,
+        "mean_predicted_probability": 0.8606397254852524,
+        "observed_win_rate": 0.9029126213592233,
+        "calibration_error_abs": 0.042272895873970984
+      },
+      {
+        "bin_index": 9,
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "count": 69,
+        "mean_predicted_probability": 0.9496107277429541,
+        "observed_win_rate": 0.9710144927536232,
+        "calibration_error_abs": 0.021403765010669096
+      }
+    ],
+    "bouts": 1094
+  },
+  "saved_metrics_match": {
+    "accuracy": true,
+    "log_loss": true,
+    "brier_score": true,
+    "roc_auc": true,
+    "ece": true
+  },
+  "performance_intervals_calibrated_vs_raw": {
+    "method": "paired event-date bootstrap, descriptive 95% percentile intervals",
+    "repeats": 400,
+    "seed": 812,
+    "event_dates": 110,
+    "metrics": {
+      "calibrated_brier": {
+        "estimate": 0.17693628939428266,
+        "low": 0.16700989874449193,
+        "high": 0.1864837639022222
+      },
+      "calibrated_log_loss": {
+        "estimate": 0.524028371086765,
+        "low": 0.5005546130346382,
+        "high": 0.5485913429310197
+      },
+      "calibrated_accuracy": {
+        "estimate": 0.7276051188299817,
+        "low": 0.7049006411629828,
+        "high": 0.7516041805623833
+      },
+      "calibrated_minus_raw_brier": {
+        "estimate": -0.015253588695151506,
+        "low": -0.019495676022960106,
+        "high": -0.011139385293540914
+      },
+      "calibrated_minus_raw_log_loss": {
+        "estimate": -0.046120862911510914,
+        "low": -0.05809345290007951,
+        "high": -0.033708433459905776
+      }
+    },
+    "limitation": "Event clustering does not capture all repeated-fighter dependence or uncertainty from selecting models on historical test results."
+  },
+  "same_date_train_calibration_boundary": true,
+  "same_date_calibration_test_boundary": true,
+  "imputer_saved": false,
+  "development_test_end": "2026-04-25",
+  "exact_zero_or_one_probabilities": 33,
+  "interpretation": "Recomputed metrics validate artifact arithmetic, not historical feature availability, generalization, or data-source correctness. Bootstrap comparison here is calibrated versus raw, not ensemble versus single."
+}

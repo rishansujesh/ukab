@@ -1,11 +1,15 @@
 # UKAB
 
 UKAB (UFC-Kalshi Algorithmic Bettor) is a local backend for UFC data ingestion and modeling.
-Current repo scope covers:
+Implemented scope includes UFCStats ingestion and historical backfill, PostgreSQL
+and Alembic, historical pre-fight snapshots, neutral matchup features, logistic
+and XGBoost baselines, probability calibration, ensemble disagreement, and
+chronological evaluation tooling.
 
-- FastAPI service (`/health`, `/db/health`)
-- Postgres + Alembic schema management
-- Raw UFCStats fetch + parsing flow for events and event detail pages
+See [Phase 4D workflows](docs/PHASE4D.md) and the
+[model audit](docs/MODEL_AUDIT.md) for implementation status, limitations, and the
+frozen evaluation protocol for newer fights. Full-data ensemble results are pending.
+Market integration and trading remain outside the implemented scope.
 
 ## Requirements
 
@@ -21,7 +25,7 @@ Current repo scope covers:
 uv sync --python 3.12
 ```
 
-2. Create your env file:c
+2. Create your env file:
 
 ```bash
 cp .env.example .env
