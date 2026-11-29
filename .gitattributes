@@ -1,0 +1,3 @@
+# Preserve byte-exact CSV exports used by research checksums.
+artifacts/backtests/**/*.csv -text whitespace=cr-at-eol
+artifacts/research/**/*.csv -text whitespace=cr-at-eol

@@ -1,0 +1,35 @@
+UKAB feedback-model market benchmark
+Historical forecasts: Jan 11, 2025 through Apr 25, 2026, with fighter records refreshed after settled cards. The model and probabilities were unchanged. The separate 304-fight strict holdout was not used.
+
+KALSHI: matched 277 of 571 fights, spanning 39 card dates. The earliest priced bout was May 10, 2025. For each matchup, the API supplied two YES quote series, one per fighter. Take the last common one-minute bin in the 30 minutes leading up to two hours before the earliest ESPN-listed start. Discard all later bins. Compare normalized bid/ask midpoints. Compare settlement winner to the UFC label. Of the unpriced rows, 266 lacked a unique Kalshi winner market, 26 lacked a usable synchronized two-sided quote, one lacked a unique ESPN matchup, and one quote API request remained unavailable.
+SPORTSBOOK: matched 557 of 571 fights, spanning all 56 card dates. From the Best Fight Odds archives, pair each bookmaker moneyline, de-vig the two prices, then take the median across books. The archived final displayed prices proxy for closing lines. There is no exact quote timestamp per book in the event tables. These prices were not used as simulated fills.
+
+Results                        correct  accuracy    Brier   log loss    AUC
+UKAB on Kalshi sample          181/277    65.3%     0.2228    0.6377    0.6910
+Kalshi midpoint                184/277    66.4%     0.2107    0.6084    0.7242
+75% Kalshi + 25% model         189/277    68.2%     0.2092    0.6058    0.7335
+UKAB on sportsbook sample      370/557    66.4%     0.2205    0.6319    0.6984
+Sportsbook consensus           378/557    67.9%     0.2046    0.5943    0.7443
+75% sportsbook + 25% model     381/557    68.4%     0.2038    0.5939    0.7500
+
+On the 69 Kalshi disagreements UKAB got 33 right and the market got 36. UKAB averaged 59.6% confidence on its picks there, but they won 47.8%. On the 134 sportsbook disagreements UKAB got 63 right and the market got 71. The 25% model blends provided small descriptive improvements; both paired 95% event-bootstrap log-loss intervals included no gain. The standalone sportsbook log-loss deficit (+0.0376) had a paired 95% interval of +0.0080 to +0.0687.
+
+Kalshi settlement simulation   contracts  won  after-fee ROI    +1 cent/contract  event-bootstrap 95% ROI
+Model winner every fight          277     181       +1.3%             -0.3%          -9.0% to +11.0%
+Market favorite every fight       277     184       -5.5%             -6.8%         -12.3% to +1.0%
+Any side >=5 pp above cost        170      62       -0.1%             -2.8%         -20.1% to +20.7%
+Any side >=10 pp above cost       111      41      +11.4%             +8.0%         -13.6% to +39.6%
+
+The 10-point rule made a hypothetical $4.19 on $36.81 paid. The 2025 subset returned +33.3% on 52 contracts, while the 2026 portion returned -9.6% on 59. Removing its most profitable card left +7.2%, still uncertain. Selected sides averaged 51.9% model probability and won 36.9% of the time. The apparent return is a candidate for prospective validation, not evidence of a reliable edge.
+
+Simulation uses one contract per fight at the recorded ask plus a standard 7% quadratic taker-fee approximation, rounding up to one cent per order. This matches the public series type and multiplier at retrieval, but historical fees and fills are not independently verified. The quote archive does not give the available order size. The model forecasts themselves are retrospective. The intervals resample event dates and do not fully capture repeated fighter dependence, coverage bias, or future changes in execution.
+
+Sources:
+https://docs.kalshi.com/getting_started/historical_data
+https://docs.kalshi.com/api-reference/historical/get-historical-market-candlesticks
+https://external-api.kalshi.com/trade-api/v2/series/KXUFCFIGHT
+https://kalshi.com/fee-schedule
+https://www.bestfightodds.com/archive
+https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard
+
+Files: metrics.json has calibration bins, same-subset checks and interval details. fight_by_fight_market_comparison.csv has all 571 rows, edges for outright picks, quote dates, tickers, prices, source links and missing-price reasons. simulated_best_value_by_fight.csv holds the threshold rules' synthetic entries. benchmark_protocol.txt specifies the rules. No account access, orders, or model updates occurred.
