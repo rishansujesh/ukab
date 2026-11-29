@@ -1,0 +1,3050 @@
+[
+  {
+    "date": "2026-05-02",
+    "url": "http://ufcstats.com/event-details/872b018076f831b0",
+    "name": "UFC Fight Night: Della Maddalena vs. Prates",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/eb6d9fef6c374830",
+        "fight_ufcstats_id": "eb6d9fef6c374830",
+        "fighter_a_name": "Carlos Prates",
+        "fighter_b_name": "Jack Della Maddalena",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/5c7c38dece435cde",
+        "fight_ufcstats_id": "5c7c38dece435cde",
+        "fighter_a_name": "Quillan Salkilld",
+        "fighter_b_name": "Beneil Dariush",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/afec383a96893ec5",
+        "fight_ufcstats_id": "afec383a96893ec5",
+        "fighter_a_name": "Steve Erceg",
+        "fighter_b_name": "Tim Elliott",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/cfc884a249141cba",
+        "fight_ufcstats_id": "cfc884a249141cba",
+        "fighter_a_name": "Marwan Rahiki",
+        "fighter_b_name": "Ollie Schmid",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/a564219e7a964aa6",
+        "fight_ufcstats_id": "a564219e7a964aa6",
+        "fighter_a_name": "Brando Pericic",
+        "fighter_b_name": "Shamil Gaziev",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/2afaa97901d5587c",
+        "fight_ufcstats_id": "2afaa97901d5587c",
+        "fighter_a_name": "Louie Sutherland",
+        "fighter_b_name": "Tai Tuivasa",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/46181797eb543a0b",
+        "fight_ufcstats_id": "46181797eb543a0b",
+        "fighter_a_name": "Cam Rowston",
+        "fighter_b_name": "Robert Bryczek",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/1cb0711cd49dd95e",
+        "fight_ufcstats_id": "1cb0711cd49dd95e",
+        "fighter_a_name": "Junior Tafa",
+        "fighter_b_name": "Kevin Christian",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/edff38661bf2866b",
+        "fight_ufcstats_id": "edff38661bf2866b",
+        "fighter_a_name": "Jacob Malkoun",
+        "fighter_b_name": "Gerald Meerschaert",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/00bde62cac38e5e9",
+        "fight_ufcstats_id": "00bde62cac38e5e9",
+        "fighter_a_name": "Colby Thicknesse",
+        "fighter_b_name": "Vince Morales",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/827c64369b374989",
+        "fight_ufcstats_id": "827c64369b374989",
+        "fighter_a_name": "Wes Schultz",
+        "fighter_b_name": "Ben Johnston",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/7ac4ae301ed699ab",
+        "fight_ufcstats_id": "7ac4ae301ed699ab",
+        "fighter_a_name": "Jonathan Micallef",
+        "fighter_b_name": "Themba Gorimbo",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/610a640a0cd81ce5",
+        "fight_ufcstats_id": "610a640a0cd81ce5",
+        "fighter_a_name": "Kody Steele",
+        "fighter_b_name": "Dom Mar Fan",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 773
+  },
+  {
+    "date": "2026-05-09",
+    "url": "http://ufcstats.com/event-details/9eedac48b497de5a",
+    "name": "UFC 328: Chimaev vs. Strickland",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/70f1621080b3435c",
+        "fight_ufcstats_id": "70f1621080b3435c",
+        "fighter_a_name": "Sean Strickland",
+        "fighter_b_name": "Khamzat Chimaev",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/c85b530861145935",
+        "fight_ufcstats_id": "c85b530861145935",
+        "fighter_a_name": "Joshua Van",
+        "fighter_b_name": "Tatsuro Taira",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/22ba4f1b0aafbf82",
+        "fight_ufcstats_id": "22ba4f1b0aafbf82",
+        "fighter_a_name": "Alexander Volkov",
+        "fighter_b_name": "Waldo Cortes Acosta",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/845b8653f9cf839c",
+        "fight_ufcstats_id": "845b8653f9cf839c",
+        "fighter_a_name": "Sean Brady",
+        "fighter_b_name": "Joaquin Buckley",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/1158a27a1a04b971",
+        "fight_ufcstats_id": "1158a27a1a04b971",
+        "fighter_a_name": "King Green",
+        "fighter_b_name": "Jeremy Stephens",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/770c5302e32916ea",
+        "fight_ufcstats_id": "770c5302e32916ea",
+        "fighter_a_name": "Ateba Gautier",
+        "fighter_b_name": "Ozzy Diaz",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/f88dc6e0c29cff1d",
+        "fight_ufcstats_id": "f88dc6e0c29cff1d",
+        "fighter_a_name": "Yaroslav Amosov",
+        "fighter_b_name": "Joel Alvarez",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/ffcb47e17eebe6a6",
+        "fight_ufcstats_id": "ffcb47e17eebe6a6",
+        "fighter_a_name": "Grant Dawson",
+        "fighter_b_name": "Mateusz Rebecki",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/e50857173607d631",
+        "fight_ufcstats_id": "e50857173607d631",
+        "fighter_a_name": "Jim Miller",
+        "fighter_b_name": "Jared Gordon",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/9d35723a53749931",
+        "fight_ufcstats_id": "9d35723a53749931",
+        "fighter_a_name": "Roman Kopylov",
+        "fighter_b_name": "Marco Tulio",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/303018d7459323b4",
+        "fight_ufcstats_id": "303018d7459323b4",
+        "fighter_a_name": "Pat Sabatini",
+        "fighter_b_name": "William Gomis",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/1f5d0b106385b2ac",
+        "fight_ufcstats_id": "1f5d0b106385b2ac",
+        "fighter_a_name": "Baisangur Susurkaev",
+        "fighter_b_name": "Djorden Santos",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/e92d89cb2d69235e",
+        "fight_ufcstats_id": "e92d89cb2d69235e",
+        "fighter_a_name": "Jose Ochoa",
+        "fighter_b_name": "Clayton Carpenter",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 774
+  },
+  {
+    "date": "2026-05-16",
+    "url": "http://ufcstats.com/event-details/73abb7a5c57fb443",
+    "name": "UFC Fight Night: Allen vs. Costa",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/e4aa608124896794",
+        "fight_ufcstats_id": "e4aa608124896794",
+        "fighter_a_name": "Arnold Allen",
+        "fighter_b_name": "Melquizael Costa",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/fc1266e2892ed111",
+        "fight_ufcstats_id": "fc1266e2892ed111",
+        "fighter_a_name": "Dooho Choi",
+        "fighter_b_name": "Daniel Santos",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/ecb7ff543dd41bf8",
+        "fight_ufcstats_id": "ecb7ff543dd41bf8",
+        "fighter_a_name": "Juan Diaz",
+        "fighter_b_name": "Malcolm Wellmaker",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/57bd683efc797fc1",
+        "fight_ufcstats_id": "57bd683efc797fc1",
+        "fighter_a_name": "Modestas Bukauskas",
+        "fighter_b_name": "Christian Edwards",
+        "weight_class": "Catch Weight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/a6ec8573a9d38c51",
+        "fight_ufcstats_id": "a6ec8573a9d38c51",
+        "fighter_a_name": "Benardo Sopaj",
+        "fighter_b_name": "Timmy Cuamba",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/ec32745308e2b055",
+        "fight_ufcstats_id": "ec32745308e2b055",
+        "fighter_a_name": "Khaos Williams",
+        "fighter_b_name": "Nikolay Veretennikov",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/6242cda790f2085d",
+        "fight_ufcstats_id": "6242cda790f2085d",
+        "fighter_a_name": "Ivan Erslan",
+        "fighter_b_name": "Tuco Tokkos",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/c9e0aa88afb81dab",
+        "fight_ufcstats_id": "c9e0aa88afb81dab",
+        "fighter_a_name": "Tommy Gantt",
+        "fighter_b_name": "Artur Minev",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/5f7111b982bcf6e3",
+        "fight_ufcstats_id": "5f7111b982bcf6e3",
+        "fighter_a_name": "Ketlen Vieira",
+        "fighter_b_name": "Jacqueline Cavalcanti",
+        "weight_class": "Women's Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/48cb604345f11766",
+        "fight_ufcstats_id": "48cb604345f11766",
+        "fighter_a_name": "Cody Brundage",
+        "fighter_b_name": "Andre Petroski",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/b98ead4eff6bf872",
+        "fight_ufcstats_id": "b98ead4eff6bf872",
+        "fighter_a_name": "Alice Ardelean",
+        "fighter_b_name": "Polyana Viana",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/b482d4452e4d0eee",
+        "fight_ufcstats_id": "b482d4452e4d0eee",
+        "fighter_a_name": "Luis Gurule",
+        "fighter_b_name": "Daniel Barez",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/39417b7d07c2fd83",
+        "fight_ufcstats_id": "39417b7d07c2fd83",
+        "fighter_a_name": "Nicolle Caliari",
+        "fighter_b_name": "Shauna Bannon",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 775
+  },
+  {
+    "date": "2026-05-30",
+    "url": "http://ufcstats.com/event-details/1e75e6c9de99fa76",
+    "name": "UFC Fight Night: Song vs. Figueiredo",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/423f32dd018ac218",
+        "fight_ufcstats_id": "423f32dd018ac218",
+        "fighter_a_name": "Song Yadong",
+        "fighter_b_name": "Deiveson Figueiredo",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/a23d84f15207e459",
+        "fight_ufcstats_id": "a23d84f15207e459",
+        "fighter_a_name": "Alonzo Menifield",
+        "fighter_b_name": "Zhang Mingyang",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/f74e4afdf6ae29d1",
+        "fight_ufcstats_id": "f74e4afdf6ae29d1",
+        "fighter_a_name": "Sergei Pavlovich",
+        "fighter_b_name": "Tallison Teixeira",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/00959e29e4a10e26",
+        "fight_ufcstats_id": "00959e29e4a10e26",
+        "fighter_a_name": "Kai Asakura",
+        "fighter_b_name": "Cameron Smotherman",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/c1c9dfd0c0952f18",
+        "fight_ufcstats_id": "c1c9dfd0c0952f18",
+        "fighter_a_name": "Jake Matthews",
+        "fighter_b_name": "Carlston Harris",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/7e8749cbf32ef1f8",
+        "fight_ufcstats_id": "7e8749cbf32ef1f8",
+        "fighter_a_name": "Alex Perez",
+        "fighter_b_name": "Sumudaerji",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/f6d09973de0f83e7",
+        "fight_ufcstats_id": "f6d09973de0f83e7",
+        "fighter_a_name": "Luis Felipe Dias",
+        "fighter_b_name": "YiSak Lee",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/bc0b3c16246e0d1d",
+        "fight_ufcstats_id": "bc0b3c16246e0d1d",
+        "fighter_a_name": "Jose Souza",
+        "fighter_b_name": "Ding Meng",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/3bc0190fb17ba42f",
+        "fight_ufcstats_id": "3bc0190fb17ba42f",
+        "fighter_a_name": "Cody Haddon",
+        "fighter_b_name": "Aoriqileng",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/224dce2c0b03e7eb",
+        "fight_ufcstats_id": "224dce2c0b03e7eb",
+        "fighter_a_name": "Rei Tsuruya",
+        "fighter_b_name": "Luis Gurule",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/3f719885c9916e06",
+        "fight_ufcstats_id": "3f719885c9916e06",
+        "fighter_a_name": "Angela Hill",
+        "fighter_b_name": "Xiong Jingnan",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/34d5ec676fb5bce3",
+        "fight_ufcstats_id": "34d5ec676fb5bce3",
+        "fighter_a_name": "Rodrigo Vera",
+        "fighter_b_name": "Zhu Kangjie",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/370ff29489150560",
+        "fight_ufcstats_id": "370ff29489150560",
+        "fighter_a_name": "Jaqueline Amorim",
+        "fighter_b_name": "Loma Lookboonmee",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 776
+  },
+  {
+    "date": "2026-06-06",
+    "url": "http://ufcstats.com/event-details/ba17afef01ed78b6",
+    "name": "UFC Fight Night: Muhammad vs. Bonfim",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/5c69b019e6deee41",
+        "fight_ufcstats_id": "5c69b019e6deee41",
+        "fighter_a_name": "Gabriel Bonfim",
+        "fighter_b_name": "Belal Muhammad",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/419fff06f338f5c6",
+        "fight_ufcstats_id": "419fff06f338f5c6",
+        "fighter_a_name": "Brendan Allen",
+        "fighter_b_name": "Edmen Shahbazyan",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/58ffa2dac4f2e7d0",
+        "fight_ufcstats_id": "58ffa2dac4f2e7d0",
+        "fighter_a_name": "Tom Nolan",
+        "fighter_b_name": "Fares Ziam",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/c47796e11a801e12",
+        "fight_ufcstats_id": "c47796e11a801e12",
+        "fighter_a_name": "Bryce Mitchell",
+        "fighter_b_name": "Santiago Luna",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/bfe4950b3de83e9c",
+        "fight_ufcstats_id": "bfe4950b3de83e9c",
+        "fighter_a_name": "Iwo Baraniewski",
+        "fighter_b_name": "Junior Tafa",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/5d2eedd05081ed23",
+        "fight_ufcstats_id": "5d2eedd05081ed23",
+        "fighter_a_name": "Alessandro Costa",
+        "fighter_b_name": "Matt Schnell",
+        "weight_class": "Catch Weight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/90940d93d6e0998f",
+        "fight_ufcstats_id": "90940d93d6e0998f",
+        "fighter_a_name": "Marcus McGhee",
+        "fighter_b_name": "John Yannis",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/20d74ed23d3e9b3a",
+        "fight_ufcstats_id": "20d74ed23d3e9b3a",
+        "fighter_a_name": "Edgar Chairez",
+        "fighter_b_name": "Bruno Silva",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/98e77712f99956ff",
+        "fight_ufcstats_id": "98e77712f99956ff",
+        "fighter_a_name": "Chelsea Chandler",
+        "fighter_b_name": "Priscila Cachoeira",
+        "weight_class": "Women's Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/44cfbb8c3c356c65",
+        "fight_ufcstats_id": "44cfbb8c3c356c65",
+        "fighter_a_name": "Joanderson Brito",
+        "fighter_b_name": "Jordan Leavitt",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/a6b211d8dab5edec",
+        "fight_ufcstats_id": "a6b211d8dab5edec",
+        "fighter_a_name": "Jeisla Chaves",
+        "fighter_b_name": "Yuneisy Duben",
+        "weight_class": "Women's Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/b0474597b2c60482",
+        "fight_ufcstats_id": "b0474597b2c60482",
+        "fighter_a_name": "Ketlen Souza",
+        "fighter_b_name": "Ariane Carnelossi",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 777
+  },
+  {
+    "date": "2026-06-14",
+    "url": "http://ufcstats.com/event-details/48544433372ecfa6",
+    "name": "UFC Freedom 250",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/7208e40818401e88",
+        "fight_ufcstats_id": "7208e40818401e88",
+        "fighter_a_name": "Justin Gaethje",
+        "fighter_b_name": "Ilia Topuria",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/5727d5be8c373346",
+        "fight_ufcstats_id": "5727d5be8c373346",
+        "fighter_a_name": "Ciryl Gane",
+        "fighter_b_name": "Alex Pereira",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/60de0423ae6ed097",
+        "fight_ufcstats_id": "60de0423ae6ed097",
+        "fighter_a_name": "Sean O'Malley",
+        "fighter_b_name": "Aiemann Zahabi",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/30cdb851f6c63444",
+        "fight_ufcstats_id": "30cdb851f6c63444",
+        "fighter_a_name": "Josh Hokit",
+        "fighter_b_name": "Derrick Lewis",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/9a9b30b3165b62e4",
+        "fight_ufcstats_id": "9a9b30b3165b62e4",
+        "fighter_a_name": "Mauricio Ruffy",
+        "fighter_b_name": "Michael Chandler",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/00e8d4b961a65d21",
+        "fight_ufcstats_id": "00e8d4b961a65d21",
+        "fighter_a_name": "Bo Nickal",
+        "fighter_b_name": "Kyle Daukaus",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/127ba4a1ccb3d4a6",
+        "fight_ufcstats_id": "127ba4a1ccb3d4a6",
+        "fighter_a_name": "Diego Lopes",
+        "fighter_b_name": "Steve Garcia",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 778
+  },
+  {
+    "date": "2026-06-20",
+    "url": "http://ufcstats.com/event-details/c8661e204c66f325",
+    "name": "UFC Fight Night: Kape vs. Horiguchi",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/33afdd7ad43a2756",
+        "fight_ufcstats_id": "33afdd7ad43a2756",
+        "fighter_a_name": "Manel Kape",
+        "fighter_b_name": "Kyoji Horiguchi",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/afc021700481ac4e",
+        "fight_ufcstats_id": "afc021700481ac4e",
+        "fighter_a_name": "Navajo Stirling",
+        "fighter_b_name": "Ion Cutelaba",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/aaec28fa3c0c576d",
+        "fight_ufcstats_id": "aaec28fa3c0c576d",
+        "fighter_a_name": "Christian Rodriguez",
+        "fighter_b_name": "Hyder Amil",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/e4849375d1949c74",
+        "fight_ufcstats_id": "e4849375d1949c74",
+        "fighter_a_name": "Murtazali Magomedov",
+        "fighter_b_name": "Melsik Baghdasaryan",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/571a3eabff5c7ba7",
+        "fight_ufcstats_id": "571a3eabff5c7ba7",
+        "fighter_a_name": "Vinicius Oliveira",
+        "fighter_b_name": "Andre Fili",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/17d31249c9ab18af",
+        "fight_ufcstats_id": "17d31249c9ab18af",
+        "fighter_a_name": "Kevin Borjas",
+        "fighter_b_name": "Andre Lima",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/c0980a613f24accd",
+        "fight_ufcstats_id": "c0980a613f24accd",
+        "fighter_a_name": "Bia Mesquita",
+        "fighter_b_name": "Melissa Mullins",
+        "weight_class": "Women's Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/3b4803afa824fea3",
+        "fight_ufcstats_id": "3b4803afa824fea3",
+        "fighter_a_name": "Mitch Raposo",
+        "fighter_b_name": "Allan Nascimento",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/8b809ba1880aded0",
+        "fight_ufcstats_id": "8b809ba1880aded0",
+        "fighter_a_name": "Gaston Bolanos",
+        "fighter_b_name": "Michael Aswell Jr.",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/6658fe4531c86674",
+        "fight_ufcstats_id": "6658fe4531c86674",
+        "fighter_a_name": "Levan Chokheli",
+        "fighter_b_name": "Leon Shahbazyan",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/b23a1a5d35eb438a",
+        "fight_ufcstats_id": "b23a1a5d35eb438a",
+        "fighter_a_name": "Luana Santos",
+        "fighter_b_name": "Karol Rosa",
+        "weight_class": "Women's Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/9efa4de316b8bf43",
+        "fight_ufcstats_id": "9efa4de316b8bf43",
+        "fighter_a_name": "Shane Collins",
+        "fighter_b_name": "Otari Tanzilovi",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 779
+  },
+  {
+    "date": "2026-06-27",
+    "url": "http://ufcstats.com/event-details/31e1ea6fe6b682f8",
+    "name": "UFC Fight Night: Fiziev vs. Torres",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/c13dc0cccef263f7",
+        "fight_ufcstats_id": "c13dc0cccef263f7",
+        "fighter_a_name": "Rafael Fiziev",
+        "fighter_b_name": "Manuel Torres",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/012c307c9d446c4d",
+        "fight_ufcstats_id": "012c307c9d446c4d",
+        "fighter_a_name": "Shara Magomedov",
+        "fighter_b_name": "Michel Pereira",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/809814f03ff3140c",
+        "fight_ufcstats_id": "809814f03ff3140c",
+        "fighter_a_name": "Matheus Camilo",
+        "fighter_b_name": "Nazim Sadykhov",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/81cde317c156723b",
+        "fight_ufcstats_id": "81cde317c156723b",
+        "fighter_a_name": "Asu Almabayev",
+        "fighter_b_name": "Charles Johnson",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/d83294b031502177",
+        "fight_ufcstats_id": "d83294b031502177",
+        "fighter_a_name": "Ikram Aliskerov",
+        "fighter_b_name": "Brunno Ferreira",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/35985895d4ef321e",
+        "fight_ufcstats_id": "35985895d4ef321e",
+        "fighter_a_name": "Abus Magomedov",
+        "fighter_b_name": "Michal Oleksiejczuk",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/6a35ff33b8597904",
+        "fight_ufcstats_id": "6a35ff33b8597904",
+        "fighter_a_name": "Farman Hasanov",
+        "fighter_b_name": "Eric Nolan",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/48b1ee7ab45add4c",
+        "fight_ufcstats_id": "48b1ee7ab45add4c",
+        "fighter_a_name": "Abdul Rakhman Yakhyaev",
+        "fighter_b_name": "Julius Walker",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/5e7f4ba1210f433d",
+        "fight_ufcstats_id": "5e7f4ba1210f433d",
+        "fighter_a_name": "Nursulton Ruziboev",
+        "fighter_b_name": "Andrey Pulyaev",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/1a7119f3996b5635",
+        "fight_ufcstats_id": "1a7119f3996b5635",
+        "fighter_a_name": "Kaan Ofli",
+        "fighter_b_name": "Javier Reyes",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/0e60ab32f3d03929",
+        "fight_ufcstats_id": "0e60ab32f3d03929",
+        "fighter_a_name": "Daniil Donchenko",
+        "fighter_b_name": "Theodor Berggren",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/ae0a91c8f92f4758",
+        "fight_ufcstats_id": "ae0a91c8f92f4758",
+        "fighter_a_name": "Jean Matsumoto",
+        "fighter_b_name": "Bekzat Almakhan",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/f1cb2e7ef096ec7c",
+        "fight_ufcstats_id": "f1cb2e7ef096ec7c",
+        "fighter_a_name": "Tahir Abdullayev",
+        "fighter_b_name": "Jefferson Nascimento",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 780
+  },
+  {
+    "date": "2026-07-11",
+    "url": "http://ufcstats.com/event-details/fccb0fee256b7b4d",
+    "name": "UFC 329: McGregor vs. Holloway 2",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/989760fa75321d69",
+        "fight_ufcstats_id": "989760fa75321d69",
+        "fighter_a_name": "Max Holloway",
+        "fighter_b_name": "Conor McGregor",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/130b325610c54a64",
+        "fight_ufcstats_id": "130b325610c54a64",
+        "fighter_a_name": "Paddy Pimblett",
+        "fighter_b_name": "Benoit Saint Denis",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/c572daedf2012a49",
+        "fight_ufcstats_id": "c572daedf2012a49",
+        "fighter_a_name": "Mario Bautista",
+        "fighter_b_name": "Cory Sandhagen",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/a3ab1979192b647c",
+        "fight_ufcstats_id": "a3ab1979192b647c",
+        "fighter_a_name": "Brandon Royval",
+        "fighter_b_name": "Lone'er Kavanagh",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/a26ea74f2e908842",
+        "fight_ufcstats_id": "a26ea74f2e908842",
+        "fighter_a_name": "King Green",
+        "fighter_b_name": "Terrance McKinney",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/7765e5e779dd7dc9",
+        "fight_ufcstats_id": "7765e5e779dd7dc9",
+        "fighter_a_name": "Robert Whittaker",
+        "fighter_b_name": "Nikita Krylov",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/118c25bda9392140",
+        "fight_ufcstats_id": "118c25bda9392140",
+        "fighter_a_name": "Gable Steveson",
+        "fighter_b_name": "Elisha Ellison",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/e9f389ba3a1e33c4",
+        "fight_ufcstats_id": "e9f389ba3a1e33c4",
+        "fighter_a_name": "Adrian Yanez",
+        "fighter_b_name": "Cody Garbrandt",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/930317fde9dbc55e",
+        "fight_ufcstats_id": "930317fde9dbc55e",
+        "fighter_a_name": "Luke Riley",
+        "fighter_b_name": "Kai Kamaka III",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/e84c3f1f9a33fa90",
+        "fight_ufcstats_id": "e84c3f1f9a33fa90",
+        "fighter_a_name": "Wang Cong",
+        "fighter_b_name": "Tracy Cortez",
+        "weight_class": "Women's Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/b223b10ef19f912c",
+        "fight_ufcstats_id": "b223b10ef19f912c",
+        "fighter_a_name": "Damian Pinas",
+        "fighter_b_name": "Cesar Almeida",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/9e00ee7644774e18",
+        "fight_ufcstats_id": "9e00ee7644774e18",
+        "fighter_a_name": "Farid Basharat",
+        "fighter_b_name": "John Garza",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/1162a74e3604c488",
+        "fight_ufcstats_id": "1162a74e3604c488",
+        "fighter_a_name": "Ryan Gandra",
+        "fighter_b_name": "Zach Reese",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/1b6a3b0d27654d3e",
+        "fight_ufcstats_id": "1b6a3b0d27654d3e",
+        "fighter_a_name": "Alessandro Costa",
+        "fighter_b_name": "Cody Durden",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 781
+  },
+  {
+    "date": "2026-07-18",
+    "url": "http://ufcstats.com/event-details/f354c50b8d63d9b3",
+    "name": "UFC Fight Night: Du Plessis vs. Usman",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/701c97405da76603",
+        "fight_ufcstats_id": "701c97405da76603",
+        "fighter_a_name": "Dricus Du Plessis",
+        "fighter_b_name": "Kamaru Usman",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/4eff5a845db17572",
+        "fight_ufcstats_id": "4eff5a845db17572",
+        "fighter_a_name": "Christian Leroy Duncan",
+        "fighter_b_name": "Jared Cannonier",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/f2abca7379982d4f",
+        "fight_ufcstats_id": "f2abca7379982d4f",
+        "fighter_a_name": "Chase Hooper",
+        "fighter_b_name": "Mitch Ramirez",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/52ddf20a10890b41",
+        "fight_ufcstats_id": "52ddf20a10890b41",
+        "fighter_a_name": "Fatima Kline",
+        "fighter_b_name": "Tabatha Ricci",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/c64c6ba6eb1e1d06",
+        "fight_ufcstats_id": "c64c6ba6eb1e1d06",
+        "fighter_a_name": "Tommy McMillen",
+        "fighter_b_name": "Alberto Montes",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/3bd159c1bed14700",
+        "fight_ufcstats_id": "3bd159c1bed14700",
+        "fighter_a_name": "Jose Delgado",
+        "fighter_b_name": "Austin Bashi",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/f2eb569176e46edf",
+        "fight_ufcstats_id": "f2eb569176e46edf",
+        "fighter_a_name": "Jean-Paul Lebosnoyani",
+        "fighter_b_name": "Seokhyeon Ko",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/46d800ce45fdd3e6",
+        "fight_ufcstats_id": "46d800ce45fdd3e6",
+        "fighter_a_name": "Felipe Franco",
+        "fighter_b_name": "Levi Rodrigues Jr.",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/9e525f939fba3e73",
+        "fight_ufcstats_id": "9e525f939fba3e73",
+        "fighter_a_name": "Ezra Elliott",
+        "fighter_b_name": "Damien Anderson",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/410e6b9e01660b35",
+        "fight_ufcstats_id": "410e6b9e01660b35",
+        "fighter_a_name": "Alden Coria",
+        "fighter_b_name": "Stewart Nicoll",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/e05155c1b5c2dc74",
+        "fight_ufcstats_id": "e05155c1b5c2dc74",
+        "fighter_a_name": "RJ Harris",
+        "fighter_b_name": "Alvin Hines",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/307ea95ad7ebe466",
+        "fight_ufcstats_id": "307ea95ad7ebe466",
+        "fighter_a_name": "Dione Barbosa",
+        "fighter_b_name": "Anna Melisano",
+        "weight_class": "Women's Flyweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 782
+  },
+  {
+    "date": "2026-07-25",
+    "url": "http://ufcstats.com/event-details/681d07e328798ec0",
+    "name": "UFC Fight Night: Ankalaev vs. Guskov",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/9009ec7b91f2be14",
+        "fight_ufcstats_id": "9009ec7b91f2be14",
+        "fighter_a_name": "Magomed Ankalaev",
+        "fighter_b_name": "Bogdan Guskov",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/c36cd04f8f560f0a",
+        "fight_ufcstats_id": "c36cd04f8f560f0a",
+        "fighter_a_name": "Ramazan Temirov",
+        "fighter_b_name": "Steve Erceg",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/4ace64aa144389c5",
+        "fight_ufcstats_id": "4ace64aa144389c5",
+        "fighter_a_name": "Magomed Zaynukov",
+        "fighter_b_name": "Damian Rzepecki",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/5ffb251c6ea48b65",
+        "fight_ufcstats_id": "5ffb251c6ea48b65",
+        "fighter_a_name": "Rizvan Kuniev",
+        "fighter_b_name": "Tyrell Fortune",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/61280e5644189c61",
+        "fight_ufcstats_id": "61280e5644189c61",
+        "fighter_a_name": "Abubakar Vagaev",
+        "fighter_b_name": "Saygid Izagakhmaev",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/d7070ab1b2144f8d",
+        "fight_ufcstats_id": "d7070ab1b2144f8d",
+        "fighter_a_name": "Valter Walker",
+        "fighter_b_name": "Thomas Petersen",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/05bc7a042156b6f6",
+        "fight_ufcstats_id": "05bc7a042156b6f6",
+        "fighter_a_name": "Muhammad Saidov",
+        "fighter_b_name": "Dustin Jacoby",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/f6e6b004f07363e9",
+        "fight_ufcstats_id": "f6e6b004f07363e9",
+        "fighter_a_name": "Sam Patterson",
+        "fighter_b_name": "Santiago Ponzinibbio",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/a122306d0ce5fbfb",
+        "fight_ufcstats_id": "a122306d0ce5fbfb",
+        "fighter_a_name": "Axel Sola",
+        "fighter_b_name": "Ismael Bonfim",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/3ac870d6e7d323b7",
+        "fight_ufcstats_id": "3ac870d6e7d323b7",
+        "fighter_a_name": "Magomed Tuchalov",
+        "fighter_b_name": "Brendson Ribeiro",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/3859314324918eeb",
+        "fight_ufcstats_id": "3859314324918eeb",
+        "fighter_a_name": "Nurullo Aliev",
+        "fighter_b_name": "Mike Davis",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/532340708f0500bd",
+        "fight_ufcstats_id": "532340708f0500bd",
+        "fighter_a_name": "Abdul Hussein",
+        "fighter_b_name": "Cody Gibson",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 783
+  },
+  {
+    "date": "2026-08-01",
+    "url": "http://ufcstats.com/event-details/1a50e734bb54861a",
+    "name": "UFC Fight Night: Medic vs. Rodriguez",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/68ae50dbf98dc15f",
+        "fight_ufcstats_id": "68ae50dbf98dc15f",
+        "fighter_a_name": "Uros Medic",
+        "fighter_b_name": "Daniel Rodriguez",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/0c3c835e681972d3",
+        "fight_ufcstats_id": "0c3c835e681972d3",
+        "fighter_a_name": "Navajo Stirling",
+        "fighter_b_name": "Jan Blachowicz",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/eb8753ed0476b3d1",
+        "fight_ufcstats_id": "eb8753ed0476b3d1",
+        "fighter_a_name": "Aleksandar Rakic",
+        "fighter_b_name": "Marcin Tybura",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/f425b7a527dd53aa",
+        "fight_ufcstats_id": "f425b7a527dd53aa",
+        "fighter_a_name": "Robert Valentin",
+        "fighter_b_name": "Dusko Todorovic",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/7ecb154439aca0f9",
+        "fight_ufcstats_id": "7ecb154439aca0f9",
+        "fighter_a_name": "Gilbert Urbina",
+        "fighter_b_name": "Vlasto Cepo",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/fec91da886d80200",
+        "fight_ufcstats_id": "fec91da886d80200",
+        "fighter_a_name": "Noah Gugnon",
+        "fighter_b_name": "Milos Janicic",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/fbd99ae7e1ff993a",
+        "fight_ufcstats_id": "fbd99ae7e1ff993a",
+        "fighter_a_name": "Tofiq Musayev",
+        "fighter_b_name": "Ludovit Klein",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/f1bce0c9a3fa4bcb",
+        "fight_ufcstats_id": "f1bce0c9a3fa4bcb",
+        "fighter_a_name": "Michael Oliveira",
+        "fighter_b_name": "Oban Elliott",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/4350abb4f1933f88",
+        "fight_ufcstats_id": "4350abb4f1933f88",
+        "fighter_a_name": "Borislav Nikolic",
+        "fighter_b_name": "Mark Vologdin",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/13aa6688d0538095",
+        "fight_ufcstats_id": "13aa6688d0538095",
+        "fighter_a_name": "Bogdan Grad",
+        "fighter_b_name": "Dennis Buzukja",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/5425c577ed4f50b3",
+        "fight_ufcstats_id": "5425c577ed4f50b3",
+        "fighter_a_name": "Mateusz Rebecki",
+        "fighter_b_name": "Kyle Prepolec",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/f78f34ef2ee7b02c",
+        "fight_ufcstats_id": "f78f34ef2ee7b02c",
+        "fighter_a_name": "Nina Milosevic",
+        "fighter_b_name": "Hailey Cowan",
+        "weight_class": "Women's Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/94cef172179c9778",
+        "fight_ufcstats_id": "94cef172179c9778",
+        "fighter_a_name": "Jovan Leka",
+        "fighter_b_name": "Alexander Poppeck",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/878a7e6fec3e4573",
+        "fight_ufcstats_id": "878a7e6fec3e4573",
+        "fighter_a_name": "Stephanie Luciano",
+        "fighter_b_name": "Marina Spasic",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 784
+  },
+  {
+    "date": "2026-08-08",
+    "url": "http://ufcstats.com/event-details/495add4fbede0a44",
+    "name": "UFC Fight Night: Gamrot vs. Salkilld",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/a10deecfb8558335",
+        "fight_ufcstats_id": "a10deecfb8558335",
+        "fighter_a_name": "Quillan Salkilld",
+        "fighter_b_name": "Mateusz Gamrot",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/d5245f5b96b8afdf",
+        "fight_ufcstats_id": "d5245f5b96b8afdf",
+        "fighter_a_name": "Diego Ferreira",
+        "fighter_b_name": "Billy Quarantillo",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/06bfde3e3577906f",
+        "fight_ufcstats_id": "06bfde3e3577906f",
+        "fighter_a_name": "Yadier del Valle",
+        "fighter_b_name": "Darren Elkins",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/13f31f7a784013a3",
+        "fight_ufcstats_id": "13f31f7a784013a3",
+        "fighter_a_name": "Alexia Thainara",
+        "fighter_b_name": "Amanda Lemos",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/f44ab9e9e4a89735",
+        "fight_ufcstats_id": "f44ab9e9e4a89735",
+        "fighter_a_name": "Ty Miller",
+        "fighter_b_name": "Billy Ray Goff",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/3050549d19395f6f",
+        "fight_ufcstats_id": "3050549d19395f6f",
+        "fighter_a_name": "Steven Asplund",
+        "fighter_b_name": "Guilherme Pat",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/13380a8d6cdbb381",
+        "fight_ufcstats_id": "13380a8d6cdbb381",
+        "fighter_a_name": "Diyar Nurgozhay",
+        "fighter_b_name": "Bruno Lopes",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/64829a32c78ab656",
+        "fight_ufcstats_id": "64829a32c78ab656",
+        "fighter_a_name": "Jose Montanha",
+        "fighter_b_name": "Louie Sutherland",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/81ae2a465e0dfa4f",
+        "fight_ufcstats_id": "81ae2a465e0dfa4f",
+        "fighter_a_name": "Manoel Sousa",
+        "fighter_b_name": "Richie Miranda",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/1168a8e59aacfd72",
+        "fight_ufcstats_id": "1168a8e59aacfd72",
+        "fighter_a_name": "Miles Johns",
+        "fighter_b_name": "Gianni Vazquez",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/d463229133909215",
+        "fight_ufcstats_id": "d463229133909215",
+        "fighter_a_name": "Juliana Miller",
+        "fighter_b_name": "Ravena Oliveira",
+        "weight_class": "Women's Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/ded584e13276cbcb",
+        "fight_ufcstats_id": "ded584e13276cbcb",
+        "fighter_a_name": "Carol Foro",
+        "fighter_b_name": "Gigi Canuto",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 785
+  },
+  {
+    "date": "2026-08-15",
+    "url": "http://ufcstats.com/event-details/b96619b3acd7d9da",
+    "name": "UFC 330: Makhachev vs. Machado Garry",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/365fd759c03e93cf",
+        "fight_ufcstats_id": "365fd759c03e93cf",
+        "fighter_a_name": "Islam Makhachev",
+        "fighter_b_name": "Ian Machado Garry",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/4700d42c9869674a",
+        "fight_ufcstats_id": "4700d42c9869674a",
+        "fighter_a_name": "Mackenzie Dern",
+        "fighter_b_name": "Gillian Robertson",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/d4bd456d70965734",
+        "fight_ufcstats_id": "d4bd456d70965734",
+        "fighter_a_name": "Jalin Turner",
+        "fighter_b_name": "Kaue Fernandes",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/53902dcb3e213b18",
+        "fight_ufcstats_id": "53902dcb3e213b18",
+        "fighter_a_name": "Dustin Stoltzfus",
+        "fighter_b_name": "Mansur Abdul-Malik",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/8e482cead0c7eb15",
+        "fight_ufcstats_id": "8e482cead0c7eb15",
+        "fighter_a_name": "Esteban Ribovics",
+        "fighter_b_name": "Edson Barboza",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/6e495deac1f57169",
+        "fight_ufcstats_id": "6e495deac1f57169",
+        "fighter_a_name": "Chidi Njokuani",
+        "fighter_b_name": "Joel Alvarez",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/e7c11d1b22d50ba0",
+        "fight_ufcstats_id": "e7c11d1b22d50ba0",
+        "fighter_a_name": "Charles Johnson",
+        "fighter_b_name": "Eduardo Chapolin",
+        "weight_class": "Catch Weight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/9c5da658c76da7c0",
+        "fight_ufcstats_id": "9c5da658c76da7c0",
+        "fighter_a_name": "Donte Johnson",
+        "fighter_b_name": "Eric McConico",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/e79e4d13546d2360",
+        "fight_ufcstats_id": "e79e4d13546d2360",
+        "fighter_a_name": "Tresean Gore",
+        "fighter_b_name": "Vicente Luque",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/360b13f97e7ca703",
+        "fight_ufcstats_id": "360b13f97e7ca703",
+        "fighter_a_name": "Lucas Fernando",
+        "fighter_b_name": "Rafael Tobias",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/e7077d030d5fc15f",
+        "fight_ufcstats_id": "e7077d030d5fc15f",
+        "fighter_a_name": "Neil Magny",
+        "fighter_b_name": "Ramiz Brahimaj",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/d5ebdf462c9b59b3",
+        "fight_ufcstats_id": "d5ebdf462c9b59b3",
+        "fighter_a_name": "Jeremiah Wells",
+        "fighter_b_name": "Myktybek Orolbai",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 786
+  },
+  {
+    "date": "2026-08-22",
+    "url": "http://ufcstats.com/event-details/a0a69dc9914ef6e1",
+    "name": "UFC Fight Night: Hernandez vs. Rodrigues",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/fb77b08a90b92d5b",
+        "fight_ufcstats_id": "fb77b08a90b92d5b",
+        "fighter_a_name": "Gregory Rodrigues",
+        "fighter_b_name": "Anthony Hernandez",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/a57ccf31c5f6f82b",
+        "fight_ufcstats_id": "a57ccf31c5f6f82b",
+        "fighter_a_name": "Vitor Petrino",
+        "fighter_b_name": "Serghei Spivac",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/0eba299c9b6760fa",
+        "fight_ufcstats_id": "0eba299c9b6760fa",
+        "fighter_a_name": "Reinier de Ridder",
+        "fighter_b_name": "Roman Dolidze",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/bf70d01518c80fba",
+        "fight_ufcstats_id": "bf70d01518c80fba",
+        "fighter_a_name": "MarQuel Mederos",
+        "fighter_b_name": "Mason Jones",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/a4b3becc0cc394d7",
+        "fight_ufcstats_id": "a4b3becc0cc394d7",
+        "fighter_a_name": "Carli Judice",
+        "fighter_b_name": "Jeisla Chaves",
+        "weight_class": "Women's Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/a6873fd459587d17",
+        "fight_ufcstats_id": "a6873fd459587d17",
+        "fighter_a_name": "Anthony Wint",
+        "fighter_b_name": "Terrance Chatman",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/2bbacf9ed3c64184",
+        "fight_ufcstats_id": "2bbacf9ed3c64184",
+        "fighter_a_name": "Jamall Emmers",
+        "fighter_b_name": "Lerryan Douglas",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/5d2c1c4dd444772f",
+        "fight_ufcstats_id": "5d2c1c4dd444772f",
+        "fighter_a_name": "Shamil Gaziev",
+        "fighter_b_name": "Kennedy Nzechukwu",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/bbd05484f8c8d739",
+        "fight_ufcstats_id": "bbd05484f8c8d739",
+        "fighter_a_name": "Chris Padilla",
+        "fighter_b_name": "Nasrat Haqparast",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/7e86f774f19e5e59",
+        "fight_ufcstats_id": "7e86f774f19e5e59",
+        "fighter_a_name": "Marcio Barbosa",
+        "fighter_b_name": "Ryan Kuse",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/116dc88b63113f61",
+        "fight_ufcstats_id": "116dc88b63113f61",
+        "fighter_a_name": "Stan Dorsainvil",
+        "fighter_b_name": "Gauge Young",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/11e4a448ce1ae5e3",
+        "fight_ufcstats_id": "11e4a448ce1ae5e3",
+        "fighter_a_name": "Jackson McVey",
+        "fighter_b_name": "Wes Schultz",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/97fb716bc7b8751a",
+        "fight_ufcstats_id": "97fb716bc7b8751a",
+        "fighter_a_name": "Shanelle Dyer",
+        "fighter_b_name": "Elise Reed",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 787
+  },
+  {
+    "date": "2026-08-29",
+    "url": "http://ufcstats.com/event-details/9d61d8cb1c354867",
+    "name": "UFC Fight Night: Nurmagomedov vs. Song",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/228fefc6923c40a5",
+        "fight_ufcstats_id": "228fefc6923c40a5",
+        "fighter_a_name": "Song Yadong",
+        "fighter_b_name": "Umar Nurmagomedov",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/73cb6c4e060c4ee9",
+        "fight_ufcstats_id": "73cb6c4e060c4ee9",
+        "fighter_a_name": "Denise Gomes",
+        "fighter_b_name": "Yan Xiaonan",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/4af8cb715ac0d459",
+        "fight_ufcstats_id": "4af8cb715ac0d459",
+        "fighter_a_name": "Kai Asakura",
+        "fighter_b_name": "Aoriqileng",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/48a5d9c4592d2f2a",
+        "fight_ufcstats_id": "48a5d9c4592d2f2a",
+        "fighter_a_name": "Sumudaerji",
+        "fighter_b_name": "Alex Perez",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/f894989058f2bb05",
+        "fight_ufcstats_id": "f894989058f2bb05",
+        "fighter_a_name": "Liu Ce",
+        "fighter_b_name": "Levi Rodrigues Jr.",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/1fe768d599c159dc",
+        "fight_ufcstats_id": "1fe768d599c159dc",
+        "fighter_a_name": "Bilal Hasan",
+        "fighter_b_name": "Nilson Rojas",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/80f7f5405d5ffca0",
+        "fight_ufcstats_id": "80f7f5405d5ffca0",
+        "fighter_a_name": "Andre Lima",
+        "fighter_b_name": "Namsrai Batbayar",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/ec5281a72f09d8ac",
+        "fight_ufcstats_id": "ec5281a72f09d8ac",
+        "fighter_a_name": "Rei Tsuruya",
+        "fighter_b_name": "Kevin Borjas",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/8a980234dab7ae43",
+        "fight_ufcstats_id": "8a980234dab7ae43",
+        "fighter_a_name": "Sean Woodson",
+        "fighter_b_name": "Jack Jenkins",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/636867bbc9f96739",
+        "fight_ufcstats_id": "636867bbc9f96739",
+        "fighter_a_name": "Francesco Nuzzi",
+        "fighter_b_name": "Xiao Long",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/ab5922e10699e869",
+        "fight_ufcstats_id": "ab5922e10699e869",
+        "fighter_a_name": "Hector Santiago",
+        "fighter_b_name": "Lawrence Lui",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/6206c62fc8f0b71b",
+        "fight_ufcstats_id": "6206c62fc8f0b71b",
+        "fighter_a_name": "Julia Polastri",
+        "fighter_b_name": "Xiong Jingnan",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/6cd4457edf4089f9",
+        "fight_ufcstats_id": "6cd4457edf4089f9",
+        "fighter_a_name": "Cam Nelson",
+        "fighter_b_name": "Ding Meng",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 788
+  },
+  {
+    "date": "2026-09-05",
+    "url": "http://ufcstats.com/event-details/2144954270be834d",
+    "name": "UFC Fight Night: Hooker vs. Parnasse",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/bba8c0ab999b9e6f",
+        "fight_ufcstats_id": "bba8c0ab999b9e6f",
+        "fighter_a_name": "Salahdine Parnasse",
+        "fighter_b_name": "Dan Hooker",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/55f698e5c4ed2c47",
+        "fight_ufcstats_id": "55f698e5c4ed2c47",
+        "fighter_a_name": "Axel Sola",
+        "fighter_b_name": "Fares Ziam",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/c23197c7e4f2fd9d",
+        "fight_ufcstats_id": "c23197c7e4f2fd9d",
+        "fighter_a_name": "Michael Page",
+        "fighter_b_name": "Nursulton Ruziboev",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/8300a095a4908ab1",
+        "fight_ufcstats_id": "8300a095a4908ab1",
+        "fighter_a_name": "Daniil Donchenko",
+        "fighter_b_name": "Punahele Soriano",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/cbf9063d23513661",
+        "fight_ufcstats_id": "cbf9063d23513661",
+        "fighter_a_name": "Kurtis Campbell",
+        "fighter_b_name": "Trevor Peek",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/b90b099c1f47bb93",
+        "fight_ufcstats_id": "b90b099c1f47bb93",
+        "fighter_a_name": "Losene Keita",
+        "fighter_b_name": "Muhammad Naimov",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/ad17c34e0cc7d702",
+        "fight_ufcstats_id": "ad17c34e0cc7d702",
+        "fighter_a_name": "Felipe Lima",
+        "fighter_b_name": "Morgan Charriere",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/b1c6ea7d7d413bd5",
+        "fight_ufcstats_id": "b1c6ea7d7d413bd5",
+        "fighter_a_name": "Mario Pinto",
+        "fighter_b_name": "Ryan Spann",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/94d411112ebe8fad",
+        "fight_ufcstats_id": "94d411112ebe8fad",
+        "fighter_a_name": "Modestas Bukauskas",
+        "fighter_b_name": "Oumar Sy",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/ac3af13ffe39b1d8",
+        "fight_ufcstats_id": "ac3af13ffe39b1d8",
+        "fighter_a_name": "Pavel Andrusca",
+        "fighter_b_name": "Nathaniel Wood",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/1f973e21581b082a",
+        "fight_ufcstats_id": "1f973e21581b082a",
+        "fighter_a_name": "Fabia Sintes",
+        "fighter_b_name": "Michael Aljarouj",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/809ebb0cfdd01ce2",
+        "fight_ufcstats_id": "809ebb0cfdd01ce2",
+        "fighter_a_name": "Nora Cornolle",
+        "fighter_b_name": "Klaudia Sygula",
+        "weight_class": "Women's Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/e5fd7ef7ccf955b8",
+        "fight_ufcstats_id": "e5fd7ef7ccf955b8",
+        "fighter_a_name": "Matthieu Duclos",
+        "fighter_b_name": "Luis Felipe Dias",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/9226a13d001b49ec",
+        "fight_ufcstats_id": "9226a13d001b49ec",
+        "fighter_a_name": "Delphine Benouaich",
+        "fighter_b_name": "Sofia Montenegro",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 789
+  },
+  {
+    "date": "2026-09-12",
+    "url": "http://ufcstats.com/event-details/638cfec7ec559d6e",
+    "name": "Noche UFC: Silva vs. Delgado",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/034c04e480d87b8f",
+        "fight_ufcstats_id": "034c04e480d87b8f",
+        "fighter_a_name": "Jean Silva",
+        "fighter_b_name": "Jose Delgado",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/1aa008d8597a73b8",
+        "fight_ufcstats_id": "1aa008d8597a73b8",
+        "fighter_a_name": "Brandon Moreno",
+        "fighter_b_name": "Joseph Morales",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/1fca7dfa9e1e15cb",
+        "fight_ufcstats_id": "1fca7dfa9e1e15cb",
+        "fighter_a_name": "Tommy McMillen",
+        "fighter_b_name": "Marwan Rahiki",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/d9712b45c094730e",
+        "fight_ufcstats_id": "d9712b45c094730e",
+        "fighter_a_name": "Alexa Grasso",
+        "fighter_b_name": "Manon Fiorot",
+        "weight_class": "Women's Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/606639bf387f60e2",
+        "fight_ufcstats_id": "606639bf387f60e2",
+        "fighter_a_name": "Curtis Blaydes",
+        "fighter_b_name": "Waldo Cortes Acosta",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/51caa91f68873cf5",
+        "fight_ufcstats_id": "51caa91f68873cf5",
+        "fighter_a_name": "David Martinez",
+        "fighter_b_name": "Dan Ige",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/f154037892b9fb94",
+        "fight_ufcstats_id": "f154037892b9fb94",
+        "fighter_a_name": "Tim Elliott",
+        "fighter_b_name": "Edgar Chairez",
+        "weight_class": "Catch Weight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/046c22f769fd8300",
+        "fight_ufcstats_id": "046c22f769fd8300",
+        "fighter_a_name": "Ignacio Bahamondes",
+        "fighter_b_name": "Muslim Salikhov",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/9a0e77ecd1b7f04e",
+        "fight_ufcstats_id": "9a0e77ecd1b7f04e",
+        "fighter_a_name": "Yousri Belgaroui",
+        "fighter_b_name": "Djorden Santos",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/0aa849ca85e4355a",
+        "fight_ufcstats_id": "0aa849ca85e4355a",
+        "fighter_a_name": "Tommy Gantt",
+        "fighter_b_name": "Drakkar Klose",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/d0d48877bf3724d1",
+        "fight_ufcstats_id": "d0d48877bf3724d1",
+        "fighter_a_name": "Rongzhu",
+        "fighter_b_name": "Rafa Garcia",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/5a91827fe8c1dc26",
+        "fight_ufcstats_id": "5a91827fe8c1dc26",
+        "fighter_a_name": "Sean King III",
+        "fighter_b_name": "Jessie Rosas",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/64da2e60f1b472fa",
+        "fight_ufcstats_id": "64da2e60f1b472fa",
+        "fighter_a_name": "Regina Tarin",
+        "fighter_b_name": "JJ Aldrich",
+        "weight_class": "Women's Flyweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 790
+  },
+  {
+    "date": "2026-09-19",
+    "url": "http://ufcstats.com/event-details/8a0a35e7c74bebcc",
+    "name": "UFC 331: Van vs. Pantoja 2",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/568ec6af4008355a",
+        "fight_ufcstats_id": "568ec6af4008355a",
+        "fighter_a_name": "Joshua Van",
+        "fighter_b_name": "Alexandre Pantoja",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/fe612d20eec7ef35",
+        "fight_ufcstats_id": "fe612d20eec7ef35",
+        "fighter_a_name": "Arman Tsarukyan",
+        "fighter_b_name": "Mauricio Ruffy",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/f7810c98786c3dd8",
+        "fight_ufcstats_id": "f7810c98786c3dd8",
+        "fighter_a_name": "Patricio Pitbull",
+        "fighter_b_name": "Dooho Choi",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/023ce4fa7b7b76f9",
+        "fight_ufcstats_id": "023ce4fa7b7b76f9",
+        "fighter_a_name": "Sean Sharaf",
+        "fighter_b_name": "Gable Steveson",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/196c64693a2ce308",
+        "fight_ufcstats_id": "196c64693a2ce308",
+        "fighter_a_name": "Alonzo Menifield",
+        "fighter_b_name": "Iwo Baraniewski",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/d0361fe28d05a0b5",
+        "fight_ufcstats_id": "d0361fe28d05a0b5",
+        "fighter_a_name": "Marlon Vera",
+        "fighter_b_name": "Charles Jourdain",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/3f2d637ffb324a51",
+        "fight_ufcstats_id": "3f2d637ffb324a51",
+        "fighter_a_name": "Robelis Despaigne",
+        "fighter_b_name": "Tai Tuivasa",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/d89cc2cb92cd8407",
+        "fight_ufcstats_id": "d89cc2cb92cd8407",
+        "fighter_a_name": "Michael Aswell Jr.",
+        "fighter_b_name": "JooSang Yoo",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/51789f77811b1817",
+        "fight_ufcstats_id": "51789f77811b1817",
+        "fighter_a_name": "Ryan Gandra",
+        "fighter_b_name": "Ozzy Diaz",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/9be47241c960d082",
+        "fight_ufcstats_id": "9be47241c960d082",
+        "fighter_a_name": "Edmen Shahbazyan",
+        "fighter_b_name": "Brunno Ferreira",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/73304588cef4f88b",
+        "fight_ufcstats_id": "73304588cef4f88b",
+        "fighter_a_name": "Casey O'Neill",
+        "fighter_b_name": "Eduarda Moura",
+        "weight_class": "Women's Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/2e35163040eb3189",
+        "fight_ufcstats_id": "2e35163040eb3189",
+        "fighter_a_name": "Joanderson Brito",
+        "fighter_b_name": "Giga Chikadze",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 791
+  },
+  {
+    "date": "2026-09-26",
+    "url": "http://ufcstats.com/event-details/7e654edcddd71550",
+    "name": "UFC Fight Night: Rosas Jr. vs. Barcelos",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/0e55d8a3d7a73912",
+        "fight_ufcstats_id": "0e55d8a3d7a73912",
+        "fighter_a_name": "Raul Rosas Jr.",
+        "fighter_b_name": "Raoni Barcelos",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/5e5d01e437bced71",
+        "fight_ufcstats_id": "5e5d01e437bced71",
+        "fighter_a_name": "Ailin Perez",
+        "fighter_b_name": "Norma Dumont",
+        "weight_class": "Women's Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/7c954175878dd610",
+        "fight_ufcstats_id": "7c954175878dd610",
+        "fighter_a_name": "Luis Hernandez",
+        "fighter_b_name": "Sedriques Dumas",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/3a70ed81e5611d24",
+        "fight_ufcstats_id": "3a70ed81e5611d24",
+        "fighter_a_name": "Ilimbek Akylbek",
+        "fighter_b_name": "Mahammadali Osmanli",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/7bff1b7a45666e98",
+        "fight_ufcstats_id": "7bff1b7a45666e98",
+        "fighter_a_name": "Tina Black",
+        "fighter_b_name": "Melissa Amaya",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/29423f522e76f12e",
+        "fight_ufcstats_id": "29423f522e76f12e",
+        "fighter_a_name": "Brady Hiestand",
+        "fighter_b_name": "Rinya Nakamura",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/5a5395d939bb3ff3",
+        "fight_ufcstats_id": "5a5395d939bb3ff3",
+        "fighter_a_name": "Rodolfo Vieira",
+        "fighter_b_name": "Robert Bryczek",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/30b73c201daa089c",
+        "fight_ufcstats_id": "30b73c201daa089c",
+        "fighter_a_name": "Christian Edwards",
+        "fighter_b_name": "Rodolfo Bellato",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/15d95453729f4c2c",
+        "fight_ufcstats_id": "15d95453729f4c2c",
+        "fighter_a_name": "Elves Brener",
+        "fighter_b_name": "Josiah Harrell",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/9037b26e92e25357",
+        "fight_ufcstats_id": "9037b26e92e25357",
+        "fighter_a_name": "Montel Jackson",
+        "fighter_b_name": "Ricky Simon",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/577011f3bbcf7f91",
+        "fight_ufcstats_id": "577011f3bbcf7f91",
+        "fighter_a_name": "Alatengheili",
+        "fighter_b_name": "John Castaneda",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/f34e58d365bb37b1",
+        "fight_ufcstats_id": "f34e58d365bb37b1",
+        "fighter_a_name": "Yazmin Jauregui",
+        "fighter_b_name": "Vanessa Demopoulos",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 792
+  },
+  {
+    "date": "2026-10-03",
+    "url": "http://ufcstats.com/event-details/ad3fdba28a7540cf",
+    "name": "UFC 332: Silva vs. Wang",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/3f804eec9183e597",
+        "fight_ufcstats_id": "3f804eec9183e597",
+        "fighter_a_name": "Natalia Silva",
+        "fighter_b_name": "Wang Cong",
+        "weight_class": "Women's Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/514366f770553cc9",
+        "fight_ufcstats_id": "514366f770553cc9",
+        "fighter_a_name": "Payton Talbott",
+        "fighter_b_name": "Deiveson Figueiredo",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/c93d7f60674df307",
+        "fight_ufcstats_id": "c93d7f60674df307",
+        "fighter_a_name": "Esteban Ribovics",
+        "fighter_b_name": "King Green",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/a7c8722ad85eee5f",
+        "fight_ufcstats_id": "a7c8722ad85eee5f",
+        "fighter_a_name": "Roberto Soldic",
+        "fighter_b_name": "Khaos Williams",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/ec45db01699c4b05",
+        "fight_ufcstats_id": "ec45db01699c4b05",
+        "fighter_a_name": "Roman Kopylov",
+        "fighter_b_name": "Ateba Gautier",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/54bbe6d1eb248128",
+        "fight_ufcstats_id": "54bbe6d1eb248128",
+        "fighter_a_name": "Imanol Rodriguez",
+        "fighter_b_name": "Alden Coria",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/31b85cd63fb291ed",
+        "fight_ufcstats_id": "31b85cd63fb291ed",
+        "fighter_a_name": "Damian Pinas",
+        "fighter_b_name": "Andrey Pulyaev",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/041f9b7dd3542fa6",
+        "fight_ufcstats_id": "041f9b7dd3542fa6",
+        "fighter_a_name": "Marcus McGhee",
+        "fighter_b_name": "Anthony Romero",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/bd673bf80b95d350",
+        "fight_ufcstats_id": "bd673bf80b95d350",
+        "fighter_a_name": "Anthony Wint",
+        "fighter_b_name": "Lucas Armand",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/e92092a37dc1cfc8",
+        "fight_ufcstats_id": "e92092a37dc1cfc8",
+        "fighter_a_name": "Johnny Walker",
+        "fighter_b_name": "Mick Parkin",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/bc35fb29afba68b9",
+        "fight_ufcstats_id": "bc35fb29afba68b9",
+        "fighter_a_name": "Jacobe Smith",
+        "fighter_b_name": "Bruce Whitehead",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/d0d2339f56681707",
+        "fight_ufcstats_id": "d0d2339f56681707",
+        "fighter_a_name": "Alexander Hernandez",
+        "fighter_b_name": "Rafael Dos Anjos",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/bf93e735845cb960",
+        "fight_ufcstats_id": "bf93e735845cb960",
+        "fighter_a_name": "Ismail Naurdiev",
+        "fighter_b_name": "Marvin Vettori",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/e87db876810cbc3c",
+        "fight_ufcstats_id": "e87db876810cbc3c",
+        "fighter_a_name": "Eric Nolan",
+        "fighter_b_name": "Court McGee",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 793
+  },
+  {
+    "date": "2026-10-10",
+    "url": "http://ufcstats.com/event-details/7f98d9d5a10fa25c",
+    "name": "UFC Fight Night: Allen vs. Duncan",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/7db1a3dac7e343e7",
+        "fight_ufcstats_id": "7db1a3dac7e343e7",
+        "fighter_a_name": "Brendan Allen",
+        "fighter_b_name": "Christian Leroy Duncan",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/295339c08c80a3cf",
+        "fight_ufcstats_id": "295339c08c80a3cf",
+        "fighter_a_name": "Jai Herbert",
+        "fighter_b_name": "Matheus Camilo",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/4f0f783503d5b5c4",
+        "fight_ufcstats_id": "4f0f783503d5b5c4",
+        "fighter_a_name": "Loopy Godinez",
+        "fighter_b_name": "Ketlen Souza",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/e8710a6236db464e",
+        "fight_ufcstats_id": "e8710a6236db464e",
+        "fighter_a_name": "Andre Fili",
+        "fighter_b_name": "Kai Kamaka III",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/c56bbc28d155f846",
+        "fight_ufcstats_id": "c56bbc28d155f846",
+        "fighter_a_name": "Otari Tanzilovi",
+        "fighter_b_name": "Malcolm Wellmaker",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/eda03e3ddf74d1cd",
+        "fight_ufcstats_id": "eda03e3ddf74d1cd",
+        "fighter_a_name": "Julius Walker",
+        "fighter_b_name": "Gerald Meerschaert",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/254ace2091125fc6",
+        "fight_ufcstats_id": "254ace2091125fc6",
+        "fighter_a_name": "Francisco Prado",
+        "fighter_b_name": "Ismael Bonfim",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/e5496bb07c76d010",
+        "fight_ufcstats_id": "e5496bb07c76d010",
+        "fighter_a_name": "Niko Price",
+        "fighter_b_name": "Leon Shahbazyan",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/ab17995c72396061",
+        "fight_ufcstats_id": "ab17995c72396061",
+        "fighter_a_name": "Brendson Ribeiro",
+        "fighter_b_name": "Felipe Franco",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/e997bc8caf59cf03",
+        "fight_ufcstats_id": "e997bc8caf59cf03",
+        "fighter_a_name": "Allen Frye Jr.",
+        "fighter_b_name": "RJ Harris",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/335b3ce2b5c0a3cd",
+        "fight_ufcstats_id": "335b3ce2b5c0a3cd",
+        "fighter_a_name": "Alice Pereira",
+        "fighter_b_name": "Daria Zhelezniakova",
+        "weight_class": "Women's Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/e556bdf83f767d4b",
+        "fight_ufcstats_id": "e556bdf83f767d4b",
+        "fighter_a_name": "Ernesta Kareckaite",
+        "fighter_b_name": "Melissa Gatto",
+        "weight_class": "Women's Flyweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 794
+  },
+  {
+    "date": "2026-10-17",
+    "url": "http://ufcstats.com/event-details/55e94a9b525dcf45",
+    "name": "UFC Fight Night: Buckley vs. Malott",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/c20c949ceba035f3",
+        "fight_ufcstats_id": "c20c949ceba035f3",
+        "fighter_a_name": "Mike Malott",
+        "fighter_b_name": "Joaquin Buckley",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/16f8c3c83d56a25a",
+        "fight_ufcstats_id": "16f8c3c83d56a25a",
+        "fighter_a_name": "Jasmine Jasudavicius",
+        "fighter_b_name": "Erin Blanchfield",
+        "weight_class": "Women's Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/3f8c17d553845f70",
+        "fight_ufcstats_id": "3f8c17d553845f70",
+        "fighter_a_name": "Cristian Perez",
+        "fighter_b_name": "Kyle Nelson",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/250651ba9f60e12f",
+        "fight_ufcstats_id": "250651ba9f60e12f",
+        "fighter_a_name": "Marc-Andre Barriault",
+        "fighter_b_name": "Kyle Daukaus",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/5192be72d199804c",
+        "fight_ufcstats_id": "5192be72d199804c",
+        "fighter_a_name": "Timmy Cuamba",
+        "fighter_b_name": "Louis Jourdain",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/49707683a6ebf34c",
+        "fight_ufcstats_id": "49707683a6ebf34c",
+        "fighter_a_name": "Mandel Nallo",
+        "fighter_b_name": "Nate Landwehr",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/856716a6ee05e0ca",
+        "fight_ufcstats_id": "856716a6ee05e0ca",
+        "fighter_a_name": "Tanner Boser",
+        "fighter_b_name": "Jhonata Diniz",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/b6ab5f1be3d3eb9e",
+        "fight_ufcstats_id": "b6ab5f1be3d3eb9e",
+        "fighter_a_name": "Nick Galanti",
+        "fighter_b_name": "Julien Leblanc",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/88247eaef34c209b",
+        "fight_ufcstats_id": "88247eaef34c209b",
+        "fighter_a_name": "Joel Faglier",
+        "fighter_b_name": "Javad Mahjoub",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/d9b442194ca25bd9",
+        "fight_ufcstats_id": "d9b442194ca25bd9",
+        "fighter_a_name": "Katlyn Cerminara",
+        "fighter_b_name": "Mackenzie Stiller",
+        "weight_class": "Women's Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/fb6b38c62d1a78be",
+        "fight_ufcstats_id": "fb6b38c62d1a78be",
+        "fighter_a_name": "Steven Koslow",
+        "fighter_b_name": "Chad Anheliger",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/f07778a744322922",
+        "fight_ufcstats_id": "f07778a744322922",
+        "fighter_a_name": "Chelsea Chandler",
+        "fighter_b_name": "Melissa Croden",
+        "weight_class": "Women's Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/0768a3792443212d",
+        "fight_ufcstats_id": "0768a3792443212d",
+        "fighter_a_name": "SuYoung You",
+        "fighter_b_name": "Cody Chovancek",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 795
+  },
+  {
+    "date": "2026-10-24",
+    "url": "http://ufcstats.com/event-details/cc18abc046b382c9",
+    "name": "UFC 333: Volkanovski vs. Evloev",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/ce1388d6c7651d2e",
+        "fight_ufcstats_id": "ce1388d6c7651d2e",
+        "fighter_a_name": "Alexander Volkanovski",
+        "fighter_b_name": "Movsar Evloev",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/e262f5e588b149a6",
+        "fight_ufcstats_id": "e262f5e588b149a6",
+        "fighter_a_name": "Petr Yan",
+        "fighter_b_name": "Merab Dvalishvili",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/b9004bd72276a190",
+        "fight_ufcstats_id": "b9004bd72276a190",
+        "fighter_a_name": "Lone'er Kavanagh",
+        "fighter_b_name": "Ramazan Temirov",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/8788a6dda6e64aff",
+        "fight_ufcstats_id": "8788a6dda6e64aff",
+        "fighter_a_name": "Alexander Volkov",
+        "fighter_b_name": "Rizvan Kuniev",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/8271c52b2987e021",
+        "fight_ufcstats_id": "8271c52b2987e021",
+        "fighter_a_name": "Aaron Pico",
+        "fighter_b_name": "Losene Keita",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/c6bcc7e9fb90da47",
+        "fight_ufcstats_id": "c6bcc7e9fb90da47",
+        "fighter_a_name": "Dominick Reyes",
+        "fighter_b_name": "Azamat Murzakanov",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/6193cd89b1cd9a9e",
+        "fight_ufcstats_id": "6193cd89b1cd9a9e",
+        "fighter_a_name": "Abdul Rakhman Yakhyaev",
+        "fighter_b_name": "Nikita Krylov",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/69aec85e917d47e6",
+        "fight_ufcstats_id": "69aec85e917d47e6",
+        "fighter_a_name": "Abus Magomedov",
+        "fighter_b_name": "Cam Rowston",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/c70b4b6a8a5a3abb",
+        "fight_ufcstats_id": "c70b4b6a8a5a3abb",
+        "fighter_a_name": "Grant Dawson",
+        "fighter_b_name": "Nurullo Aliev",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/411ec0a245687c49",
+        "fight_ufcstats_id": "411ec0a245687c49",
+        "fighter_a_name": "Colby Thicknesse",
+        "fighter_b_name": "Asaf Chopurov",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/23a6bddecfa23fcd",
+        "fight_ufcstats_id": "23a6bddecfa23fcd",
+        "fighter_a_name": "Abubakar Vagaev",
+        "fighter_b_name": "Jacob Malkoun",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/1fa88509d87cc05e",
+        "fight_ufcstats_id": "1fa88509d87cc05e",
+        "fighter_a_name": "Daniel Santos",
+        "fighter_b_name": "Bolaji Oki",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/02df66c779a72260",
+        "fight_ufcstats_id": "02df66c779a72260",
+        "fighter_a_name": "Kody Steele",
+        "fighter_b_name": "Noah Gugnon",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/4081a5fe66569321",
+        "fight_ufcstats_id": "4081a5fe66569321",
+        "fighter_a_name": "Iasmin Lucindo",
+        "fighter_b_name": "Nicolle Caliari",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 796
+  },
+  {
+    "date": "2026-10-31",
+    "url": "http://ufcstats.com/event-details/0a66de3a797cf73a",
+    "name": "UFC Fight Night: Moicano vs. Nolan",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/6d7244be5589953c",
+        "fight_ufcstats_id": "6d7244be5589953c",
+        "fighter_a_name": "Tom Nolan",
+        "fighter_b_name": "Renato Moicano",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/d37d3af2529c3fd5",
+        "fight_ufcstats_id": "d37d3af2529c3fd5",
+        "fighter_a_name": "Jacobe Smith",
+        "fighter_b_name": "Randy Brown",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/b74a628c5fa4ce55",
+        "fight_ufcstats_id": "b74a628c5fa4ce55",
+        "fighter_a_name": "Cody Durden",
+        "fighter_b_name": "Ode Osbourne",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/d08ad0f685b82b5b",
+        "fight_ufcstats_id": "d08ad0f685b82b5b",
+        "fighter_a_name": "Luana Santos",
+        "fighter_b_name": "Yana Santos",
+        "weight_class": "Women's Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/a7b3c1386172d083",
+        "fight_ufcstats_id": "a7b3c1386172d083",
+        "fighter_a_name": "Jean-Paul Lebosnoyani",
+        "fighter_b_name": "Farman Hasanov",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/b7f8e619c7d9a7de",
+        "fight_ufcstats_id": "b7f8e619c7d9a7de",
+        "fighter_a_name": "Dakota Hope",
+        "fighter_b_name": "Francis Marshall",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/8b2fcf7f83bf72b6",
+        "fight_ufcstats_id": "8b2fcf7f83bf72b6",
+        "fighter_a_name": "Rodrigo Sezinando",
+        "fighter_b_name": "Theodor Berggren",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/52d61656f77f6650",
+        "fight_ufcstats_id": "52d61656f77f6650",
+        "fighter_a_name": "Julian Erosa",
+        "fighter_b_name": "JeongYeong Lee",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/b6cee8bf625cc566",
+        "fight_ufcstats_id": "b6cee8bf625cc566",
+        "fighter_a_name": "Zach Reese",
+        "fighter_b_name": "Mickey Gall",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/f9bda28454d49c78",
+        "fight_ufcstats_id": "f9bda28454d49c78",
+        "fighter_a_name": "Joe Kropschot",
+        "fighter_b_name": "Nick Klein",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/78b166a244a2b534",
+        "fight_ufcstats_id": "78b166a244a2b534",
+        "fighter_a_name": "Piera Rodriguez",
+        "fighter_b_name": "Talita Alencar",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/1bf2edb30de4c976",
+        "fight_ufcstats_id": "1bf2edb30de4c976",
+        "fighter_a_name": "Lucia Szabova",
+        "fighter_b_name": "Tainara Lisboa",
+        "weight_class": "Women's Flyweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 797
+  },
+  {
+    "date": "2026-11-07",
+    "url": "http://ufcstats.com/event-details/110404b505fb562c",
+    "name": "UFC Fight Night: Cortes Acosta vs. Walker",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/4e6c304705f82ce0",
+        "fight_ufcstats_id": "4e6c304705f82ce0",
+        "fighter_a_name": "Johnny Walker",
+        "fighter_b_name": "Waldo Cortes Acosta",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/588347615984ec29",
+        "fight_ufcstats_id": "588347615984ec29",
+        "fighter_a_name": "Tatiana Suarez",
+        "fighter_b_name": "Virna Jandiroba",
+        "weight_class": "Women's Strawweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/1f9c3310eeb1fb93",
+        "fight_ufcstats_id": "1f9c3310eeb1fb93",
+        "fighter_a_name": "Elijah Smith",
+        "fighter_b_name": "Davey Grant",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/1955773d3e42a616",
+        "fight_ufcstats_id": "1955773d3e42a616",
+        "fighter_a_name": "Lucas Fernando",
+        "fighter_b_name": "Billy Elekana",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/d5bb4cadca484a31",
+        "fight_ufcstats_id": "d5bb4cadca484a31",
+        "fighter_a_name": "Nina Milosevic",
+        "fighter_b_name": "Priscila Cachoeira",
+        "weight_class": "Women's Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/beda278798850354",
+        "fight_ufcstats_id": "beda278798850354",
+        "fighter_a_name": "Mitch Raposo",
+        "fighter_b_name": "Marcos Degli",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/85d62e821823ba69",
+        "fight_ufcstats_id": "85d62e821823ba69",
+        "fighter_a_name": "Ollie Schmid",
+        "fighter_b_name": "Keiichiro Nakamura",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/a21a21810258623e",
+        "fight_ufcstats_id": "a21a21810258623e",
+        "fighter_a_name": "Thomas Petersen",
+        "fighter_b_name": "Gabriel Lorenco",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/1452e906a169875d",
+        "fight_ufcstats_id": "1452e906a169875d",
+        "fighter_a_name": "Karine Silva",
+        "fighter_b_name": "Gabriella Fernandes",
+        "weight_class": "Women's Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/9f33576489a0370c",
+        "fight_ufcstats_id": "9f33576489a0370c",
+        "fighter_a_name": "Murtazali Magomedov",
+        "fighter_b_name": "Jose Delano",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/397399a62874a00e",
+        "fight_ufcstats_id": "397399a62874a00e",
+        "fighter_a_name": "Austin Bashi",
+        "fighter_b_name": "Carlos Calderon",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/869c3394cadfb23c",
+        "fight_ufcstats_id": "869c3394cadfb23c",
+        "fighter_a_name": "Andre Petroski",
+        "fighter_b_name": "Mantas Kondratavicius",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/cd446b8759b30093",
+        "fight_ufcstats_id": "cd446b8759b30093",
+        "fighter_a_name": "Seokhyeon Ko",
+        "fighter_b_name": "Wellington Turman",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/e2cd8521c8ba55b2",
+        "fight_ufcstats_id": "e2cd8521c8ba55b2",
+        "fighter_a_name": "Jose Souza",
+        "fighter_b_name": "Jonny Parsons",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 798
+  },
+  {
+    "date": "2026-11-14",
+    "url": "http://ufcstats.com/event-details/402ea3b5ee233852",
+    "name": "UFC 334: Gane vs. Hokit",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/30dbf1eceb2e1f8d",
+        "fight_ufcstats_id": "30dbf1eceb2e1f8d",
+        "fighter_a_name": "Ciryl Gane",
+        "fighter_b_name": "Josh Hokit",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/32112fd0aaf7fba2",
+        "fight_ufcstats_id": "32112fd0aaf7fba2",
+        "fighter_a_name": "Kayla Harrison",
+        "fighter_b_name": "Amanda Nunes",
+        "weight_class": "Women's Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/b8e1d974531a3d86",
+        "fight_ufcstats_id": "b8e1d974531a3d86",
+        "fighter_a_name": "Caio Borralho",
+        "fighter_b_name": "Yousri Belgaroui",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/79c49d244eab9005",
+        "fight_ufcstats_id": "79c49d244eab9005",
+        "fighter_a_name": "Uros Medic",
+        "fighter_b_name": "Kevin Holland",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/fdefe4d1a8ef2997",
+        "fight_ufcstats_id": "fdefe4d1a8ef2997",
+        "fighter_a_name": "Luis Gurule",
+        "fighter_b_name": "Bilal Hasan",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/7c4d24762cdfdae5",
+        "fight_ufcstats_id": "7c4d24762cdfdae5",
+        "fighter_a_name": "Stephen Thompson",
+        "fighter_b_name": "Charles Radtke",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/f11b0e41c0c97900",
+        "fight_ufcstats_id": "f11b0e41c0c97900",
+        "fighter_a_name": "Chris Duncan",
+        "fighter_b_name": "Drew Dober",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/cb2fd3afd5031f0d",
+        "fight_ufcstats_id": "cb2fd3afd5031f0d",
+        "fighter_a_name": "Terrance McKinney",
+        "fighter_b_name": "Jim Miller",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/2a4b33c38e7b16b0",
+        "fight_ufcstats_id": "2a4b33c38e7b16b0",
+        "fighter_a_name": "Cesar Almeida",
+        "fighter_b_name": "Donte Johnson",
+        "weight_class": "Catch Weight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/9dbb5ad42f7801f9",
+        "fight_ufcstats_id": "9dbb5ad42f7801f9",
+        "fighter_a_name": "Melquizael Costa",
+        "fighter_b_name": "Jared Gordon",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/f24ca8e51be2ba77",
+        "fight_ufcstats_id": "f24ca8e51be2ba77",
+        "fighter_a_name": "Bia Mesquita",
+        "fighter_b_name": "Macy Chiasson",
+        "weight_class": "Women's Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/93d70d9869c66ed1",
+        "fight_ufcstats_id": "93d70d9869c66ed1",
+        "fighter_a_name": "Juan Diaz",
+        "fighter_b_name": "Alatengheili",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/aad8a97d1a0852a0",
+        "fight_ufcstats_id": "aad8a97d1a0852a0",
+        "fighter_a_name": "Evan Elder",
+        "fighter_b_name": "Samuel Sanches",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 799
+  },
+  {
+    "date": "2026-11-21",
+    "url": "http://ufcstats.com/event-details/cbf69fa846c7e3ee",
+    "name": "UFC Fight Night: Prochazka vs. Stirling",
+    "bouts": [
+      {
+        "fight_url": "http://ufcstats.com/fight-details/7de3df8199eafe71",
+        "fight_ufcstats_id": "7de3df8199eafe71",
+        "fighter_a_name": "Navajo Stirling",
+        "fighter_b_name": "Jiri Prochazka",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/07ea5460ba2f04c6",
+        "fight_ufcstats_id": "07ea5460ba2f04c6",
+        "fighter_a_name": "Kevin Vallejos",
+        "fighter_b_name": "Aljamain Sterling",
+        "weight_class": "Featherweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/739aaa5e3a1e5ed1",
+        "fight_ufcstats_id": "739aaa5e3a1e5ed1",
+        "fighter_a_name": "Dan Hooker",
+        "fighter_b_name": "Brian Ortega",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/c74522e1edb21972",
+        "fight_ufcstats_id": "c74522e1edb21972",
+        "fighter_a_name": "Kyoji Horiguchi",
+        "fighter_b_name": "Asu Almabayev",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/7ba7765e1a7cd03f",
+        "fight_ufcstats_id": "7ba7765e1a7cd03f",
+        "fighter_a_name": "Ikram Aliskerov",
+        "fighter_b_name": "Jared Cannonier",
+        "weight_class": "Middleweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/2b56b3fec86892ef",
+        "fight_ufcstats_id": "2b56b3fec86892ef",
+        "fighter_a_name": "Santiago Luna",
+        "fighter_b_name": "Aleksandre Topuria",
+        "weight_class": "Bantamweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/351ea63e6b4b119a",
+        "fight_ufcstats_id": "351ea63e6b4b119a",
+        "fighter_a_name": "Tallison Teixeira",
+        "fighter_b_name": "Shamil Gaziev",
+        "weight_class": "Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/70a8f7eec6ea77ab",
+        "fight_ufcstats_id": "70a8f7eec6ea77ab",
+        "fighter_a_name": "Amir Albazi",
+        "fighter_b_name": "Alessandro Costa",
+        "weight_class": "Flyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/16abc15d8c49da5c",
+        "fight_ufcstats_id": "16abc15d8c49da5c",
+        "fighter_a_name": "Tahir Abdullayev",
+        "fighter_b_name": "Jake Matthews",
+        "weight_class": "Welterweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/0488c8d91361ad0f",
+        "fight_ufcstats_id": "0488c8d91361ad0f",
+        "fighter_a_name": "Dom Mar Fan",
+        "fighter_b_name": "Nikolas Motta",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/c3fa8091bc2428d7",
+        "fight_ufcstats_id": "c3fa8091bc2428d7",
+        "fighter_a_name": "Diyar Nurgozhay",
+        "fighter_b_name": "Alik Lorenz",
+        "weight_class": "Light Heavyweight",
+        "is_title_fight": false
+      },
+      {
+        "fight_url": "http://ufcstats.com/fight-details/3ea07d2afb794f82",
+        "fight_ufcstats_id": "3ea07d2afb794f82",
+        "fighter_a_name": "John Mitchell",
+        "fighter_b_name": "Shoaib Yousaf",
+        "weight_class": "Lightweight",
+        "is_title_fight": false
+      }
+    ],
+    "event_id": 800
+  }
+]

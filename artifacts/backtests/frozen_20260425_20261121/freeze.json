@@ -1,0 +1,31 @@
+{
+  "commit": "f699b13",
+  "frozen_at": "2026-11-22T04:25:07.672469+00:00",
+  "evaluation_start": "2026-04-26",
+  "evaluation_end": "2026-11-21",
+  "selection": "Unmodified default seven-member event-bootstrap ensemble; isotonic; same-split seed-42 single comparator; no tuning",
+  "files": {
+    "ensemble/member_5.json": "69323b70ae6166ea67f03910ea6eb54db9b66c40dd099decde174f932c5c3a43",
+    "ensemble/metrics.json": "a3fe408c360d4891a78d938311730018dacf8ac72330d5a4b178ec0b083f3047",
+    "ensemble/imputer_5.joblib": "ef47b28aea7c9e60f0ccfd890c2634ff85fbd67ea1d3ea3a0d67284a9f40588a",
+    "ensemble/imputer_7.joblib": "be4cff786de1f740a96ecbb3c91d3d1d7a92dae0cd37da3ff9dbd7b8e9ea0ed8",
+    "ensemble/calibrator.joblib": "b92c07fe19a5e5ce91f431ca322a7e0e5fa24ce75f18bbbcc442214444362d5b",
+    "ensemble/member_4.json": "eeeff9e90066de89a211146d81bf4252bc73d735e94de194f6da2d4c6967cb7e",
+    "ensemble/imputer_3.joblib": "114d8d7889a835c85fa06e059aaf1dcb6d9d0b4d30a344b2afcf30e686575ac9",
+    "ensemble/member_3.json": "cadde7b5216320c452e4485954c8e8da0627ca77556263aca037dbcc9f6163fd",
+    "ensemble/member_2.json": "d6ea71fa91b64917f2e8e9ff00b0e9b0277fe55b6a8dde180a68289a1253bc21",
+    "ensemble/imputer_1.joblib": "1b4fe1f0e73a8ee92913d2a559e8e0a8779dbf9880716e9fa06e714f43368037",
+    "ensemble/imputer_4.joblib": "16178d28fe4a80db648a8e6049e474cab5ea9453b5622e377bed26f479c4b52e",
+    "ensemble/test_predictions_bout_level.csv": "777263c58b8288b42d4faec0cecd55d1eb5ae4caa836fd38ad2f79bd87cec98f",
+    "ensemble/member_1.json": "1eea572cd59a15ff293e1b7fd8a78463e0e27d82e0b4681b68dc9a5b93a9dcb3",
+    "ensemble/member_0.json": "e67425c69b8b0002c6f086dd675940f3386d883842fb9b36b7e4678ea0a01a2a",
+    "ensemble/manifest.json": "a4476b155844312ddb6577c813d472dfc5390f15fd4a520f294cd1ea4834c7fe",
+    "ensemble/imputer_6.joblib": "85784457ce92e74de3a97409cf6bdf4307c0fba0ce48265a046fec3666782101",
+    "ensemble/single_calibrator.joblib": "f1676e8078ac43bb94bfa594968c8d62b1b480bacc560de7049d204837c81304",
+    "ensemble/calibration_predictions_bout_level.csv": "3b745f0a9d6e7194504005db292a5f82bd6134450c846e2bb43c95a636f5d46e",
+    "ensemble/member_7.json": "865f335ca400c81daca3444c8d8c9570aec7f589a8381cfe0edea4a13711f129",
+    "ensemble/imputer_2.joblib": "6ab8a1cb4ddd7d6a7a9df8e7d5c2d5e7259adcf1a6eb20166ff604b0c24432f6",
+    "ensemble/imputer_0.joblib": "94d40fcdfe5d05098422f8253d837dd1dc3cd1cff9a1b96720700b70073b2c89",
+    "ensemble/member_6.json": "22048fcbfb3320f7d49687b45c8385654c753995f043b783ab92faf1468bd5db"
+  }
+}

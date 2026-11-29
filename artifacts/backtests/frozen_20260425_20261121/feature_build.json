@@ -1,0 +1,16 @@
+{
+  "snapshots": {
+    "eligible_bouts_seen": 304,
+    "snapshots_created": 608,
+    "snapshots_updated": 0,
+    "snapshots_skipped": 0,
+    "failed": 0
+  },
+  "features": {
+    "eligible_bouts_seen": 304,
+    "feature_rows_created": 304,
+    "feature_rows_updated": 0,
+    "skipped": 0,
+    "failed": 0
+  }
+}

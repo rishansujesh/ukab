@@ -1,0 +1,354 @@
+event_date,event,ufcstats_id,bout_id,disposition,total_stat_rows
+2026-05-02,UFC Fight Night: Della Maddalena vs. Prates,eb6d9fef6c374830,8664,eligible_scored,2
+2026-05-02,UFC Fight Night: Della Maddalena vs. Prates,5c7c38dece435cde,8665,eligible_scored,2
+2026-05-02,UFC Fight Night: Della Maddalena vs. Prates,afec383a96893ec5,8666,eligible_scored,2
+2026-05-02,UFC Fight Night: Della Maddalena vs. Prates,cfc884a249141cba,8667,eligible_scored,2
+2026-05-02,UFC Fight Night: Della Maddalena vs. Prates,a564219e7a964aa6,8668,eligible_scored,2
+2026-05-02,UFC Fight Night: Della Maddalena vs. Prates,2afaa97901d5587c,8669,eligible_scored,2
+2026-05-02,UFC Fight Night: Della Maddalena vs. Prates,46181797eb543a0b,8670,eligible_scored,2
+2026-05-02,UFC Fight Night: Della Maddalena vs. Prates,1cb0711cd49dd95e,8671,eligible_scored,2
+2026-05-02,UFC Fight Night: Della Maddalena vs. Prates,edff38661bf2866b,8672,eligible_scored,2
+2026-05-02,UFC Fight Night: Della Maddalena vs. Prates,00bde62cac38e5e9,8673,eligible_scored,2
+2026-05-02,UFC Fight Night: Della Maddalena vs. Prates,827c64369b374989,8674,eligible_scored,2
+2026-05-02,UFC Fight Night: Della Maddalena vs. Prates,7ac4ae301ed699ab,8675,eligible_scored,2
+2026-05-02,UFC Fight Night: Della Maddalena vs. Prates,610a640a0cd81ce5,8676,eligible_scored,2
+2026-05-09,UFC 328: Chimaev vs. Strickland,70f1621080b3435c,8677,eligible_scored,2
+2026-05-09,UFC 328: Chimaev vs. Strickland,c85b530861145935,8678,eligible_scored,2
+2026-05-09,UFC 328: Chimaev vs. Strickland,22ba4f1b0aafbf82,8679,eligible_scored,2
+2026-05-09,UFC 328: Chimaev vs. Strickland,845b8653f9cf839c,8680,eligible_scored,2
+2026-05-09,UFC 328: Chimaev vs. Strickland,1158a27a1a04b971,8681,eligible_scored,2
+2026-05-09,UFC 328: Chimaev vs. Strickland,770c5302e32916ea,8682,eligible_scored,2
+2026-05-09,UFC 328: Chimaev vs. Strickland,f88dc6e0c29cff1d,8683,eligible_scored,2
+2026-05-09,UFC 328: Chimaev vs. Strickland,ffcb47e17eebe6a6,8684,eligible_scored,2
+2026-05-09,UFC 328: Chimaev vs. Strickland,e50857173607d631,8685,eligible_scored,2
+2026-05-09,UFC 328: Chimaev vs. Strickland,9d35723a53749931,8686,eligible_scored,2
+2026-05-09,UFC 328: Chimaev vs. Strickland,303018d7459323b4,8687,eligible_scored,2
+2026-05-09,UFC 328: Chimaev vs. Strickland,1f5d0b106385b2ac,8688,eligible_scored,2
+2026-05-09,UFC 328: Chimaev vs. Strickland,e92d89cb2d69235e,8689,eligible_scored,2
+2026-05-16,UFC Fight Night: Allen vs. Costa,e4aa608124896794,8690,eligible_scored,2
+2026-05-16,UFC Fight Night: Allen vs. Costa,fc1266e2892ed111,8691,eligible_scored,2
+2026-05-16,UFC Fight Night: Allen vs. Costa,ecb7ff543dd41bf8,8692,eligible_scored,2
+2026-05-16,UFC Fight Night: Allen vs. Costa,57bd683efc797fc1,8693,eligible_scored,2
+2026-05-16,UFC Fight Night: Allen vs. Costa,a6ec8573a9d38c51,8694,eligible_scored,2
+2026-05-16,UFC Fight Night: Allen vs. Costa,ec32745308e2b055,8695,eligible_scored,2
+2026-05-16,UFC Fight Night: Allen vs. Costa,6242cda790f2085d,8696,eligible_scored,2
+2026-05-16,UFC Fight Night: Allen vs. Costa,c9e0aa88afb81dab,8697,eligible_scored,2
+2026-05-16,UFC Fight Night: Allen vs. Costa,5f7111b982bcf6e3,8698,excluded_womens_division,2
+2026-05-16,UFC Fight Night: Allen vs. Costa,48cb604345f11766,8699,eligible_scored,2
+2026-05-16,UFC Fight Night: Allen vs. Costa,b98ead4eff6bf872,8700,excluded_womens_division,2
+2026-05-16,UFC Fight Night: Allen vs. Costa,b482d4452e4d0eee,8701,eligible_scored,2
+2026-05-16,UFC Fight Night: Allen vs. Costa,39417b7d07c2fd83,8702,excluded_womens_division,2
+2026-05-30,UFC Fight Night: Song vs. Figueiredo,423f32dd018ac218,8703,eligible_scored,2
+2026-05-30,UFC Fight Night: Song vs. Figueiredo,a23d84f15207e459,8704,eligible_scored,2
+2026-05-30,UFC Fight Night: Song vs. Figueiredo,f74e4afdf6ae29d1,8705,eligible_scored,2
+2026-05-30,UFC Fight Night: Song vs. Figueiredo,00959e29e4a10e26,8706,eligible_scored,2
+2026-05-30,UFC Fight Night: Song vs. Figueiredo,c1c9dfd0c0952f18,8707,eligible_scored,2
+2026-05-30,UFC Fight Night: Song vs. Figueiredo,7e8749cbf32ef1f8,8708,excluded_no_binary_winner,2
+2026-05-30,UFC Fight Night: Song vs. Figueiredo,f6d09973de0f83e7,8709,eligible_scored,2
+2026-05-30,UFC Fight Night: Song vs. Figueiredo,bc0b3c16246e0d1d,8710,eligible_scored,2
+2026-05-30,UFC Fight Night: Song vs. Figueiredo,3bc0190fb17ba42f,8711,eligible_scored,2
+2026-05-30,UFC Fight Night: Song vs. Figueiredo,224dce2c0b03e7eb,8712,eligible_scored,2
+2026-05-30,UFC Fight Night: Song vs. Figueiredo,3f719885c9916e06,8713,excluded_womens_division,2
+2026-05-30,UFC Fight Night: Song vs. Figueiredo,34d5ec676fb5bce3,8714,eligible_scored,2
+2026-05-30,UFC Fight Night: Song vs. Figueiredo,370ff29489150560,8715,excluded_womens_division,2
+2026-06-06,UFC Fight Night: Muhammad vs. Bonfim,5c69b019e6deee41,8716,eligible_scored,2
+2026-06-06,UFC Fight Night: Muhammad vs. Bonfim,419fff06f338f5c6,8717,eligible_scored,2
+2026-06-06,UFC Fight Night: Muhammad vs. Bonfim,58ffa2dac4f2e7d0,8718,eligible_scored,2
+2026-06-06,UFC Fight Night: Muhammad vs. Bonfim,c47796e11a801e12,8719,eligible_scored,2
+2026-06-06,UFC Fight Night: Muhammad vs. Bonfim,bfe4950b3de83e9c,8720,eligible_scored,2
+2026-06-06,UFC Fight Night: Muhammad vs. Bonfim,5d2eedd05081ed23,8721,eligible_scored,2
+2026-06-06,UFC Fight Night: Muhammad vs. Bonfim,90940d93d6e0998f,8722,eligible_scored,2
+2026-06-06,UFC Fight Night: Muhammad vs. Bonfim,20d74ed23d3e9b3a,8723,eligible_scored,2
+2026-06-06,UFC Fight Night: Muhammad vs. Bonfim,98e77712f99956ff,8724,excluded_womens_division,2
+2026-06-06,UFC Fight Night: Muhammad vs. Bonfim,44cfbb8c3c356c65,8725,eligible_scored,2
+2026-06-06,UFC Fight Night: Muhammad vs. Bonfim,a6b211d8dab5edec,8726,excluded_womens_division,2
+2026-06-06,UFC Fight Night: Muhammad vs. Bonfim,b0474597b2c60482,8727,excluded_womens_division,2
+2026-06-14,UFC Freedom 250,7208e40818401e88,8728,eligible_scored,2
+2026-06-14,UFC Freedom 250,5727d5be8c373346,8729,eligible_scored,2
+2026-06-14,UFC Freedom 250,60de0423ae6ed097,8730,eligible_scored,2
+2026-06-14,UFC Freedom 250,30cdb851f6c63444,8731,eligible_scored,2
+2026-06-14,UFC Freedom 250,9a9b30b3165b62e4,8732,eligible_scored,2
+2026-06-14,UFC Freedom 250,00e8d4b961a65d21,8733,eligible_scored,2
+2026-06-14,UFC Freedom 250,127ba4a1ccb3d4a6,8734,eligible_scored,2
+2026-06-20,UFC Fight Night: Kape vs. Horiguchi,33afdd7ad43a2756,8735,eligible_scored,2
+2026-06-20,UFC Fight Night: Kape vs. Horiguchi,afc021700481ac4e,8736,eligible_scored,2
+2026-06-20,UFC Fight Night: Kape vs. Horiguchi,aaec28fa3c0c576d,8737,eligible_scored,2
+2026-06-20,UFC Fight Night: Kape vs. Horiguchi,e4849375d1949c74,8738,eligible_scored,2
+2026-06-20,UFC Fight Night: Kape vs. Horiguchi,571a3eabff5c7ba7,8739,eligible_scored,2
+2026-06-20,UFC Fight Night: Kape vs. Horiguchi,17d31249c9ab18af,8740,eligible_scored,2
+2026-06-20,UFC Fight Night: Kape vs. Horiguchi,c0980a613f24accd,8741,excluded_womens_division,2
+2026-06-20,UFC Fight Night: Kape vs. Horiguchi,3b4803afa824fea3,8742,eligible_scored,2
+2026-06-20,UFC Fight Night: Kape vs. Horiguchi,8b809ba1880aded0,8743,eligible_scored,2
+2026-06-20,UFC Fight Night: Kape vs. Horiguchi,6658fe4531c86674,8744,eligible_scored,2
+2026-06-20,UFC Fight Night: Kape vs. Horiguchi,b23a1a5d35eb438a,8745,excluded_womens_division,2
+2026-06-20,UFC Fight Night: Kape vs. Horiguchi,9efa4de316b8bf43,8746,eligible_scored,2
+2026-06-27,UFC Fight Night: Fiziev vs. Torres,c13dc0cccef263f7,8747,eligible_scored,2
+2026-06-27,UFC Fight Night: Fiziev vs. Torres,012c307c9d446c4d,8748,eligible_scored,2
+2026-06-27,UFC Fight Night: Fiziev vs. Torres,809814f03ff3140c,8749,eligible_scored,2
+2026-06-27,UFC Fight Night: Fiziev vs. Torres,81cde317c156723b,8750,eligible_scored,2
+2026-06-27,UFC Fight Night: Fiziev vs. Torres,d83294b031502177,8751,eligible_scored,2
+2026-06-27,UFC Fight Night: Fiziev vs. Torres,35985895d4ef321e,8752,eligible_scored,2
+2026-06-27,UFC Fight Night: Fiziev vs. Torres,6a35ff33b8597904,8753,eligible_scored,2
+2026-06-27,UFC Fight Night: Fiziev vs. Torres,48b1ee7ab45add4c,8754,eligible_scored,2
+2026-06-27,UFC Fight Night: Fiziev vs. Torres,5e7f4ba1210f433d,8755,eligible_scored,2
+2026-06-27,UFC Fight Night: Fiziev vs. Torres,1a7119f3996b5635,8756,eligible_scored,2
+2026-06-27,UFC Fight Night: Fiziev vs. Torres,0e60ab32f3d03929,8757,eligible_scored,2
+2026-06-27,UFC Fight Night: Fiziev vs. Torres,ae0a91c8f92f4758,8758,eligible_scored,2
+2026-06-27,UFC Fight Night: Fiziev vs. Torres,f1cb2e7ef096ec7c,8759,eligible_scored,2
+2026-07-11,UFC 329: McGregor vs. Holloway 2,989760fa75321d69,8760,eligible_scored,2
+2026-07-11,UFC 329: McGregor vs. Holloway 2,130b325610c54a64,8761,eligible_scored,2
+2026-07-11,UFC 329: McGregor vs. Holloway 2,c572daedf2012a49,8762,eligible_scored,2
+2026-07-11,UFC 329: McGregor vs. Holloway 2,a3ab1979192b647c,8763,eligible_scored,2
+2026-07-11,UFC 329: McGregor vs. Holloway 2,a26ea74f2e908842,8764,eligible_scored,2
+2026-07-11,UFC 329: McGregor vs. Holloway 2,7765e5e779dd7dc9,8765,eligible_scored,2
+2026-07-11,UFC 329: McGregor vs. Holloway 2,118c25bda9392140,8766,eligible_scored,2
+2026-07-11,UFC 329: McGregor vs. Holloway 2,e9f389ba3a1e33c4,8767,eligible_scored,2
+2026-07-11,UFC 329: McGregor vs. Holloway 2,930317fde9dbc55e,8768,eligible_scored,2
+2026-07-11,UFC 329: McGregor vs. Holloway 2,e84c3f1f9a33fa90,8769,excluded_womens_division,2
+2026-07-11,UFC 329: McGregor vs. Holloway 2,b223b10ef19f912c,8770,eligible_scored,2
+2026-07-11,UFC 329: McGregor vs. Holloway 2,9e00ee7644774e18,8771,eligible_scored,2
+2026-07-11,UFC 329: McGregor vs. Holloway 2,1162a74e3604c488,8772,eligible_scored,2
+2026-07-11,UFC 329: McGregor vs. Holloway 2,1b6a3b0d27654d3e,8773,eligible_scored,2
+2026-07-18,UFC Fight Night: Du Plessis vs. Usman,701c97405da76603,8774,eligible_scored,2
+2026-07-18,UFC Fight Night: Du Plessis vs. Usman,4eff5a845db17572,8775,eligible_scored,2
+2026-07-18,UFC Fight Night: Du Plessis vs. Usman,f2abca7379982d4f,8776,eligible_scored,2
+2026-07-18,UFC Fight Night: Du Plessis vs. Usman,52ddf20a10890b41,8777,excluded_womens_division,2
+2026-07-18,UFC Fight Night: Du Plessis vs. Usman,c64c6ba6eb1e1d06,8778,eligible_scored,2
+2026-07-18,UFC Fight Night: Du Plessis vs. Usman,3bd159c1bed14700,8779,eligible_scored,2
+2026-07-18,UFC Fight Night: Du Plessis vs. Usman,f2eb569176e46edf,8780,eligible_scored,2
+2026-07-18,UFC Fight Night: Du Plessis vs. Usman,46d800ce45fdd3e6,8781,eligible_scored,2
+2026-07-18,UFC Fight Night: Du Plessis vs. Usman,9e525f939fba3e73,8782,eligible_scored,2
+2026-07-18,UFC Fight Night: Du Plessis vs. Usman,410e6b9e01660b35,8783,eligible_scored,2
+2026-07-18,UFC Fight Night: Du Plessis vs. Usman,e05155c1b5c2dc74,8784,eligible_scored,2
+2026-07-18,UFC Fight Night: Du Plessis vs. Usman,307ea95ad7ebe466,8785,excluded_womens_division,2
+2026-07-25,UFC Fight Night: Ankalaev vs. Guskov,9009ec7b91f2be14,8786,eligible_scored,2
+2026-07-25,UFC Fight Night: Ankalaev vs. Guskov,c36cd04f8f560f0a,8787,eligible_scored,2
+2026-07-25,UFC Fight Night: Ankalaev vs. Guskov,4ace64aa144389c5,8788,eligible_scored,2
+2026-07-25,UFC Fight Night: Ankalaev vs. Guskov,5ffb251c6ea48b65,8789,eligible_scored,2
+2026-07-25,UFC Fight Night: Ankalaev vs. Guskov,61280e5644189c61,8790,eligible_scored,2
+2026-07-25,UFC Fight Night: Ankalaev vs. Guskov,d7070ab1b2144f8d,8791,eligible_scored,2
+2026-07-25,UFC Fight Night: Ankalaev vs. Guskov,05bc7a042156b6f6,8792,eligible_scored,2
+2026-07-25,UFC Fight Night: Ankalaev vs. Guskov,f6e6b004f07363e9,8793,eligible_scored,2
+2026-07-25,UFC Fight Night: Ankalaev vs. Guskov,a122306d0ce5fbfb,8794,eligible_scored,2
+2026-07-25,UFC Fight Night: Ankalaev vs. Guskov,3ac870d6e7d323b7,8795,eligible_scored,2
+2026-07-25,UFC Fight Night: Ankalaev vs. Guskov,3859314324918eeb,8796,eligible_scored,2
+2026-07-25,UFC Fight Night: Ankalaev vs. Guskov,532340708f0500bd,8797,eligible_scored,2
+2026-08-01,UFC Fight Night: Medic vs. Rodriguez,68ae50dbf98dc15f,8798,eligible_scored,2
+2026-08-01,UFC Fight Night: Medic vs. Rodriguez,0c3c835e681972d3,8799,eligible_scored,2
+2026-08-01,UFC Fight Night: Medic vs. Rodriguez,eb8753ed0476b3d1,8800,eligible_scored,2
+2026-08-01,UFC Fight Night: Medic vs. Rodriguez,f425b7a527dd53aa,8801,eligible_scored,2
+2026-08-01,UFC Fight Night: Medic vs. Rodriguez,7ecb154439aca0f9,8802,eligible_scored,2
+2026-08-01,UFC Fight Night: Medic vs. Rodriguez,fec91da886d80200,8803,eligible_scored,2
+2026-08-01,UFC Fight Night: Medic vs. Rodriguez,fbd99ae7e1ff993a,8804,eligible_scored,2
+2026-08-01,UFC Fight Night: Medic vs. Rodriguez,f1bce0c9a3fa4bcb,8805,eligible_scored,2
+2026-08-01,UFC Fight Night: Medic vs. Rodriguez,4350abb4f1933f88,8806,eligible_scored,2
+2026-08-01,UFC Fight Night: Medic vs. Rodriguez,13aa6688d0538095,8807,eligible_scored,2
+2026-08-01,UFC Fight Night: Medic vs. Rodriguez,5425c577ed4f50b3,8808,eligible_scored,2
+2026-08-01,UFC Fight Night: Medic vs. Rodriguez,f78f34ef2ee7b02c,8809,excluded_womens_division,2
+2026-08-01,UFC Fight Night: Medic vs. Rodriguez,94cef172179c9778,8810,eligible_scored,2
+2026-08-01,UFC Fight Night: Medic vs. Rodriguez,878a7e6fec3e4573,8811,excluded_womens_division,2
+2026-08-08,UFC Fight Night: Gamrot vs. Salkilld,a10deecfb8558335,8812,eligible_scored,2
+2026-08-08,UFC Fight Night: Gamrot vs. Salkilld,d5245f5b96b8afdf,8813,eligible_scored,2
+2026-08-08,UFC Fight Night: Gamrot vs. Salkilld,06bfde3e3577906f,8814,eligible_scored,2
+2026-08-08,UFC Fight Night: Gamrot vs. Salkilld,13f31f7a784013a3,8815,excluded_womens_division,2
+2026-08-08,UFC Fight Night: Gamrot vs. Salkilld,f44ab9e9e4a89735,8816,eligible_scored,2
+2026-08-08,UFC Fight Night: Gamrot vs. Salkilld,3050549d19395f6f,8817,eligible_scored,2
+2026-08-08,UFC Fight Night: Gamrot vs. Salkilld,13380a8d6cdbb381,8818,eligible_scored,2
+2026-08-08,UFC Fight Night: Gamrot vs. Salkilld,64829a32c78ab656,8819,eligible_scored,2
+2026-08-08,UFC Fight Night: Gamrot vs. Salkilld,81ae2a465e0dfa4f,8820,eligible_scored,2
+2026-08-08,UFC Fight Night: Gamrot vs. Salkilld,1168a8e59aacfd72,8821,eligible_scored,2
+2026-08-08,UFC Fight Night: Gamrot vs. Salkilld,d463229133909215,8822,excluded_womens_division,2
+2026-08-08,UFC Fight Night: Gamrot vs. Salkilld,ded584e13276cbcb,8823,excluded_womens_division,2
+2026-08-15,UFC 330: Makhachev vs. Machado Garry,365fd759c03e93cf,8824,eligible_scored,2
+2026-08-15,UFC 330: Makhachev vs. Machado Garry,4700d42c9869674a,8825,excluded_womens_division,2
+2026-08-15,UFC 330: Makhachev vs. Machado Garry,d4bd456d70965734,8826,eligible_scored,2
+2026-08-15,UFC 330: Makhachev vs. Machado Garry,53902dcb3e213b18,8827,eligible_scored,2
+2026-08-15,UFC 330: Makhachev vs. Machado Garry,8e482cead0c7eb15,8828,eligible_scored,2
+2026-08-15,UFC 330: Makhachev vs. Machado Garry,6e495deac1f57169,8829,eligible_scored,2
+2026-08-15,UFC 330: Makhachev vs. Machado Garry,e7c11d1b22d50ba0,8830,eligible_scored,2
+2026-08-15,UFC 330: Makhachev vs. Machado Garry,9c5da658c76da7c0,8831,eligible_scored,2
+2026-08-15,UFC 330: Makhachev vs. Machado Garry,e79e4d13546d2360,8832,eligible_scored,2
+2026-08-15,UFC 330: Makhachev vs. Machado Garry,360b13f97e7ca703,8833,eligible_scored,2
+2026-08-15,UFC 330: Makhachev vs. Machado Garry,e7077d030d5fc15f,8834,eligible_scored,2
+2026-08-15,UFC 330: Makhachev vs. Machado Garry,d5ebdf462c9b59b3,8835,eligible_scored,2
+2026-08-22,UFC Fight Night: Hernandez vs. Rodrigues,fb77b08a90b92d5b,8836,eligible_scored,2
+2026-08-22,UFC Fight Night: Hernandez vs. Rodrigues,a57ccf31c5f6f82b,8837,eligible_scored,2
+2026-08-22,UFC Fight Night: Hernandez vs. Rodrigues,0eba299c9b6760fa,8838,eligible_scored,2
+2026-08-22,UFC Fight Night: Hernandez vs. Rodrigues,bf70d01518c80fba,8839,eligible_scored,2
+2026-08-22,UFC Fight Night: Hernandez vs. Rodrigues,a4b3becc0cc394d7,8840,excluded_womens_division,2
+2026-08-22,UFC Fight Night: Hernandez vs. Rodrigues,a6873fd459587d17,8841,eligible_scored,2
+2026-08-22,UFC Fight Night: Hernandez vs. Rodrigues,2bbacf9ed3c64184,8842,eligible_scored,2
+2026-08-22,UFC Fight Night: Hernandez vs. Rodrigues,5d2c1c4dd444772f,8843,eligible_scored,2
+2026-08-22,UFC Fight Night: Hernandez vs. Rodrigues,bbd05484f8c8d739,8844,eligible_scored,2
+2026-08-22,UFC Fight Night: Hernandez vs. Rodrigues,7e86f774f19e5e59,8845,eligible_scored,2
+2026-08-22,UFC Fight Night: Hernandez vs. Rodrigues,116dc88b63113f61,8846,eligible_scored,2
+2026-08-22,UFC Fight Night: Hernandez vs. Rodrigues,11e4a448ce1ae5e3,8847,eligible_scored,2
+2026-08-22,UFC Fight Night: Hernandez vs. Rodrigues,97fb716bc7b8751a,8848,excluded_womens_division,2
+2026-08-29,UFC Fight Night: Nurmagomedov vs. Song,228fefc6923c40a5,8849,eligible_scored,2
+2026-08-29,UFC Fight Night: Nurmagomedov vs. Song,73cb6c4e060c4ee9,8850,excluded_womens_division,2
+2026-08-29,UFC Fight Night: Nurmagomedov vs. Song,4af8cb715ac0d459,8851,eligible_scored,2
+2026-08-29,UFC Fight Night: Nurmagomedov vs. Song,48a5d9c4592d2f2a,8852,eligible_scored,2
+2026-08-29,UFC Fight Night: Nurmagomedov vs. Song,f894989058f2bb05,8853,eligible_scored,2
+2026-08-29,UFC Fight Night: Nurmagomedov vs. Song,1fe768d599c159dc,8854,eligible_scored,2
+2026-08-29,UFC Fight Night: Nurmagomedov vs. Song,80f7f5405d5ffca0,8855,eligible_scored,2
+2026-08-29,UFC Fight Night: Nurmagomedov vs. Song,ec5281a72f09d8ac,8856,eligible_scored,2
+2026-08-29,UFC Fight Night: Nurmagomedov vs. Song,8a980234dab7ae43,8857,eligible_scored,2
+2026-08-29,UFC Fight Night: Nurmagomedov vs. Song,636867bbc9f96739,8858,eligible_scored,2
+2026-08-29,UFC Fight Night: Nurmagomedov vs. Song,ab5922e10699e869,8859,eligible_scored,2
+2026-08-29,UFC Fight Night: Nurmagomedov vs. Song,6206c62fc8f0b71b,8860,excluded_womens_division,2
+2026-08-29,UFC Fight Night: Nurmagomedov vs. Song,6cd4457edf4089f9,8861,eligible_scored,2
+2026-09-05,UFC Fight Night: Hooker vs. Parnasse,bba8c0ab999b9e6f,8862,eligible_scored,2
+2026-09-05,UFC Fight Night: Hooker vs. Parnasse,55f698e5c4ed2c47,8863,eligible_scored,2
+2026-09-05,UFC Fight Night: Hooker vs. Parnasse,c23197c7e4f2fd9d,8864,eligible_scored,2
+2026-09-05,UFC Fight Night: Hooker vs. Parnasse,8300a095a4908ab1,8865,eligible_scored,2
+2026-09-05,UFC Fight Night: Hooker vs. Parnasse,cbf9063d23513661,8866,eligible_scored,2
+2026-09-05,UFC Fight Night: Hooker vs. Parnasse,b90b099c1f47bb93,8867,eligible_scored,2
+2026-09-05,UFC Fight Night: Hooker vs. Parnasse,ad17c34e0cc7d702,8868,eligible_scored,2
+2026-09-05,UFC Fight Night: Hooker vs. Parnasse,b1c6ea7d7d413bd5,8869,eligible_scored,2
+2026-09-05,UFC Fight Night: Hooker vs. Parnasse,94d411112ebe8fad,8870,eligible_scored,2
+2026-09-05,UFC Fight Night: Hooker vs. Parnasse,ac3af13ffe39b1d8,8871,eligible_scored,2
+2026-09-05,UFC Fight Night: Hooker vs. Parnasse,1f973e21581b082a,8872,eligible_scored,2
+2026-09-05,UFC Fight Night: Hooker vs. Parnasse,809ebb0cfdd01ce2,8873,excluded_womens_division,2
+2026-09-05,UFC Fight Night: Hooker vs. Parnasse,e5fd7ef7ccf955b8,8874,eligible_scored,2
+2026-09-05,UFC Fight Night: Hooker vs. Parnasse,9226a13d001b49ec,8875,excluded_womens_division,2
+2026-09-12,Noche UFC: Silva vs. Delgado,034c04e480d87b8f,8876,eligible_scored,2
+2026-09-12,Noche UFC: Silva vs. Delgado,1aa008d8597a73b8,8877,eligible_scored,2
+2026-09-12,Noche UFC: Silva vs. Delgado,1fca7dfa9e1e15cb,8878,eligible_scored,2
+2026-09-12,Noche UFC: Silva vs. Delgado,d9712b45c094730e,8879,excluded_womens_division,2
+2026-09-12,Noche UFC: Silva vs. Delgado,606639bf387f60e2,8880,eligible_scored,2
+2026-09-12,Noche UFC: Silva vs. Delgado,51caa91f68873cf5,8881,eligible_scored,2
+2026-09-12,Noche UFC: Silva vs. Delgado,f154037892b9fb94,8882,eligible_scored,2
+2026-09-12,Noche UFC: Silva vs. Delgado,046c22f769fd8300,8883,eligible_scored,2
+2026-09-12,Noche UFC: Silva vs. Delgado,9a0e77ecd1b7f04e,8884,eligible_scored,2
+2026-09-12,Noche UFC: Silva vs. Delgado,0aa849ca85e4355a,8885,eligible_scored,2
+2026-09-12,Noche UFC: Silva vs. Delgado,d0d48877bf3724d1,8886,eligible_scored,2
+2026-09-12,Noche UFC: Silva vs. Delgado,5a91827fe8c1dc26,8887,eligible_scored,2
+2026-09-12,Noche UFC: Silva vs. Delgado,64da2e60f1b472fa,8888,excluded_womens_division,2
+2026-09-19,UFC 331: Van vs. Pantoja 2,568ec6af4008355a,8889,eligible_scored,2
+2026-09-19,UFC 331: Van vs. Pantoja 2,fe612d20eec7ef35,8890,eligible_scored,2
+2026-09-19,UFC 331: Van vs. Pantoja 2,f7810c98786c3dd8,8891,eligible_scored,2
+2026-09-19,UFC 331: Van vs. Pantoja 2,023ce4fa7b7b76f9,8892,eligible_scored,2
+2026-09-19,UFC 331: Van vs. Pantoja 2,196c64693a2ce308,8893,eligible_scored,2
+2026-09-19,UFC 331: Van vs. Pantoja 2,d0361fe28d05a0b5,8894,eligible_scored,2
+2026-09-19,UFC 331: Van vs. Pantoja 2,3f2d637ffb324a51,8895,eligible_scored,2
+2026-09-19,UFC 331: Van vs. Pantoja 2,d89cc2cb92cd8407,8896,eligible_scored,2
+2026-09-19,UFC 331: Van vs. Pantoja 2,51789f77811b1817,8897,eligible_scored,2
+2026-09-19,UFC 331: Van vs. Pantoja 2,9be47241c960d082,8898,eligible_scored,2
+2026-09-19,UFC 331: Van vs. Pantoja 2,73304588cef4f88b,8899,excluded_womens_division,2
+2026-09-19,UFC 331: Van vs. Pantoja 2,2e35163040eb3189,8900,eligible_scored,2
+2026-09-26,UFC Fight Night: Rosas Jr. vs. Barcelos,0e55d8a3d7a73912,8901,eligible_scored,2
+2026-09-26,UFC Fight Night: Rosas Jr. vs. Barcelos,5e5d01e437bced71,8902,excluded_womens_division,2
+2026-09-26,UFC Fight Night: Rosas Jr. vs. Barcelos,7c954175878dd610,8903,eligible_scored,2
+2026-09-26,UFC Fight Night: Rosas Jr. vs. Barcelos,3a70ed81e5611d24,8904,eligible_scored,2
+2026-09-26,UFC Fight Night: Rosas Jr. vs. Barcelos,7bff1b7a45666e98,8905,excluded_womens_division,2
+2026-09-26,UFC Fight Night: Rosas Jr. vs. Barcelos,29423f522e76f12e,8906,eligible_scored,2
+2026-09-26,UFC Fight Night: Rosas Jr. vs. Barcelos,5a5395d939bb3ff3,8907,eligible_scored,2
+2026-09-26,UFC Fight Night: Rosas Jr. vs. Barcelos,30b73c201daa089c,8908,eligible_scored,2
+2026-09-26,UFC Fight Night: Rosas Jr. vs. Barcelos,15d95453729f4c2c,8909,eligible_scored,2
+2026-09-26,UFC Fight Night: Rosas Jr. vs. Barcelos,9037b26e92e25357,8910,eligible_scored,2
+2026-09-26,UFC Fight Night: Rosas Jr. vs. Barcelos,577011f3bbcf7f91,8911,eligible_scored,2
+2026-09-26,UFC Fight Night: Rosas Jr. vs. Barcelos,f34e58d365bb37b1,8912,excluded_womens_division,2
+2026-10-03,UFC 332: Silva vs. Wang,3f804eec9183e597,8913,excluded_womens_division,2
+2026-10-03,UFC 332: Silva vs. Wang,514366f770553cc9,8914,eligible_scored,2
+2026-10-03,UFC 332: Silva vs. Wang,c93d7f60674df307,8915,eligible_scored,2
+2026-10-03,UFC 332: Silva vs. Wang,a7c8722ad85eee5f,8916,eligible_scored,2
+2026-10-03,UFC 332: Silva vs. Wang,ec45db01699c4b05,8917,eligible_scored,2
+2026-10-03,UFC 332: Silva vs. Wang,54bbe6d1eb248128,8918,eligible_scored,2
+2026-10-03,UFC 332: Silva vs. Wang,31b85cd63fb291ed,8919,eligible_scored,2
+2026-10-03,UFC 332: Silva vs. Wang,041f9b7dd3542fa6,8920,eligible_scored,2
+2026-10-03,UFC 332: Silva vs. Wang,bd673bf80b95d350,8921,eligible_scored,2
+2026-10-03,UFC 332: Silva vs. Wang,e92092a37dc1cfc8,8922,eligible_scored,2
+2026-10-03,UFC 332: Silva vs. Wang,bc35fb29afba68b9,8923,eligible_scored,2
+2026-10-03,UFC 332: Silva vs. Wang,d0d2339f56681707,8924,eligible_scored,2
+2026-10-03,UFC 332: Silva vs. Wang,bf93e735845cb960,8925,eligible_scored,2
+2026-10-03,UFC 332: Silva vs. Wang,e87db876810cbc3c,8926,eligible_scored,2
+2026-10-10,UFC Fight Night: Allen vs. Duncan,7db1a3dac7e343e7,8927,eligible_scored,2
+2026-10-10,UFC Fight Night: Allen vs. Duncan,295339c08c80a3cf,8928,eligible_scored,2
+2026-10-10,UFC Fight Night: Allen vs. Duncan,4f0f783503d5b5c4,8929,excluded_womens_division,2
+2026-10-10,UFC Fight Night: Allen vs. Duncan,e8710a6236db464e,8930,eligible_scored,2
+2026-10-10,UFC Fight Night: Allen vs. Duncan,c56bbc28d155f846,8931,eligible_scored,2
+2026-10-10,UFC Fight Night: Allen vs. Duncan,eda03e3ddf74d1cd,8932,eligible_scored,2
+2026-10-10,UFC Fight Night: Allen vs. Duncan,254ace2091125fc6,8933,eligible_scored,2
+2026-10-10,UFC Fight Night: Allen vs. Duncan,e5496bb07c76d010,8934,eligible_scored,2
+2026-10-10,UFC Fight Night: Allen vs. Duncan,ab17995c72396061,8935,eligible_scored,2
+2026-10-10,UFC Fight Night: Allen vs. Duncan,e997bc8caf59cf03,8936,eligible_scored,2
+2026-10-10,UFC Fight Night: Allen vs. Duncan,335b3ce2b5c0a3cd,8937,excluded_womens_division,2
+2026-10-10,UFC Fight Night: Allen vs. Duncan,e556bdf83f767d4b,8938,excluded_womens_division,2
+2026-10-17,UFC Fight Night: Buckley vs. Malott,c20c949ceba035f3,8939,eligible_scored,2
+2026-10-17,UFC Fight Night: Buckley vs. Malott,16f8c3c83d56a25a,8940,excluded_womens_division,2
+2026-10-17,UFC Fight Night: Buckley vs. Malott,3f8c17d553845f70,8941,eligible_scored,2
+2026-10-17,UFC Fight Night: Buckley vs. Malott,250651ba9f60e12f,8942,eligible_scored,2
+2026-10-17,UFC Fight Night: Buckley vs. Malott,5192be72d199804c,8943,eligible_scored,2
+2026-10-17,UFC Fight Night: Buckley vs. Malott,49707683a6ebf34c,8944,eligible_scored,2
+2026-10-17,UFC Fight Night: Buckley vs. Malott,856716a6ee05e0ca,8945,eligible_scored,2
+2026-10-17,UFC Fight Night: Buckley vs. Malott,b6ab5f1be3d3eb9e,8946,eligible_scored,2
+2026-10-17,UFC Fight Night: Buckley vs. Malott,88247eaef34c209b,8947,eligible_scored,2
+2026-10-17,UFC Fight Night: Buckley vs. Malott,d9b442194ca25bd9,8948,excluded_womens_division,2
+2026-10-17,UFC Fight Night: Buckley vs. Malott,fb6b38c62d1a78be,8949,eligible_scored,2
+2026-10-17,UFC Fight Night: Buckley vs. Malott,f07778a744322922,8950,excluded_womens_division,2
+2026-10-17,UFC Fight Night: Buckley vs. Malott,0768a3792443212d,8951,eligible_scored,2
+2026-10-24,UFC 333: Volkanovski vs. Evloev,ce1388d6c7651d2e,8952,eligible_scored,2
+2026-10-24,UFC 333: Volkanovski vs. Evloev,e262f5e588b149a6,8953,eligible_scored,2
+2026-10-24,UFC 333: Volkanovski vs. Evloev,b9004bd72276a190,8954,eligible_scored,2
+2026-10-24,UFC 333: Volkanovski vs. Evloev,8788a6dda6e64aff,8955,eligible_scored,2
+2026-10-24,UFC 333: Volkanovski vs. Evloev,8271c52b2987e021,8956,eligible_scored,2
+2026-10-24,UFC 333: Volkanovski vs. Evloev,c6bcc7e9fb90da47,8957,eligible_scored,2
+2026-10-24,UFC 333: Volkanovski vs. Evloev,6193cd89b1cd9a9e,8958,eligible_scored,2
+2026-10-24,UFC 333: Volkanovski vs. Evloev,69aec85e917d47e6,8959,eligible_scored,2
+2026-10-24,UFC 333: Volkanovski vs. Evloev,c70b4b6a8a5a3abb,8960,eligible_scored,2
+2026-10-24,UFC 333: Volkanovski vs. Evloev,411ec0a245687c49,8961,eligible_scored,2
+2026-10-24,UFC 333: Volkanovski vs. Evloev,23a6bddecfa23fcd,8962,eligible_scored,2
+2026-10-24,UFC 333: Volkanovski vs. Evloev,1fa88509d87cc05e,8963,eligible_scored,2
+2026-10-24,UFC 333: Volkanovski vs. Evloev,02df66c779a72260,8964,eligible_scored,2
+2026-10-24,UFC 333: Volkanovski vs. Evloev,4081a5fe66569321,8965,excluded_womens_division,2
+2026-10-31,UFC Fight Night: Moicano vs. Nolan,6d7244be5589953c,8966,eligible_scored,2
+2026-10-31,UFC Fight Night: Moicano vs. Nolan,d37d3af2529c3fd5,8967,eligible_scored,2
+2026-10-31,UFC Fight Night: Moicano vs. Nolan,b74a628c5fa4ce55,8968,eligible_scored,2
+2026-10-31,UFC Fight Night: Moicano vs. Nolan,d08ad0f685b82b5b,8969,excluded_womens_division,2
+2026-10-31,UFC Fight Night: Moicano vs. Nolan,a7b3c1386172d083,8970,eligible_scored,2
+2026-10-31,UFC Fight Night: Moicano vs. Nolan,b7f8e619c7d9a7de,8971,eligible_scored,2
+2026-10-31,UFC Fight Night: Moicano vs. Nolan,8b2fcf7f83bf72b6,8972,eligible_scored,2
+2026-10-31,UFC Fight Night: Moicano vs. Nolan,52d61656f77f6650,8973,eligible_scored,2
+2026-10-31,UFC Fight Night: Moicano vs. Nolan,b6cee8bf625cc566,8974,eligible_scored,2
+2026-10-31,UFC Fight Night: Moicano vs. Nolan,f9bda28454d49c78,8975,eligible_scored,2
+2026-10-31,UFC Fight Night: Moicano vs. Nolan,78b166a244a2b534,8976,excluded_womens_division,2
+2026-10-31,UFC Fight Night: Moicano vs. Nolan,1bf2edb30de4c976,8977,excluded_womens_division,2
+2026-11-07,UFC Fight Night: Cortes Acosta vs. Walker,4e6c304705f82ce0,8978,eligible_scored,2
+2026-11-07,UFC Fight Night: Cortes Acosta vs. Walker,588347615984ec29,8979,excluded_womens_division,2
+2026-11-07,UFC Fight Night: Cortes Acosta vs. Walker,1f9c3310eeb1fb93,8980,eligible_scored,2
+2026-11-07,UFC Fight Night: Cortes Acosta vs. Walker,1955773d3e42a616,8981,eligible_scored,2
+2026-11-07,UFC Fight Night: Cortes Acosta vs. Walker,d5bb4cadca484a31,8982,excluded_womens_division,2
+2026-11-07,UFC Fight Night: Cortes Acosta vs. Walker,beda278798850354,8983,eligible_scored,2
+2026-11-07,UFC Fight Night: Cortes Acosta vs. Walker,85d62e821823ba69,8984,eligible_scored,2
+2026-11-07,UFC Fight Night: Cortes Acosta vs. Walker,a21a21810258623e,8985,eligible_scored,2
+2026-11-07,UFC Fight Night: Cortes Acosta vs. Walker,1452e906a169875d,8986,excluded_womens_division,2
+2026-11-07,UFC Fight Night: Cortes Acosta vs. Walker,9f33576489a0370c,8987,eligible_scored,2
+2026-11-07,UFC Fight Night: Cortes Acosta vs. Walker,397399a62874a00e,8988,eligible_scored,2
+2026-11-07,UFC Fight Night: Cortes Acosta vs. Walker,869c3394cadfb23c,8989,eligible_scored,2
+2026-11-07,UFC Fight Night: Cortes Acosta vs. Walker,cd446b8759b30093,8990,eligible_scored,2
+2026-11-07,UFC Fight Night: Cortes Acosta vs. Walker,e2cd8521c8ba55b2,8991,eligible_scored,2
+2026-11-14,UFC 334: Gane vs. Hokit,30dbf1eceb2e1f8d,8992,eligible_scored,2
+2026-11-14,UFC 334: Gane vs. Hokit,32112fd0aaf7fba2,8993,excluded_womens_division,2
+2026-11-14,UFC 334: Gane vs. Hokit,b8e1d974531a3d86,8994,eligible_scored,2
+2026-11-14,UFC 334: Gane vs. Hokit,79c49d244eab9005,8995,excluded_no_binary_winner,2
+2026-11-14,UFC 334: Gane vs. Hokit,fdefe4d1a8ef2997,8996,eligible_scored,2
+2026-11-14,UFC 334: Gane vs. Hokit,7c4d24762cdfdae5,8997,eligible_scored,2
+2026-11-14,UFC 334: Gane vs. Hokit,f11b0e41c0c97900,8998,eligible_scored,2
+2026-11-14,UFC 334: Gane vs. Hokit,cb2fd3afd5031f0d,8999,eligible_scored,2
+2026-11-14,UFC 334: Gane vs. Hokit,2a4b33c38e7b16b0,9000,eligible_scored,2
+2026-11-14,UFC 334: Gane vs. Hokit,9dbb5ad42f7801f9,9001,eligible_scored,2
+2026-11-14,UFC 334: Gane vs. Hokit,f24ca8e51be2ba77,9002,excluded_womens_division,2
+2026-11-14,UFC 334: Gane vs. Hokit,93d70d9869c66ed1,9003,eligible_scored,2
+2026-11-14,UFC 334: Gane vs. Hokit,aad8a97d1a0852a0,9004,eligible_scored,2
+2026-11-21,UFC Fight Night: Prochazka vs. Stirling,7de3df8199eafe71,9005,eligible_scored,2
+2026-11-21,UFC Fight Night: Prochazka vs. Stirling,07ea5460ba2f04c6,9006,eligible_scored,2
+2026-11-21,UFC Fight Night: Prochazka vs. Stirling,739aaa5e3a1e5ed1,9007,eligible_scored,2
+2026-11-21,UFC Fight Night: Prochazka vs. Stirling,c74522e1edb21972,9008,eligible_scored,2
+2026-11-21,UFC Fight Night: Prochazka vs. Stirling,7ba7765e1a7cd03f,9009,eligible_scored,2
+2026-11-21,UFC Fight Night: Prochazka vs. Stirling,2b56b3fec86892ef,9010,eligible_scored,2
+2026-11-21,UFC Fight Night: Prochazka vs. Stirling,351ea63e6b4b119a,9011,eligible_scored,2
+2026-11-21,UFC Fight Night: Prochazka vs. Stirling,70a8f7eec6ea77ab,9012,eligible_scored,2
+2026-11-21,UFC Fight Night: Prochazka vs. Stirling,16abc15d8c49da5c,9013,eligible_scored,2
+2026-11-21,UFC Fight Night: Prochazka vs. Stirling,0488c8d91361ad0f,9014,eligible_scored,2
+2026-11-21,UFC Fight Night: Prochazka vs. Stirling,c3fa8091bc2428d7,9015,eligible_scored,2
+2026-11-21,UFC Fight Night: Prochazka vs. Stirling,3ea07d2afb794f82,9016,eligible_scored,2

@@ -1,0 +1,122 @@
+{
+  "events_ingested": 28,
+  "events_with_scored_bouts": 28,
+  "source_bouts": 353,
+  "counts": {
+    "eligible_scored": 304,
+    "excluded_womens_division": 47,
+    "excluded_no_binary_winner": 2
+  },
+  "by_date": {
+    "2026-05-02": {
+      "eligible_scored": 13
+    },
+    "2026-05-09": {
+      "eligible_scored": 13
+    },
+    "2026-05-16": {
+      "eligible_scored": 10,
+      "excluded_womens_division": 3
+    },
+    "2026-05-30": {
+      "eligible_scored": 10,
+      "excluded_no_binary_winner": 1,
+      "excluded_womens_division": 2
+    },
+    "2026-06-06": {
+      "eligible_scored": 9,
+      "excluded_womens_division": 3
+    },
+    "2026-06-14": {
+      "eligible_scored": 7
+    },
+    "2026-06-20": {
+      "eligible_scored": 10,
+      "excluded_womens_division": 2
+    },
+    "2026-06-27": {
+      "eligible_scored": 13
+    },
+    "2026-07-11": {
+      "eligible_scored": 13,
+      "excluded_womens_division": 1
+    },
+    "2026-07-18": {
+      "eligible_scored": 10,
+      "excluded_womens_division": 2
+    },
+    "2026-07-25": {
+      "eligible_scored": 12
+    },
+    "2026-08-01": {
+      "eligible_scored": 12,
+      "excluded_womens_division": 2
+    },
+    "2026-08-08": {
+      "eligible_scored": 9,
+      "excluded_womens_division": 3
+    },
+    "2026-08-15": {
+      "eligible_scored": 11,
+      "excluded_womens_division": 1
+    },
+    "2026-08-22": {
+      "eligible_scored": 11,
+      "excluded_womens_division": 2
+    },
+    "2026-08-29": {
+      "eligible_scored": 11,
+      "excluded_womens_division": 2
+    },
+    "2026-09-05": {
+      "eligible_scored": 12,
+      "excluded_womens_division": 2
+    },
+    "2026-09-12": {
+      "eligible_scored": 11,
+      "excluded_womens_division": 2
+    },
+    "2026-09-19": {
+      "eligible_scored": 11,
+      "excluded_womens_division": 1
+    },
+    "2026-09-26": {
+      "eligible_scored": 9,
+      "excluded_womens_division": 3
+    },
+    "2026-10-03": {
+      "excluded_womens_division": 1,
+      "eligible_scored": 13
+    },
+    "2026-10-10": {
+      "eligible_scored": 9,
+      "excluded_womens_division": 3
+    },
+    "2026-10-17": {
+      "eligible_scored": 10,
+      "excluded_womens_division": 3
+    },
+    "2026-10-24": {
+      "eligible_scored": 13,
+      "excluded_womens_division": 1
+    },
+    "2026-10-31": {
+      "eligible_scored": 9,
+      "excluded_womens_division": 3
+    },
+    "2026-11-07": {
+      "eligible_scored": 11,
+      "excluded_womens_division": 3
+    },
+    "2026-11-14": {
+      "eligible_scored": 10,
+      "excluded_womens_division": 2,
+      "excluded_no_binary_winner": 1
+    },
+    "2026-11-21": {
+      "eligible_scored": 12
+    }
+  },
+  "source_bouts_missing_two_totals": 0,
+  "verified_frozen_files": 22
+}
