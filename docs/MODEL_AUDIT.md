@@ -1,5 +1,8 @@
 # Model audit: Phase 4C and Phase 4D readiness
 
+> Historical implementation record. The frozen backtest, follow-up experiments,
+> and current results are in [UKAB research results](RESEARCH_RESULTS.md).
+
 ## Finding
 
 The saved Phase 4C metrics are reproducible from their prediction CSV. The project
