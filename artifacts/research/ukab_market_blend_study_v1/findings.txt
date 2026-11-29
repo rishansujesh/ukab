@@ -1,0 +1,62 @@
+UKAB market blend experiments
+
+Decision: market alone remains the forecasting baseline. The earlier 75/25 improvement was concentrated in 2025 and did not reproduce on Jan–Apr 25, 2026 probability scores.
+
+Study design: use saved feedback UKAB forecasts. For the two venues separately, run monthly walk-forward selection on Aug–Dec 2025. Learn coefficients on earlier dates only. Lock the best market-only and blended rule by log loss. Freeze any fitted coefficients on all available 2025 priced fights. Evaluate Jan 1–Apr 25, 2026 without selecting on those scores.
+The later samples overlap by 127 bouts. Kalshi quotes are the timestamped pre-card snapshot in the benchmark. Bookmakers use archived closing-line proxies. Earlier aggregate results overlapped this retrospective check. No post-April-25 fights or results entered any stage. No UKAB weights were refit.
+
+Methods: raw market, slope-only and curved market recalibration, fixed 10/25/50% UKAB averages in probability or log-odds space, confidence-weighted blend, learned convex weights, residual stacking, separate agreement and disagreement corrections, and direct Elo/opponent-adjusted striking and win-rate overlays. Learning used small ridge penalties anchored at the market and a symmetry check ensured swapping fighters complements every probability.
+
+KALSHI — 2025 fit 149; later check 128 across 13 card dates
+Market-only selection: market_raw. Hybrid selection: logit_50.
+Method                 2025 validation loss    Later log loss   Later Brier    Later AUC    Correct
+market_raw                  0.61884            0.58786       0.20250      0.74493       88
+market_slope                0.62141            0.58893       0.20265      0.74493       88
+market_curve                0.62150            0.58931       0.20273      0.74493       88
+linear_10                   0.61265            0.58860       0.20260      0.74701       89
+linear_25                   0.60595            0.59154       0.20354      0.74652       89
+linear_50                   0.60081            0.60086       0.20724      0.73846       87
+logit_10                    0.61275            0.58830       0.20255      0.74750       89
+logit_25                    0.60577            0.59062       0.20328      0.74676       89
+logit_50                    0.60025            0.59918       0.20659      0.73968       87
+confidence_weighted         0.60575            0.59080       0.20348      0.74725       88
+fitted_linear               0.61003            0.59255       0.20391      0.74750       90
+fitted_logit                0.61081            0.59167       0.20365      0.74725       89
+residual_stack              0.61359            0.59097       0.20348      0.74676       89
+gated_residual              0.60895            0.59153       0.20443      0.74127       87
+ratings_overlay             0.62444            0.59664       0.20627      0.73846       85
+full_overlay                0.62201            0.59728       0.20639      0.73724       88
+ukab_only                   0.61263            0.63522       0.22264      0.68132       82
+Log-loss change, selected vs raw_market: +0.01132; paired event-bootstrap 95% interval [-0.01489, +0.04083].
+Log-loss change, fixed_25 vs raw_market: +0.00369; paired event-bootstrap 95% interval [-0.00955, +0.01851].
+
+SPORTSBOOK — 2025 fit 423; later check 134 across 13 card dates
+Market-only selection: market_raw. Hybrid selection: gated_residual.
+Method                 2025 validation loss    Later log loss   Later Brier    Later AUC    Correct
+market_raw                  0.60189            0.57531       0.19622      0.76276       96
+market_slope                0.60245            0.57456       0.19601      0.76276       96
+market_curve                0.60210            0.57424       0.19599      0.76276       96
+linear_10                   0.60007            0.57733       0.19688      0.76499       96
+linear_25                   0.59938            0.58203       0.19866      0.76187       96
+linear_50                   0.60315            0.59400       0.20370      0.75541       94
+logit_10                    0.59974            0.57694       0.19679      0.76522       96
+logit_25                    0.59840            0.58101       0.19832      0.76276       96
+logit_50                    0.60154            0.59233       0.20302      0.75608       94
+confidence_weighted         0.59807            0.58157       0.19871      0.76210       94
+fitted_linear               0.59964            0.57893       0.19746      0.76276       97
+fitted_logit                0.59871            0.57920       0.19762      0.76299       97
+residual_stack              0.59765            0.57665       0.19688      0.76433       96
+gated_residual              0.59326            0.57722       0.19760      0.76143       94
+ratings_overlay             0.59962            0.57613       0.19671      0.76165       94
+full_overlay                0.59629            0.57637       0.19677      0.76366       93
+ukab_only                   0.62919            0.63317       0.22159      0.68718       86
+Log-loss change, selected vs raw_market: +0.00191; paired event-bootstrap 95% interval [-0.01162, +0.01608].
+Log-loss change, fixed_25 vs raw_market: +0.00671; paired event-bootstrap 95% interval [-0.00723, +0.02194].
+
+2025 context: the fixed 25% probability blend improved Kalshi log loss from 0.62608 to 0.61813 and picked 100/149 vs 96/149. It improved sportsbook log loss from 0.60035 to 0.59768. In 2026, both log-loss comparisons reversed.
+
+Kalshi synthetic entry diagnostic: select an outcome only when forecast probability exceeds the archived ask plus an estimated one-contract taker fee by 5 points. This rule was fixed before evaluation. The selected 50/50 log-odds blend returned -18.0% ($2.42 loss on 40 contracts). The fixed 25% probability blend returned +$1.08 on just four contracts. Neither supports a repeatable edge. Fill sizes and historical fees are unverified.
+
+The best later Kalshi hybrid log loss happened to be the 10% log-odds blend, only 0.00044 worse than the raw market. This was observed after scoring alternatives, so it is an exploratory candidate, not a validated winner. Do not re-tune on these same cards.
+
+Artifacts: selection_lock.json (monthly scores and coefficients), evaluation.json (all later scores, intervals and entry replay), later_fight_predictions.csv, protocol.txt, and study.py. Independent score recomputation and orientation checks passed.

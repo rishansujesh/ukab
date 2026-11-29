@@ -1,0 +1,836 @@
+{
+  "model": "rolling_frozen_weights",
+  "prediction_source_sha256": "45206fbc6e81c38de32a4ecb3271559343a59fa35a6b564e439ac9855828cda1",
+  "kalshi": {
+    "coverage": {
+      "n": 277,
+      "total": 571,
+      "events": 39,
+      "excluded": {
+        "No unique Kalshi winner market": 266,
+        "No synchronized two-sided pre-card quote": 26,
+        "No unique ESPN schedule": 1,
+        "Quote endpoint unavailable": 1
+      },
+      "date_min": "2025-05-10",
+      "date_max": "2026-04-25"
+    },
+    "model": {
+      "n": 277,
+      "correct": 181,
+      "accuracy": 0.6534296028880866,
+      "brier": 0.22278171682249792,
+      "log_loss": 0.6377431876057288,
+      "auc": 0.6909605704697989,
+      "avg_confidence": 0.6362212400358936
+    },
+    "market": {
+      "n": 277,
+      "correct": 184,
+      "accuracy": 0.6642599277978339,
+      "brier": 0.21066488705580888,
+      "log_loss": 0.6084205626067568,
+      "auc": 0.7241505872483222,
+      "avg_confidence": 0.6751079787734245
+    },
+    "fixed_25pct_model_blend": {
+      "n": 277,
+      "correct": 189,
+      "accuracy": 0.6823104693140795,
+      "brier": 0.2091943717317717,
+      "log_loss": 0.6058467983323845,
+      "auc": 0.7335360738255033,
+      "avg_confidence": 0.654992124463052
+    },
+    "model_minus_market": {
+      "accuracy": {
+        "delta": -0.010830324909747292,
+        "ci95": [
+          -0.07600217391304348,
+          0.05109704580723031
+        ]
+      },
+      "brier": {
+        "delta": 0.012116829766689048,
+        "ci95": [
+          -0.005883614035312701,
+          0.031867674810603513
+        ]
+      },
+      "log_loss": {
+        "delta": 0.029322624998971977,
+        "ci95": [
+          -0.010428825688816255,
+          0.07284925463213728
+        ]
+      }
+    },
+    "blend_minus_market": {
+      "accuracy": {
+        "delta": 0.018050541516245487,
+        "ci95": [
+          -0.006781402368237752,
+          0.0428029460811562
+        ]
+      },
+      "brier": {
+        "delta": -0.0014705153240371863,
+        "ci95": [
+          -0.005844512101565088,
+          0.0031417091919910137
+        ]
+      },
+      "log_loss": {
+        "delta": -0.002573764274372239,
+        "ci95": [
+          -0.012365355107699918,
+          0.00795636651065988
+        ]
+      }
+    },
+    "model_confidence": [
+      {
+        "low": 0.5,
+        "high": 0.55,
+        "n": 60,
+        "correct": 37,
+        "mean_confidence": 0.5237164209286372,
+        "win_rate": 0.6166666666666667
+      },
+      {
+        "low": 0.55,
+        "high": 0.6,
+        "n": 55,
+        "correct": 31,
+        "mean_confidence": 0.5764823550527746,
+        "win_rate": 0.5636363636363636
+      },
+      {
+        "low": 0.6,
+        "high": 0.7,
+        "n": 96,
+        "correct": 61,
+        "mean_confidence": 0.6489164580901464,
+        "win_rate": 0.6354166666666666
+      },
+      {
+        "low": 0.7,
+        "high": 0.8,
+        "n": 51,
+        "correct": 41,
+        "mean_confidence": 0.7474271526523665,
+        "win_rate": 0.803921568627451
+      },
+      {
+        "low": 0.8,
+        "high": 0.9,
+        "n": 13,
+        "correct": 10,
+        "mean_confidence": 0.8346163515861218,
+        "win_rate": 0.7692307692307693
+      },
+      {
+        "low": 0.9,
+        "high": 1,
+        "n": 2,
+        "correct": 1,
+        "mean_confidence": 0.9194956868886948,
+        "win_rate": 0.5
+      }
+    ],
+    "market_confidence": [
+      {
+        "low": 0.5,
+        "high": 0.55,
+        "n": 34,
+        "correct": 15,
+        "mean_confidence": 0.5238637992421608,
+        "win_rate": 0.4411764705882353
+      },
+      {
+        "low": 0.55,
+        "high": 0.6,
+        "n": 44,
+        "correct": 27,
+        "mean_confidence": 0.5720837064238419,
+        "win_rate": 0.6136363636363636
+      },
+      {
+        "low": 0.6,
+        "high": 0.7,
+        "n": 96,
+        "correct": 63,
+        "mean_confidence": 0.6557596864818825,
+        "win_rate": 0.65625
+      },
+      {
+        "low": 0.7,
+        "high": 0.8,
+        "n": 61,
+        "correct": 42,
+        "mean_confidence": 0.746289399197661,
+        "win_rate": 0.6885245901639344
+      },
+      {
+        "low": 0.8,
+        "high": 0.9,
+        "n": 38,
+        "correct": 33,
+        "mean_confidence": 0.8397309762526383,
+        "win_rate": 0.868421052631579
+      },
+      {
+        "low": 0.9,
+        "high": 1,
+        "n": 4,
+        "correct": 4,
+        "mean_confidence": 0.9088743781094528,
+        "win_rate": 1.0
+      }
+    ],
+    "disagreement": {
+      "n": 69,
+      "model_correct": 33,
+      "market_correct": 36,
+      "mean_model_pick_confidence": 0.596226715091346,
+      "mean_market_prob_of_model_pick": 0.3835450789162275
+    }
+  },
+  "sportsbook": {
+    "coverage": {
+      "n": 557,
+      "total": 571,
+      "events": 56,
+      "excluded": {
+        "No unique paired sportsbook line": 14
+      },
+      "date_min": "2025-01-11",
+      "date_max": "2026-04-25"
+    },
+    "model": {
+      "n": 557,
+      "correct": 370,
+      "accuracy": 0.6642728904847397,
+      "brier": 0.22050166127822923,
+      "log_loss": 0.6319061775503877,
+      "auc": 0.6984213110094825,
+      "avg_confidence": 0.6436121539886592
+    },
+    "market": {
+      "n": 557,
+      "correct": 378,
+      "accuracy": 0.6786355475763016,
+      "brier": 0.20459642269966227,
+      "log_loss": 0.5943301665508056,
+      "auc": 0.7443156861225227,
+      "avg_confidence": 0.676237013535853
+    },
+    "fixed_25pct_model_blend": {
+      "n": 557,
+      "correct": 381,
+      "accuracy": 0.6840215439856373,
+      "brier": 0.20377371498742244,
+      "log_loss": 0.5939158570439823,
+      "auc": 0.7500452161331163,
+      "avg_confidence": 0.6578408411300002
+    },
+    "model_minus_market": {
+      "accuracy": {
+        "delta": -0.01436265709156194,
+        "ci95": [
+          -0.06017965857026297,
+          0.03411131059245961
+        ]
+      },
+      "brier": {
+        "delta": 0.01590523857856694,
+        "ci95": [
+          0.002828917361621026,
+          0.02988285920232994
+        ]
+      },
+      "log_loss": {
+        "delta": 0.03757601099958215,
+        "ci95": [
+          0.007987437017883637,
+          0.06874727768470681
+        ]
+      }
+    },
+    "blend_minus_market": {
+      "accuracy": {
+        "delta": 0.005385996409335727,
+        "ci95": [
+          -0.011547113752122239,
+          0.024096944363725777
+        ]
+      },
+      "brier": {
+        "delta": -0.0008227077122398021,
+        "ci95": [
+          -0.004071256569143709,
+          0.0025803734718748907
+        ]
+      },
+      "log_loss": {
+        "delta": -0.0004143095068233843,
+        "ci95": [
+          -0.00824362653009732,
+          0.007522777286830035
+        ]
+      }
+    },
+    "model_confidence": [
+      {
+        "low": 0.5,
+        "high": 0.55,
+        "n": 107,
+        "correct": 64,
+        "mean_confidence": 0.5234201336018393,
+        "win_rate": 0.5981308411214953
+      },
+      {
+        "low": 0.55,
+        "high": 0.6,
+        "n": 110,
+        "correct": 67,
+        "mean_confidence": 0.5755607195875861,
+        "win_rate": 0.6090909090909091
+      },
+      {
+        "low": 0.6,
+        "high": 0.7,
+        "n": 183,
+        "correct": 120,
+        "mean_confidence": 0.6482664483492492,
+        "win_rate": 0.6557377049180327
+      },
+      {
+        "low": 0.7,
+        "high": 0.8,
+        "n": 120,
+        "correct": 89,
+        "mean_confidence": 0.7440211918205023,
+        "win_rate": 0.7416666666666667
+      },
+      {
+        "low": 0.8,
+        "high": 0.9,
+        "n": 33,
+        "correct": 27,
+        "mean_confidence": 0.8363705121658065,
+        "win_rate": 0.8181818181818182
+      },
+      {
+        "low": 0.9,
+        "high": 1,
+        "n": 4,
+        "correct": 3,
+        "mean_confidence": 0.9147015884518623,
+        "win_rate": 0.75
+      }
+    ],
+    "market_confidence": [
+      {
+        "low": 0.5,
+        "high": 0.55,
+        "n": 73,
+        "correct": 36,
+        "mean_confidence": 0.5265857475704143,
+        "win_rate": 0.4931506849315068
+      },
+      {
+        "low": 0.55,
+        "high": 0.6,
+        "n": 81,
+        "correct": 55,
+        "mean_confidence": 0.57742236110933,
+        "win_rate": 0.6790123456790124
+      },
+      {
+        "low": 0.6,
+        "high": 0.7,
+        "n": 192,
+        "correct": 115,
+        "mean_confidence": 0.6559641239739734,
+        "win_rate": 0.5989583333333334
+      },
+      {
+        "low": 0.7,
+        "high": 0.8,
+        "n": 137,
+        "correct": 105,
+        "mean_confidence": 0.7518954385622616,
+        "win_rate": 0.7664233576642335
+      },
+      {
+        "low": 0.8,
+        "high": 0.9,
+        "n": 70,
+        "correct": 63,
+        "mean_confidence": 0.8408067236655327,
+        "win_rate": 0.9
+      },
+      {
+        "low": 0.9,
+        "high": 1,
+        "n": 4,
+        "correct": 4,
+        "mean_confidence": 0.9101970435885289,
+        "win_rate": 1.0
+      }
+    ],
+    "disagreement": {
+      "n": 134,
+      "model_correct": 63,
+      "market_correct": 71,
+      "mean_model_pick_confidence": 0.5949650958402833,
+      "mean_market_prob_of_model_pick": 0.3774560723812832
+    }
+  },
+  "common_n": 265,
+  "common_subset": {
+    "kalshi": {
+      "coverage": {
+        "n": 265,
+        "total": 265,
+        "events": 39,
+        "excluded": {},
+        "date_min": "2025-05-10",
+        "date_max": "2026-04-25"
+      },
+      "model": {
+        "n": 265,
+        "correct": 175,
+        "accuracy": 0.660377358490566,
+        "brier": 0.21968507207992247,
+        "log_loss": 0.6306349595672851,
+        "auc": 0.6999312163246589,
+        "avg_confidence": 0.6349329084720252
+      },
+      "market": {
+        "n": 265,
+        "correct": 179,
+        "accuracy": 0.6754716981132075,
+        "brier": 0.2058088667262274,
+        "log_loss": 0.5968607246326463,
+        "auc": 0.7368164622262984,
+        "avg_confidence": 0.6740624336268242
+      },
+      "fixed_25pct_model_blend": {
+        "n": 265,
+        "correct": 184,
+        "accuracy": 0.6943396226415094,
+        "brier": 0.2047507618945919,
+        "log_loss": 0.595795357889047,
+        "auc": 0.7465894760976728,
+        "avg_confidence": 0.6537272735158784
+      },
+      "model_minus_market": {
+        "accuracy": {
+          "delta": -0.01509433962264151,
+          "ci95": [
+            -0.08407183028699033,
+            0.04965425531914897
+          ]
+        },
+        "brier": {
+          "delta": 0.013876205353695093,
+          "ci95": [
+            -0.0049614049101015575,
+            0.03475380031700044
+          ]
+        },
+        "log_loss": {
+          "delta": 0.03377423493463877,
+          "ci95": [
+            -0.007990897713925879,
+            0.07988512030303693
+          ]
+        }
+      },
+      "blend_minus_market": {
+        "accuracy": {
+          "delta": 0.018867924528301886,
+          "ci95": [
+            -0.007194893904371088,
+            0.04471696396068439
+          ]
+        },
+        "brier": {
+          "delta": -0.0010581048316354715,
+          "ci95": [
+            -0.005558000676394822,
+            0.0037959069329577527
+          ]
+        },
+        "log_loss": {
+          "delta": -0.0010653667435991715,
+          "ci95": [
+            -0.01130192204171464,
+            0.0101639370749865
+          ]
+        }
+      },
+      "model_confidence": [
+        {
+          "low": 0.5,
+          "high": 0.55,
+          "n": 58,
+          "correct": 36,
+          "mean_confidence": 0.5236565794410377,
+          "win_rate": 0.6206896551724138
+        },
+        {
+          "low": 0.55,
+          "high": 0.6,
+          "n": 53,
+          "correct": 30,
+          "mean_confidence": 0.577000120338404,
+          "win_rate": 0.5660377358490566
+        },
+        {
+          "low": 0.6,
+          "high": 0.7,
+          "n": 93,
+          "correct": 59,
+          "mean_confidence": 0.6482877225004217,
+          "win_rate": 0.6344086021505376
+        },
+        {
+          "low": 0.7,
+          "high": 0.8,
+          "n": 47,
+          "correct": 39,
+          "mean_confidence": 0.7476469734881787,
+          "win_rate": 0.8297872340425532
+        },
+        {
+          "low": 0.8,
+          "high": 0.9,
+          "n": 12,
+          "correct": 10,
+          "mean_confidence": 0.8362479532758395,
+          "win_rate": 0.8333333333333334
+        },
+        {
+          "low": 0.9,
+          "high": 1,
+          "n": 2,
+          "correct": 1,
+          "mean_confidence": 0.9194956868886948,
+          "win_rate": 0.5
+        }
+      ],
+      "market_confidence": [
+        {
+          "low": 0.5,
+          "high": 0.55,
+          "n": 33,
+          "correct": 15,
+          "mean_confidence": 0.5232233083101051,
+          "win_rate": 0.45454545454545453
+        },
+        {
+          "low": 0.55,
+          "high": 0.6,
+          "n": 41,
+          "correct": 26,
+          "mean_confidence": 0.5713095886073244,
+          "win_rate": 0.6341463414634146
+        },
+        {
+          "low": 0.6,
+          "high": 0.7,
+          "n": 93,
+          "correct": 62,
+          "mean_confidence": 0.6548160822731661,
+          "win_rate": 0.6666666666666666
+        },
+        {
+          "low": 0.7,
+          "high": 0.8,
+          "n": 59,
+          "correct": 40,
+          "mean_confidence": 0.745637011852814,
+          "win_rate": 0.6779661016949152
+        },
+        {
+          "low": 0.8,
+          "high": 0.9,
+          "n": 35,
+          "correct": 32,
+          "mean_confidence": 0.8403001640233239,
+          "win_rate": 0.9142857142857143
+        },
+        {
+          "low": 0.9,
+          "high": 1,
+          "n": 4,
+          "correct": 4,
+          "mean_confidence": 0.9088743781094528,
+          "win_rate": 1.0
+        }
+      ],
+      "disagreement": {
+        "n": 68,
+        "model_correct": 32,
+        "market_correct": 36,
+        "mean_model_pick_confidence": 0.5952095021219814,
+        "mean_market_prob_of_model_pick": 0.38327353522012414
+      }
+    },
+    "sportsbook": {
+      "coverage": {
+        "n": 265,
+        "total": 265,
+        "events": 39,
+        "excluded": {},
+        "date_min": "2025-05-10",
+        "date_max": "2026-04-25"
+      },
+      "model": {
+        "n": 265,
+        "correct": 175,
+        "accuracy": 0.660377358490566,
+        "brier": 0.21968507207992247,
+        "log_loss": 0.6306349595672851,
+        "auc": 0.6999312163246589,
+        "avg_confidence": 0.6349329084720252
+      },
+      "market": {
+        "n": 265,
+        "correct": 185,
+        "accuracy": 0.6981132075471698,
+        "brier": 0.20447067195877286,
+        "log_loss": 0.5943492540486458,
+        "auc": 0.7411441017998395,
+        "avg_confidence": 0.6700872966377283
+      },
+      "fixed_25pct_model_blend": {
+        "n": 265,
+        "correct": 184,
+        "accuracy": 0.6943396226415094,
+        "brier": 0.20397737847345848,
+        "log_loss": 0.5944674231288113,
+        "auc": 0.7496274217585694,
+        "avg_confidence": 0.6505960967686029
+      },
+      "model_minus_market": {
+        "accuracy": {
+          "delta": -0.03773584905660377,
+          "ci95": [
+            -0.1040061776061776,
+            0.028947651656823073
+          ]
+        },
+        "brier": {
+          "delta": 0.015214400121149605,
+          "ci95": [
+            -0.003002328278115783,
+            0.035530841831736736
+          ]
+        },
+        "log_loss": {
+          "delta": 0.036285705518639175,
+          "ci95": [
+            -0.004499909888734078,
+            0.08058201023335078
+          ]
+        }
+      },
+      "blend_minus_market": {
+        "accuracy": {
+          "delta": -0.0037735849056603774,
+          "ci95": [
+            -0.032491708491092126,
+            0.024913256227758016
+          ]
+        },
+        "brier": {
+          "delta": -0.0004932934853143764,
+          "ci95": [
+            -0.0048528987463272635,
+            0.004115611375816384
+          ]
+        },
+        "log_loss": {
+          "delta": 0.00011816908016552352,
+          "ci95": [
+            -0.00979609061344253,
+            0.010852865108072875
+          ]
+        }
+      },
+      "model_confidence": [
+        {
+          "low": 0.5,
+          "high": 0.55,
+          "n": 58,
+          "correct": 36,
+          "mean_confidence": 0.5236565794410377,
+          "win_rate": 0.6206896551724138
+        },
+        {
+          "low": 0.55,
+          "high": 0.6,
+          "n": 53,
+          "correct": 30,
+          "mean_confidence": 0.577000120338404,
+          "win_rate": 0.5660377358490566
+        },
+        {
+          "low": 0.6,
+          "high": 0.7,
+          "n": 93,
+          "correct": 59,
+          "mean_confidence": 0.6482877225004217,
+          "win_rate": 0.6344086021505376
+        },
+        {
+          "low": 0.7,
+          "high": 0.8,
+          "n": 47,
+          "correct": 39,
+          "mean_confidence": 0.7476469734881787,
+          "win_rate": 0.8297872340425532
+        },
+        {
+          "low": 0.8,
+          "high": 0.9,
+          "n": 12,
+          "correct": 10,
+          "mean_confidence": 0.8362479532758395,
+          "win_rate": 0.8333333333333334
+        },
+        {
+          "low": 0.9,
+          "high": 1,
+          "n": 2,
+          "correct": 1,
+          "mean_confidence": 0.9194956868886948,
+          "win_rate": 0.5
+        }
+      ],
+      "market_confidence": [
+        {
+          "low": 0.5,
+          "high": 0.55,
+          "n": 37,
+          "correct": 22,
+          "mean_confidence": 0.527143945190139,
+          "win_rate": 0.5945945945945946
+        },
+        {
+          "low": 0.55,
+          "high": 0.6,
+          "n": 40,
+          "correct": 27,
+          "mean_confidence": 0.5773281721092985,
+          "win_rate": 0.675
+        },
+        {
+          "low": 0.6,
+          "high": 0.7,
+          "n": 100,
+          "correct": 66,
+          "mean_confidence": 0.6560176687858201,
+          "win_rate": 0.66
+        },
+        {
+          "low": 0.7,
+          "high": 0.8,
+          "n": 56,
+          "correct": 42,
+          "mean_confidence": 0.7545803851911018,
+          "win_rate": 0.75
+        },
+        {
+          "low": 0.8,
+          "high": 0.9,
+          "n": 31,
+          "correct": 27,
+          "mean_confidence": 0.8451273965917268,
+          "win_rate": 0.8709677419354839
+        },
+        {
+          "low": 0.9,
+          "high": 1,
+          "n": 1,
+          "correct": 1,
+          "mean_confidence": 0.9184630089636509,
+          "win_rate": 1.0
+        }
+      ],
+      "disagreement": {
+        "n": 68,
+        "model_correct": 29,
+        "market_correct": 39,
+        "mean_model_pick_confidence": 0.5953783033525243,
+        "mean_market_prob_of_model_pick": 0.38823256952524227
+      }
+    }
+  },
+  "kalshi_hypothetical": {
+    "model_winner_all": {
+      "n": 277,
+      "event_count": 39,
+      "won": 181,
+      "risk": 178.71,
+      "profit": 2.2899999999999956,
+      "roi": 0.012814056292317137,
+      "roi_ci95": [
+        -0.0904725118307984,
+        0.11002344985658694
+      ],
+      "mean_forecast_edge": -0.00894121483775254,
+      "roi_without_fee": 0.043347936361540294,
+      "roi_with_extra_cent": -0.002534993938058018
+    },
+    "market_favorite_all": {
+      "n": 277,
+      "event_count": 39,
+      "won": 184,
+      "risk": 194.75,
+      "profit": -10.750000000000004,
+      "roi": -0.05519897304236202,
+      "roi_ci95": [
+        -0.12259893040421906,
+        0.010499269244991487
+      ],
+      "mean_forecast_edge": -0.11478701513596822,
+      "roi_without_fee": -0.029126213592233063,
+      "roi_with_extra_cent": -0.06826007696981981
+    },
+    "any_side_5pp": {
+      "n": 170,
+      "event_count": 38,
+      "won": 62,
+      "risk": 62.05,
+      "profit": -0.05000000000000204,
+      "roi": -0.000805801772763933,
+      "roi_ci95": [
+        -0.20052019131836607,
+        0.20695690033113182
+      ],
+      "mean_forecast_edge": 0.1484397563688895,
+      "roi_without_fee": 0.052810324333503134,
+      "roi_with_extra_cent": -0.02806082458065526
+    },
+    "any_side_10pp": {
+      "n": 111,
+      "event_count": 35,
+      "won": 41,
+      "risk": 36.81,
+      "profit": 4.189999999999998,
+      "roi": 0.1138277641945123,
+      "roi_ci95": [
+        -0.13608376549412307,
+        0.39561931817472
+      ],
+      "mean_forecast_edge": 0.18747969846467716,
+      "roi_without_fee": 0.17951668584579983,
+      "roi_with_extra_cent": 0.08008429926238123
+    }
+  }
+}

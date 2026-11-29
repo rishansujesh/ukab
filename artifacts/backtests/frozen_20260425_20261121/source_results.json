@@ -1,0 +1,3532 @@
+{
+  "eb6d9fef6c374830": {
+    "winner_name": "Carlos Prates",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 3,
+    "time_ended_seconds": 197,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "5c7c38dece435cde": {
+    "winner_name": "Quillan Salkilld",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 209,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Rich Mitchell",
+    "details": null
+  },
+  "afec383a96893ec5": {
+    "winner_name": "Steve Erceg",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Lukasz Bosacki",
+    "details": null
+  },
+  "cfc884a249141cba": {
+    "winner_name": "Marwan Rahiki",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 167,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "a564219e7a964aa6": {
+    "winner_name": "Brando Pericic",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 224,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Daniel Movahedi",
+    "details": null
+  },
+  "2afaa97901d5587c": {
+    "winner_name": "Louie Sutherland",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Rich Mitchell",
+    "details": null
+  },
+  "46181797eb543a0b": {
+    "winner_name": "Cam Rowston",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Lukasz Bosacki",
+    "details": null
+  },
+  "1cb0711cd49dd95e": {
+    "winner_name": "Junior Tafa",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 162,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Matt Wynne",
+    "details": null
+  },
+  "edff38661bf2866b": {
+    "winner_name": "Jacob Malkoun",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "00bde62cac38e5e9": {
+    "winner_name": "Colby Thicknesse",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Daniel Movahedi",
+    "details": null
+  },
+  "827c64369b374989": {
+    "winner_name": "Wes Schultz",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 3,
+    "time_ended_seconds": 110,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Rich Mitchell",
+    "details": null
+  },
+  "7ac4ae301ed699ab": {
+    "winner_name": "Jonathan Micallef",
+    "method": "S-DEC",
+    "method_raw": "Decision - Split",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Lukasz Bosacki",
+    "details": null
+  },
+  "610a640a0cd81ce5": {
+    "winner_name": "Kody Steele",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 236,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Matt Wynne",
+    "details": null
+  },
+  "70f1621080b3435c": {
+    "winner_name": "Sean Strickland",
+    "method": "S-DEC",
+    "method_raw": "Decision - Split",
+    "round_ended": 5,
+    "time_ended_seconds": 300,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "c85b530861145935": {
+    "winner_name": "Joshua Van",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 5,
+    "time_ended_seconds": 92,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Vitor Ribeiro",
+    "details": null
+  },
+  "22ba4f1b0aafbf82": {
+    "winner_name": "Alexander Volkov",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "845b8653f9cf839c": {
+    "winner_name": "Sean Brady",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Keith Peterson",
+    "details": null
+  },
+  "1158a27a1a04b971": {
+    "winner_name": "King Green",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 260,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Gary Copeland",
+    "details": null
+  },
+  "770c5302e32916ea": {
+    "winner_name": "Ateba Gautier",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 70,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Gary Copeland",
+    "details": null
+  },
+  "f88dc6e0c29cff1d": {
+    "winner_name": "Yaroslav Amosov",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 2,
+    "time_ended_seconds": 73,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Keith Peterson",
+    "details": null
+  },
+  "ffcb47e17eebe6a6": {
+    "winner_name": "Grant Dawson",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 3,
+    "time_ended_seconds": 282,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "e50857173607d631": {
+    "winner_name": "Jim Miller",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 209,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Keith Peterson",
+    "details": null
+  },
+  "9d35723a53749931": {
+    "winner_name": "Roman Kopylov",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Gasper Oliver",
+    "details": null
+  },
+  "303018d7459323b4": {
+    "winner_name": "Pat Sabatini",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Vincent Dudley",
+    "details": null
+  },
+  "1f5d0b106385b2ac": {
+    "winner_name": "Baisangur Susurkaev",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 3,
+    "time_ended_seconds": 252,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Gasper Oliver",
+    "details": null
+  },
+  "e92d89cb2d69235e": {
+    "winner_name": "Jose Ochoa",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Giovanna Scano",
+    "details": null
+  },
+  "e4aa608124896794": {
+    "winner_name": "Arnold Allen",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 5,
+    "time_ended_seconds": 300,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "fc1266e2892ed111": {
+    "winner_name": "Dooho Choi",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 269,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "ecb7ff543dd41bf8": {
+    "winner_name": "Juan Diaz",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 2,
+    "time_ended_seconds": 248,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Eric McMahon",
+    "details": null
+  },
+  "57bd683efc797fc1": {
+    "winner_name": "Modestas Bukauskas",
+    "method": "S-DEC",
+    "method_raw": "Decision - Split",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "a6ec8573a9d38c51": {
+    "winner_name": "Benardo Sopaj",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 2,
+    "time_ended_seconds": 145,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jerin Valel",
+    "details": null
+  },
+  "ec32745308e2b055": {
+    "winner_name": "Khaos Williams",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 211,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "6242cda790f2085d": {
+    "winner_name": "Ivan Erslan",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Eric McMahon",
+    "details": null
+  },
+  "c9e0aa88afb81dab": {
+    "winner_name": "Tommy Gantt",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 171,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "5f7111b982bcf6e3": {
+    "winner_name": "Ketlen Vieira",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jerin Valel",
+    "details": null
+  },
+  "48cb604345f11766": {
+    "winner_name": "Cody Brundage",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 44,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "b98ead4eff6bf872": {
+    "winner_name": "Alice Ardelean",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 2,
+    "time_ended_seconds": 276,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Eric McMahon",
+    "details": null
+  },
+  "b482d4452e4d0eee": {
+    "winner_name": "Luis Gurule",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jerin Valel",
+    "details": null
+  },
+  "39417b7d07c2fd83": {
+    "winner_name": "Nicolle Caliari",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 3,
+    "time_ended_seconds": 188,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "423f32dd018ac218": {
+    "winner_name": "Song Yadong",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 2,
+    "time_ended_seconds": 282,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "a23d84f15207e459": {
+    "winner_name": "Alonzo Menifield",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 255,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "f74e4afdf6ae29d1": {
+    "winner_name": "Sergei Pavlovich",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 39,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Lukasz Bosacki",
+    "details": null
+  },
+  "00959e29e4a10e26": {
+    "winner_name": "Kai Asakura",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 110,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "c1c9dfd0c0952f18": {
+    "winner_name": "Jake Matthews",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "7e8749cbf32ef1f8": {
+    "winner_name": null,
+    "method": "Could Not Continue",
+    "method_raw": "Could Not Continue",
+    "round_ended": 2,
+    "time_ended_seconds": 105,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mark Craig",
+    "details": null
+  },
+  "f6d09973de0f83e7": {
+    "winner_name": "Luis Felipe Dias",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 220,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Lukasz Bosacki",
+    "details": null
+  },
+  "bc0b3c16246e0d1d": {
+    "winner_name": "Jose Souza",
+    "method": "S-DEC",
+    "method_raw": "Decision - Split",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Vitor Ribeiro",
+    "details": null
+  },
+  "3bc0190fb17ba42f": {
+    "winner_name": "Cody Haddon",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 131,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "224dce2c0b03e7eb": {
+    "winner_name": "Rei Tsuruya",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 199,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "3f719885c9916e06": {
+    "winner_name": "Angela Hill",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mark Craig",
+    "details": null
+  },
+  "34d5ec676fb5bce3": {
+    "winner_name": "Rodrigo Vera",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 110,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Lukasz Bosacki",
+    "details": null
+  },
+  "370ff29489150560": {
+    "winner_name": "Jaqueline Amorim",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 244,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Vitor Ribeiro",
+    "details": null
+  },
+  "5c69b019e6deee41": {
+    "winner_name": "Gabriel Bonfim",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 5,
+    "time_ended_seconds": 300,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "419fff06f338f5c6": {
+    "winner_name": "Brendan Allen",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Dan Miragliotta",
+    "details": null
+  },
+  "58ffa2dac4f2e7d0": {
+    "winner_name": "Tom Nolan",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "c47796e11a801e12": {
+    "winner_name": "Bryce Mitchell",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 3,
+    "time_ended_seconds": 292,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "bfe4950b3de83e9c": {
+    "winner_name": "Iwo Baraniewski",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 85,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Dan Miragliotta",
+    "details": null
+  },
+  "5d2eedd05081ed23": {
+    "winner_name": "Alessandro Costa",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 148,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "90940d93d6e0998f": {
+    "winner_name": "Marcus McGhee",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "20d74ed23d3e9b3a": {
+    "winner_name": "Edgar Chairez",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 253,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "98e77712f99956ff": {
+    "winner_name": "Chelsea Chandler",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 222,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "44cfbb8c3c356c65": {
+    "winner_name": "Joanderson Brito",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 259,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "a6b211d8dab5edec": {
+    "winner_name": "Jeisla Chaves",
+    "method": "S-DEC",
+    "method_raw": "Decision - Split",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Dan Miragliotta",
+    "details": null
+  },
+  "b0474597b2c60482": {
+    "winner_name": "Ketlen Souza",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 94,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "7208e40818401e88": {
+    "winner_name": "Justin Gaethje",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 4,
+    "time_ended_seconds": 300,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "5727d5be8c373346": {
+    "winner_name": "Ciryl Gane",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 87,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "60de0423ae6ed097": {
+    "winner_name": "Sean O'Malley",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 242,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "30cdb851f6c63444": {
+    "winner_name": "Josh Hokit",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 249,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "9a9b30b3165b62e4": {
+    "winner_name": "Mauricio Ruffy",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 269,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "00e8d4b961a65d21": {
+    "winner_name": "Bo Nickal",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 274,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "127ba4a1ccb3d4a6": {
+    "winner_name": "Diego Lopes",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 162,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "33afdd7ad43a2756": {
+    "winner_name": "Manel Kape",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 3,
+    "time_ended_seconds": 162,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "afc021700481ac4e": {
+    "winner_name": "Navajo Stirling",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 203,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "aaec28fa3c0c576d": {
+    "winner_name": "Christian Rodriguez",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 223,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "e4849375d1949c74": {
+    "winner_name": "Murtazali Magomedov",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 77,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "571a3eabff5c7ba7": {
+    "winner_name": "Vinicius Oliveira",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 296,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "17d31249c9ab18af": {
+    "winner_name": "Kevin Borjas",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "c0980a613f24accd": {
+    "winner_name": "Bia Mesquita",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 196,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "3b4803afa824fea3": {
+    "winner_name": "Mitch Raposo",
+    "method": "S-DEC",
+    "method_raw": "Decision - Split",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "8b809ba1880aded0": {
+    "winner_name": "Gaston Bolanos",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "6658fe4531c86674": {
+    "winner_name": "Levan Chokheli",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 23,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "b23a1a5d35eb438a": {
+    "winner_name": "Luana Santos",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "9efa4de316b8bf43": {
+    "winner_name": "Shane Collins",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "c13dc0cccef263f7": {
+    "winner_name": "Rafael Fiziev",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 15,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "012c307c9d446c4d": {
+    "winner_name": "Shara Magomedov",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "809814f03ff3140c": {
+    "winner_name": "Matheus Camilo",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 91,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Rich Mitchell",
+    "details": null
+  },
+  "81cde317c156723b": {
+    "winner_name": "Asu Almabayev",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 3,
+    "time_ended_seconds": 213,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "d83294b031502177": {
+    "winner_name": "Ikram Aliskerov",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "35985895d4ef321e": {
+    "winner_name": "Abus Magomedov",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 205,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jim Perdios",
+    "details": null
+  },
+  "6a35ff33b8597904": {
+    "winner_name": "Farman Hasanov",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Rich Mitchell",
+    "details": null
+  },
+  "48b1ee7ab45add4c": {
+    "winner_name": "Abdul Rakhman Yakhyaev",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 8,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jim Perdios",
+    "details": null
+  },
+  "5e7f4ba1210f433d": {
+    "winner_name": "Nursulton Ruziboev",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 238,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "1a7119f3996b5635": {
+    "winner_name": "Kaan Ofli",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 256,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Rich Mitchell",
+    "details": null
+  },
+  "0e60ab32f3d03929": {
+    "winner_name": "Daniil Donchenko",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 95,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "ae0a91c8f92f4758": {
+    "winner_name": "Jean Matsumoto",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Rich Mitchell",
+    "details": null
+  },
+  "f1cb2e7ef096ec7c": {
+    "winner_name": "Tahir Abdullayev",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 3,
+    "time_ended_seconds": 268,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jim Perdios",
+    "details": null
+  },
+  "989760fa75321d69": {
+    "winner_name": "Max Holloway",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 69,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "130b325610c54a64": {
+    "winner_name": "Paddy Pimblett",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 52,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "c572daedf2012a49": {
+    "winner_name": "Mario Bautista",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "a3ab1979192b647c": {
+    "winner_name": "Brandon Royval",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 3,
+    "time_ended_seconds": 220,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "a26ea74f2e908842": {
+    "winner_name": "King Green",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 299,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "7765e5e779dd7dc9": {
+    "winner_name": "Robert Whittaker",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 3,
+    "time_ended_seconds": 61,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "118c25bda9392140": {
+    "winner_name": "Gable Steveson",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 151,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "e9f389ba3a1e33c4": {
+    "winner_name": "Adrian Yanez",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 167,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "930317fde9dbc55e": {
+    "winner_name": "Luke Riley",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 183,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "e84c3f1f9a33fa90": {
+    "winner_name": "Wang Cong",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "b223b10ef19f912c": {
+    "winner_name": "Damian Pinas",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 284,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "9e00ee7644774e18": {
+    "winner_name": "Farid Basharat",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "1162a74e3604c488": {
+    "winner_name": "Ryan Gandra",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 75,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "1b6a3b0d27654d3e": {
+    "winner_name": "Alessandro Costa",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 2,
+    "time_ended_seconds": 139,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "701c97405da76603": {
+    "winner_name": "Dricus Du Plessis",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 5,
+    "time_ended_seconds": 300,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "4eff5a845db17572": {
+    "winner_name": "Christian Leroy Duncan",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "f2abca7379982d4f": {
+    "winner_name": "Chase Hooper",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 135,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Blake Grice",
+    "details": null
+  },
+  "52ddf20a10890b41": {
+    "winner_name": "Fatima Kline",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kevin Nix",
+    "details": null
+  },
+  "c64c6ba6eb1e1d06": {
+    "winner_name": "Tommy McMillen",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 3,
+    "time_ended_seconds": 209,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Nick Berens",
+    "details": null
+  },
+  "3bd159c1bed14700": {
+    "winner_name": "Jose Delgado",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "f2eb569176e46edf": {
+    "winner_name": "Jean-Paul Lebosnoyani",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "46d800ce45fdd3e6": {
+    "winner_name": "Felipe Franco",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 100,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Blake Grice",
+    "details": null
+  },
+  "9e525f939fba3e73": {
+    "winner_name": "Ezra Elliott",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Nick Berens",
+    "details": null
+  },
+  "410e6b9e01660b35": {
+    "winner_name": "Alden Coria",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kevin Nix",
+    "details": null
+  },
+  "e05155c1b5c2dc74": {
+    "winner_name": "RJ Harris",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 100,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Nick Berens",
+    "details": null
+  },
+  "307ea95ad7ebe466": {
+    "winner_name": "Dione Barbosa",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 244,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kevin Nix",
+    "details": null
+  },
+  "9009ec7b91f2be14": {
+    "winner_name": "Magomed Ankalaev",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 5,
+    "time_ended_seconds": 161,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "c36cd04f8f560f0a": {
+    "winner_name": "Ramazan Temirov",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 261,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "4ace64aa144389c5": {
+    "winner_name": "Magomed Zaynukov",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "5ffb251c6ea48b65": {
+    "winner_name": "Rizvan Kuniev",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 3,
+    "time_ended_seconds": 72,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jim Perdios",
+    "details": null
+  },
+  "61280e5644189c61": {
+    "winner_name": "Abubakar Vagaev",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "d7070ab1b2144f8d": {
+    "winner_name": "Valter Walker",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 92,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Daniel Movahedi",
+    "details": null
+  },
+  "05bc7a042156b6f6": {
+    "winner_name": "Muhammad Saidov",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 289,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jim Perdios",
+    "details": null
+  },
+  "f6e6b004f07363e9": {
+    "winner_name": "Sam Patterson",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 186,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "a122306d0ce5fbfb": {
+    "winner_name": "Axel Sola",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 284,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "3ac870d6e7d323b7": {
+    "winner_name": "Magomed Tuchalov",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Daniel Movahedi",
+    "details": null
+  },
+  "3859314324918eeb": {
+    "winner_name": "Nurullo Aliev",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jim Perdios",
+    "details": null
+  },
+  "532340708f0500bd": {
+    "winner_name": "Abdul Hussein",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 3,
+    "time_ended_seconds": 187,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "68ae50dbf98dc15f": {
+    "winner_name": "Uros Medic",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 30,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "0c3c835e681972d3": {
+    "winner_name": "Navajo Stirling",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 176,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "eb8753ed0476b3d1": {
+    "winner_name": "Aleksandar Rakic",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "f425b7a527dd53aa": {
+    "winner_name": "Robert Valentin",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 254,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jacob Montalvo",
+    "details": null
+  },
+  "7ecb154439aca0f9": {
+    "winner_name": "Gilbert Urbina",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 61,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "fec91da886d80200": {
+    "winner_name": "Noah Gugnon",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 81,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "fbd99ae7e1ff993a": {
+    "winner_name": "Tofiq Musayev",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 247,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "f1bce0c9a3fa4bcb": {
+    "winner_name": "Michael Oliveira",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 109,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jacob Montalvo",
+    "details": null
+  },
+  "4350abb4f1933f88": {
+    "winner_name": "Borislav Nikolic",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "13aa6688d0538095": {
+    "winner_name": "Bogdan Grad",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 2,
+    "time_ended_seconds": 273,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "5425c577ed4f50b3": {
+    "winner_name": "Mateusz Rebecki",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 281,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "f78f34ef2ee7b02c": {
+    "winner_name": "Nina Milosevic",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 221,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jacob Montalvo",
+    "details": null
+  },
+  "94cef172179c9778": {
+    "winner_name": "Jovan Leka",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 142,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Vladimir Badrljica",
+    "details": null
+  },
+  "878a7e6fec3e4573": {
+    "winner_name": "Stephanie Luciano",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 200,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Dejan Tesic",
+    "details": null
+  },
+  "a10deecfb8558335": {
+    "winner_name": "Quillan Salkilld",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 265,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "d5245f5b96b8afdf": {
+    "winner_name": "Diego Ferreira",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "06bfde3e3577906f": {
+    "winner_name": "Yadier del Valle",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 35,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "13f31f7a784013a3": {
+    "winner_name": "Alexia Thainara",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "f44ab9e9e4a89735": {
+    "winner_name": "Ty Miller",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 3,
+    "time_ended_seconds": 15,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "3050549d19395f6f": {
+    "winner_name": "Steven Asplund",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "13380a8d6cdbb381": {
+    "winner_name": "Diyar Nurgozhay",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 299,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "64829a32c78ab656": {
+    "winner_name": "Jose Montanha",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 110,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "81ae2a465e0dfa4f": {
+    "winner_name": "Manoel Sousa",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "1168a8e59aacfd72": {
+    "winner_name": "Miles Johns",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 189,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "d463229133909215": {
+    "winner_name": "Juliana Miller",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 2,
+    "time_ended_seconds": 98,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "ded584e13276cbcb": {
+    "winner_name": "Carol Foro",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "365fd759c03e93cf": {
+    "winner_name": "Islam Makhachev",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 5,
+    "time_ended_seconds": 300,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "4700d42c9869674a": {
+    "winner_name": "Mackenzie Dern",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 5,
+    "time_ended_seconds": 300,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Keith Peterson",
+    "details": null
+  },
+  "d4bd456d70965734": {
+    "winner_name": "Jalin Turner",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 39,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "53902dcb3e213b18": {
+    "winner_name": "Dustin Stoltzfus",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 2,
+    "time_ended_seconds": 265,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Keith Peterson",
+    "details": null
+  },
+  "8e482cead0c7eb15": {
+    "winner_name": "Esteban Ribovics",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 92,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "6e495deac1f57169": {
+    "winner_name": "Chidi Njokuani",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Keith Peterson",
+    "details": null
+  },
+  "e7c11d1b22d50ba0": {
+    "winner_name": "Charles Johnson",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 3,
+    "time_ended_seconds": 96,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "9c5da658c76da7c0": {
+    "winner_name": "Donte Johnson",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 98,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Blake Grice",
+    "details": null
+  },
+  "e79e4d13546d2360": {
+    "winner_name": "Tresean Gore",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "360b13f97e7ca703": {
+    "winner_name": "Lucas Fernando",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 3,
+    "time_ended_seconds": 70,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Keith Peterson",
+    "details": null
+  },
+  "e7077d030d5fc15f": {
+    "winner_name": "Neil Magny",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 200,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "d5ebdf462c9b59b3": {
+    "winner_name": "Jeremiah Wells",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 3,
+    "time_ended_seconds": 84,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Blake Grice",
+    "details": null
+  },
+  "fb77b08a90b92d5b": {
+    "winner_name": "Gregory Rodrigues",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 5,
+    "time_ended_seconds": 300,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "a57ccf31c5f6f82b": {
+    "winner_name": "Vitor Petrino",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "0eba299c9b6760fa": {
+    "winner_name": "Reinier de Ridder",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 241,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Frank Trigg",
+    "details": null
+  },
+  "bf70d01518c80fba": {
+    "winner_name": "MarQuel Mederos",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 127,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "a4b3becc0cc394d7": {
+    "winner_name": "Carli Judice",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 99,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "David Shurley",
+    "details": null
+  },
+  "a6873fd459587d17": {
+    "winner_name": "Anthony Wint",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 269,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "2bbacf9ed3c64184": {
+    "winner_name": "Jamall Emmers",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 218,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "5d2c1c4dd444772f": {
+    "winner_name": "Shamil Gaziev",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 80,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "bbd05484f8c8d739": {
+    "winner_name": "Chris Padilla",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 3,
+    "time_ended_seconds": 299,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Frank Trigg",
+    "details": null
+  },
+  "7e86f774f19e5e59": {
+    "winner_name": "Marcio Barbosa",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 167,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "116dc88b63113f61": {
+    "winner_name": "Stan Dorsainvil",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "11e4a448ce1ae5e3": {
+    "winner_name": "Jackson McVey",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 253,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "97fb716bc7b8751a": {
+    "winner_name": "Shanelle Dyer",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 3,
+    "time_ended_seconds": 102,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "David Shurley",
+    "details": null
+  },
+  "228fefc6923c40a5": {
+    "winner_name": "Song Yadong",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 108,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "73cb6c4e060c4ee9": {
+    "winner_name": "Denise Gomes",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 289,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "4af8cb715ac0d459": {
+    "winner_name": "Kai Asakura",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 34,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Vitor Ribeiro",
+    "details": null
+  },
+  "48a5d9c4592d2f2a": {
+    "winner_name": "Sumudaerji",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "f894989058f2bb05": {
+    "winner_name": "Liu Ce",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 266,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "1fe768d599c159dc": {
+    "winner_name": "Bilal Hasan",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 148,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Vitor Ribeiro",
+    "details": null
+  },
+  "80f7f5405d5ffca0": {
+    "winner_name": "Andre Lima",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 3,
+    "time_ended_seconds": 183,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Steve Perceval",
+    "details": null
+  },
+  "ec5281a72f09d8ac": {
+    "winner_name": "Rei Tsuruya",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 254,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Matt Wynne",
+    "details": null
+  },
+  "8a980234dab7ae43": {
+    "winner_name": "Sean Woodson",
+    "method": "S-DEC",
+    "method_raw": "Decision - Split",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "636867bbc9f96739": {
+    "winner_name": "Francesco Nuzzi",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 60,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "ab5922e10699e869": {
+    "winner_name": "Hector Santiago",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 53,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Vitor Ribeiro",
+    "details": null
+  },
+  "6206c62fc8f0b71b": {
+    "winner_name": "Julia Polastri",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 186,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Steve Perceval",
+    "details": null
+  },
+  "6cd4457edf4089f9": {
+    "winner_name": "Cam Nelson",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Matt Wynne",
+    "details": null
+  },
+  "bba8c0ab999b9e6f": {
+    "winner_name": "Salahdine Parnasse",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 155,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "55f698e5c4ed2c47": {
+    "winner_name": "Axel Sola",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 100,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "c23197c7e4f2fd9d": {
+    "winner_name": "Michael Page",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "8300a095a4908ab1": {
+    "winner_name": "Daniil Donchenko",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "cbf9063d23513661": {
+    "winner_name": "Kurtis Campbell",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 3,
+    "time_ended_seconds": 187,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "b90b099c1f47bb93": {
+    "winner_name": "Losene Keita",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 174,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "ad17c34e0cc7d702": {
+    "winner_name": "Felipe Lima",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "b1c6ea7d7d413bd5": {
+    "winner_name": "Mario Pinto",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 55,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "94d411112ebe8fad": {
+    "winner_name": "Modestas Bukauskas",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 237,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "ac3af13ffe39b1d8": {
+    "winner_name": "Pavel Andrusca",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "1f973e21581b082a": {
+    "winner_name": "Fabia Sintes",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "809ebb0cfdd01ce2": {
+    "winner_name": "Nora Cornolle",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Christophe Chapuis",
+    "details": null
+  },
+  "e5fd7ef7ccf955b8": {
+    "winner_name": "Matthieu Duclos",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 275,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mohamed Khamallah",
+    "details": null
+  },
+  "9226a13d001b49ec": {
+    "winner_name": "Delphine Benouaich",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 2,
+    "time_ended_seconds": 262,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mourad Benseghir",
+    "details": null
+  },
+  "034c04e480d87b8f": {
+    "winner_name": "Jean Silva",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 3,
+    "time_ended_seconds": 177,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Dan Miragliotta",
+    "details": null
+  },
+  "1aa008d8597a73b8": {
+    "winner_name": "Brandon Moreno",
+    "method": "S-DEC",
+    "method_raw": "Decision - Split",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "1fca7dfa9e1e15cb": {
+    "winner_name": "Tommy McMillen",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "d9712b45c094730e": {
+    "winner_name": "Alexa Grasso",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Blake Grice",
+    "details": null
+  },
+  "606639bf387f60e2": {
+    "winner_name": "Curtis Blaydes",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Dan Miragliotta",
+    "details": null
+  },
+  "51caa91f68873cf5": {
+    "winner_name": "David Martinez",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Blake Grice",
+    "details": null
+  },
+  "f154037892b9fb94": {
+    "winner_name": "Tim Elliott",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "046c22f769fd8300": {
+    "winner_name": "Ignacio Bahamondes",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Blake Grice",
+    "details": null
+  },
+  "9a0e77ecd1b7f04e": {
+    "winner_name": "Yousri Belgaroui",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 265,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Brad Frank",
+    "details": null
+  },
+  "0aa849ca85e4355a": {
+    "winner_name": "Tommy Gantt",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 3,
+    "time_ended_seconds": 166,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "d0d48877bf3724d1": {
+    "winner_name": "Rongzhu",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Gustav Gibson",
+    "details": null
+  },
+  "5a91827fe8c1dc26": {
+    "winner_name": "Sean King III",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 36,
+    "time_format": "3 Rnd (10-5-5)",
+    "referee": "Brad Frank",
+    "details": null
+  },
+  "64da2e60f1b472fa": {
+    "winner_name": "Regina Tarin",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Gustav Gibson",
+    "details": null
+  },
+  "568ec6af4008355a": {
+    "winner_name": "Joshua Van",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 5,
+    "time_ended_seconds": 300,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "fe612d20eec7ef35": {
+    "winner_name": "Arman Tsarukyan",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 296,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "f7810c98786c3dd8": {
+    "winner_name": "Patricio Pitbull",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 208,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "023ce4fa7b7b76f9": {
+    "winner_name": "Sean Sharaf",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 12,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Frank Trigg",
+    "details": null
+  },
+  "196c64693a2ce308": {
+    "winner_name": "Alonzo Menifield",
+    "method": "S-DEC",
+    "method_raw": "Decision - Split",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jonathan Romero",
+    "details": null
+  },
+  "d0361fe28d05a0b5": {
+    "winner_name": "Marlon Vera",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 3,
+    "time_ended_seconds": 122,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "3f2d637ffb324a51": {
+    "winner_name": "Robelis Despaigne",
+    "method": "S-DEC",
+    "method_raw": "Decision - Split",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "d89cc2cb92cd8407": {
+    "winner_name": "Michael Aswell Jr.",
+    "method": "S-DEC",
+    "method_raw": "Decision - Split",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "51789f77811b1817": {
+    "winner_name": "Ryan Gandra",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 124,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jonathan Romero",
+    "details": null
+  },
+  "9be47241c960d082": {
+    "winner_name": "Edmen Shahbazyan",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "73304588cef4f88b": {
+    "winner_name": "Casey O'Neill",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 202,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "2e35163040eb3189": {
+    "winner_name": "Joanderson Brito",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 117,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Frank Trigg",
+    "details": null
+  },
+  "0e55d8a3d7a73912": {
+    "winner_name": "Raul Rosas Jr.",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 5,
+    "time_ended_seconds": 98,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "5e5d01e437bced71": {
+    "winner_name": "Ailin Perez",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "7c954175878dd610": {
+    "winner_name": "Luis Hernandez",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 57,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Blake Grice",
+    "details": null
+  },
+  "3a70ed81e5611d24": {
+    "winner_name": "Ilimbek Akylbek",
+    "method": "DQ",
+    "method_raw": "DQ",
+    "round_ended": 1,
+    "time_ended_seconds": 139,
+    "time_format": "3 Rnd + OT (5-5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "7bff1b7a45666e98": {
+    "winner_name": "Tina Black",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 199,
+    "time_format": "3 Rnd + OT (5-5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "29423f522e76f12e": {
+    "winner_name": "Brady Hiestand",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 2,
+    "time_ended_seconds": 247,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "5a5395d939bb3ff3": {
+    "winner_name": "Rodolfo Vieira",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "30b73c201daa089c": {
+    "winner_name": "Christian Edwards",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 3,
+    "time_ended_seconds": 107,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Blake Grice",
+    "details": null
+  },
+  "15d95453729f4c2c": {
+    "winner_name": "Elves Brener",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 254,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "9037b26e92e25357": {
+    "winner_name": "Montel Jackson",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 159,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "577011f3bbcf7f91": {
+    "winner_name": "Alatengheili",
+    "method": "S-DEC",
+    "method_raw": "Decision - Split",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "f34e58d365bb37b1": {
+    "winner_name": "Yazmin Jauregui",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 62,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Blake Grice",
+    "details": null
+  },
+  "3f804eec9183e597": {
+    "winner_name": "Natalia Silva",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 5,
+    "time_ended_seconds": 300,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "514366f770553cc9": {
+    "winner_name": "Payton Talbott",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 129,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "c93d7f60674df307": {
+    "winner_name": "Esteban Ribovics",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 248,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "a7c8722ad85eee5f": {
+    "winner_name": "Roberto Soldic",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "ec45db01699c4b05": {
+    "winner_name": "Roman Kopylov",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 192,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "54bbe6d1eb248128": {
+    "winner_name": "Imanol Rodriguez",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 191,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "31b85cd63fb291ed": {
+    "winner_name": "Damian Pinas",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 75,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "041f9b7dd3542fa6": {
+    "winner_name": "Marcus McGhee",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 298,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Tyler Tomlinson",
+    "details": null
+  },
+  "bd673bf80b95d350": {
+    "winner_name": "Anthony Wint",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 23,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "e92092a37dc1cfc8": {
+    "winner_name": "Johnny Walker",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 215,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "bc35fb29afba68b9": {
+    "winner_name": "Jacobe Smith",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 92,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "d0d2339f56681707": {
+    "winner_name": "Alexander Hernandez",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 192,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "bf93e735845cb960": {
+    "winner_name": "Ismail Naurdiev",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Tyler Tomlinson",
+    "details": null
+  },
+  "e87db876810cbc3c": {
+    "winner_name": "Eric Nolan",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 3,
+    "time_ended_seconds": 206,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "7db1a3dac7e343e7": {
+    "winner_name": "Brendan Allen",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 5,
+    "time_ended_seconds": 166,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "295339c08c80a3cf": {
+    "winner_name": "Jai Herbert",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "4f0f783503d5b5c4": {
+    "winner_name": "Loopy Godinez",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "e8710a6236db464e": {
+    "winner_name": "Andre Fili",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 22,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "c56bbc28d155f846": {
+    "winner_name": "Otari Tanzilovi",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 159,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "eda03e3ddf74d1cd": {
+    "winner_name": "Julius Walker",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 215,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "254ace2091125fc6": {
+    "winner_name": "Francisco Prado",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 263,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "e5496bb07c76d010": {
+    "winner_name": "Niko Price",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 118,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "ab17995c72396061": {
+    "winner_name": "Brendson Ribeiro",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 109,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "e997bc8caf59cf03": {
+    "winner_name": "Allen Frye Jr.",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 179,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "335b3ce2b5c0a3cd": {
+    "winner_name": "Alice Pereira",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "e556bdf83f767d4b": {
+    "winner_name": null,
+    "method": "M-DEC",
+    "method_raw": "Decision - Majority",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "c20c949ceba035f3": {
+    "winner_name": "Mike Malott",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 152,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "16f8c3c83d56a25a": {
+    "winner_name": "Jasmine Jasudavicius",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jerin Valel",
+    "details": null
+  },
+  "3f8c17d553845f70": {
+    "winner_name": "Cristian Perez",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 27,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "250651ba9f60e12f": {
+    "winner_name": "Marc-Andre Barriault",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 268,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "5192be72d199804c": {
+    "winner_name": "Timmy Cuamba",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 2,
+    "time_ended_seconds": 168,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Andy Social",
+    "details": null
+  },
+  "49707683a6ebf34c": {
+    "winner_name": "Mandel Nallo",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 47,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Luke Boutin",
+    "details": null
+  },
+  "856716a6ee05e0ca": {
+    "winner_name": "Tanner Boser",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 3,
+    "time_ended_seconds": 266,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "b6ab5f1be3d3eb9e": {
+    "winner_name": "Nick Galanti",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 86,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jerin Valel",
+    "details": null
+  },
+  "88247eaef34c209b": {
+    "winner_name": "Joel Faglier",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 131,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "d9b442194ca25bd9": {
+    "winner_name": "Katlyn Cerminara",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 286,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Luke Boutin",
+    "details": null
+  },
+  "fb6b38c62d1a78be": {
+    "winner_name": "Steven Koslow",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 3,
+    "time_ended_seconds": 271,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Tubbs",
+    "details": null
+  },
+  "f07778a744322922": {
+    "winner_name": "Chelsea Chandler",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 292,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Andy Social",
+    "details": null
+  },
+  "0768a3792443212d": {
+    "winner_name": "SuYoung You",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 3,
+    "time_ended_seconds": 259,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "ce1388d6c7651d2e": {
+    "winner_name": "Alexander Volkanovski",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 294,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "e262f5e588b149a6": {
+    "winner_name": "Petr Yan",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 5,
+    "time_ended_seconds": 300,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "b9004bd72276a190": {
+    "winner_name": "Lone'er Kavanagh",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 268,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "8788a6dda6e64aff": {
+    "winner_name": "Alexander Volkov",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "8271c52b2987e021": {
+    "winner_name": "Aaron Pico",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 74,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Lukasz Bosacki",
+    "details": null
+  },
+  "c6bcc7e9fb90da47": {
+    "winner_name": "Dominick Reyes",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 160,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "6193cd89b1cd9a9e": {
+    "winner_name": "Abdul Rakhman Yakhyaev",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 158,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "69aec85e917d47e6": {
+    "winner_name": "Abus Magomedov",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 104,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Saman Amidi",
+    "details": null
+  },
+  "c70b4b6a8a5a3abb": {
+    "winner_name": "Grant Dawson",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "411ec0a245687c49": {
+    "winner_name": "Colby Thicknesse",
+    "method": "S-DEC",
+    "method_raw": "Decision - Split",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "23a6bddecfa23fcd": {
+    "winner_name": "Abubakar Vagaev",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Lukasz Bosacki",
+    "details": null
+  },
+  "1fa88509d87cc05e": {
+    "winner_name": "Daniel Santos",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "02df66c779a72260": {
+    "winner_name": "Kody Steele",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 234,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Saman Amidi",
+    "details": null
+  },
+  "4081a5fe66569321": {
+    "winner_name": "Iasmin Lucindo",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Lukasz Bosacki",
+    "details": null
+  },
+  "6d7244be5589953c": {
+    "winner_name": "Tom Nolan",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 3,
+    "time_ended_seconds": 88,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Dan Miragliotta",
+    "details": null
+  },
+  "d37d3af2529c3fd5": {
+    "winner_name": "Jacobe Smith",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "b74a628c5fa4ce55": {
+    "winner_name": "Cody Durden",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "d08ad0f685b82b5b": {
+    "winner_name": "Luana Santos",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "a7b3c1386172d083": {
+    "winner_name": "Jean-Paul Lebosnoyani",
+    "method": "TKO - Doctor's Stoppage",
+    "method_raw": "TKO - Doctor's Stoppage",
+    "round_ended": 3,
+    "time_ended_seconds": 131,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Dan Miragliotta",
+    "details": null
+  },
+  "b7f8e619c7d9a7de": {
+    "winner_name": "Dakota Hope",
+    "method": "S-DEC",
+    "method_raw": "Decision - Split",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "8b2fcf7f83bf72b6": {
+    "winner_name": "Rodrigo Sezinando",
+    "method": "TKO - Doctor's Stoppage",
+    "method_raw": "TKO - Doctor's Stoppage",
+    "round_ended": 2,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "52d61656f77f6650": {
+    "winner_name": "Julian Erosa",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 91,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "b6cee8bf625cc566": {
+    "winner_name": "Zach Reese",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "f9bda28454d49c78": {
+    "winner_name": "Joe Kropschot",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 2,
+    "time_ended_seconds": 85,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Dan Miragliotta",
+    "details": null
+  },
+  "78b166a244a2b534": {
+    "winner_name": "Piera Rodriguez",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "1bf2edb30de4c976": {
+    "winner_name": "Lucia Szabova",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 3,
+    "time_ended_seconds": 200,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "4e6c304705f82ce0": {
+    "winner_name": "Johnny Walker",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 3,
+    "time_ended_seconds": 147,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "588347615984ec29": {
+    "winner_name": "Tatiana Suarez",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Keith Peterson",
+    "details": null
+  },
+  "1f9c3310eeb1fb93": {
+    "winner_name": "Elijah Smith",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 60,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "1955773d3e42a616": {
+    "winner_name": "Lucas Fernando",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "d5bb4cadca484a31": {
+    "winner_name": "Nina Milosevic",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 220,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "beda278798850354": {
+    "winner_name": "Mitch Raposo",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Keith Peterson",
+    "details": null
+  },
+  "85d62e821823ba69": {
+    "winner_name": "Ollie Schmid",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "a21a21810258623e": {
+    "winner_name": "Thomas Petersen",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 3,
+    "time_ended_seconds": 287,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "1452e906a169875d": {
+    "winner_name": "Karine Silva",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "9f33576489a0370c": {
+    "winner_name": "Murtazali Magomedov",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Keith Peterson",
+    "details": null
+  },
+  "397399a62874a00e": {
+    "winner_name": "Austin Bashi",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 67,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Herb Dean",
+    "details": null
+  },
+  "869c3394cadfb23c": {
+    "winner_name": "Andre Petroski",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 279,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Chris Tognoni",
+    "details": null
+  },
+  "cd446b8759b30093": {
+    "winner_name": "Seokhyeon Ko",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "e2cd8521c8ba55b2": {
+    "winner_name": "Jose Souza",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 256,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Keith Peterson",
+    "details": null
+  },
+  "30dbf1eceb2e1f8d": {
+    "winner_name": "Ciryl Gane",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 5,
+    "time_ended_seconds": 300,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "32112fd0aaf7fba2": {
+    "winner_name": "Kayla Harrison",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 4,
+    "time_ended_seconds": 89,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Blake Grice",
+    "details": null
+  },
+  "b8e1d974531a3d86": {
+    "winner_name": "Caio Borralho",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Keith Peterson",
+    "details": null
+  },
+  "79c49d244eab9005": {
+    "winner_name": null,
+    "method": "M-DEC",
+    "method_raw": "Decision - Majority",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "fdefe4d1a8ef2997": {
+    "winner_name": "Luis Gurule",
+    "method": "S-DEC",
+    "method_raw": "Decision - Split",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kevin MacDonald",
+    "details": null
+  },
+  "7c4d24762cdfdae5": {
+    "winner_name": "Stephen Thompson",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 3,
+    "time_ended_seconds": 174,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "f11b0e41c0c97900": {
+    "winner_name": "Chris Duncan",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Blake Grice",
+    "details": null
+  },
+  "cb2fd3afd5031f0d": {
+    "winner_name": "Terrance McKinney",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 113,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Keith Peterson",
+    "details": null
+  },
+  "2a4b33c38e7b16b0": {
+    "winner_name": "Cesar Almeida",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 200,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kevin MacDonald",
+    "details": null
+  },
+  "9dbb5ad42f7801f9": {
+    "winner_name": "Melquizael Costa",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "f24ca8e51be2ba77": {
+    "winner_name": "Bia Mesquita",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 1,
+    "time_ended_seconds": 203,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Blake Grice",
+    "details": null
+  },
+  "93d70d9869c66ed1": {
+    "winner_name": "Juan Diaz",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kevin Mulhall",
+    "details": null
+  },
+  "aad8a97d1a0852a0": {
+    "winner_name": "Evan Elder",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kevin MacDonald",
+    "details": null
+  },
+  "7de3df8199eafe71": {
+    "winner_name": "Navajo Stirling",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 298,
+    "time_format": "5 Rnd (5-5-5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "07ea5460ba2f04c6": {
+    "winner_name": "Kevin Vallejos",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "739aaa5e3a1e5ed1": {
+    "winner_name": "Dan Hooker",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "c74522e1edb21972": {
+    "winner_name": "Kyoji Horiguchi",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  },
+  "7ba7765e1a7cd03f": {
+    "winner_name": "Ikram Aliskerov",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Lukasz Bosacki",
+    "details": null
+  },
+  "2b56b3fec86892ef": {
+    "winner_name": "Santiago Luna",
+    "method": "S-DEC",
+    "method_raw": "Decision - Split",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "351ea63e6b4b119a": {
+    "winner_name": "Tallison Teixeira",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "70a8f7eec6ea77ab": {
+    "winner_name": "Amir Albazi",
+    "method": "SUB",
+    "method_raw": "Submission",
+    "round_ended": 3,
+    "time_ended_seconds": 274,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "16abc15d8c49da5c": {
+    "winner_name": "Tahir Abdullayev",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Marc Goddard",
+    "details": null
+  },
+  "0488c8d91361ad0f": {
+    "winner_name": "Dom Mar Fan",
+    "method": "U-DEC",
+    "method_raw": "Decision - Unanimous",
+    "round_ended": 3,
+    "time_ended_seconds": 300,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Jason Herzog",
+    "details": null
+  },
+  "c3fa8091bc2428d7": {
+    "winner_name": "Diyar Nurgozhay",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 2,
+    "time_ended_seconds": 24,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Mike Beltran",
+    "details": null
+  },
+  "3ea07d2afb794f82": {
+    "winner_name": "John Mitchell",
+    "method": "KO/TKO",
+    "method_raw": "KO/TKO",
+    "round_ended": 1,
+    "time_ended_seconds": 230,
+    "time_format": "3 Rnd (5-5-5)",
+    "referee": "Kerry Hatley",
+    "details": null
+  }
+}

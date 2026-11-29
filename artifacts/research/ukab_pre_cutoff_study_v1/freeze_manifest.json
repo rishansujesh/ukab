@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-11-29T16:33:46.234308+00:00",
+  "cutoff": "2026-04-25",
+  "candidate": {
+    "name": "xgb_career_elo",
+    "kind": "xgb",
+    "groups": [
+      "base",
+      "exp",
+      "ctx",
+      "rating"
+    ],
+    "window_years": 0,
+    "recency_half_life": 0,
+    "cal_days": 182,
+    "depth": 3,
+    "trees": 300,
+    "members": 1
+  },
+  "calibration": "sigmoid",
+  "fit_count": 5267,
+  "calibration_count": 201,
+  "train_min": "2013-01-19",
+  "train_max": "2025-10-25",
+  "cal_min": "2025-11-01",
+  "cal_max": "2026-04-25",
+  "file_checksums": {
+    "protocol.txt": "960847ec482f730d4d582e732184ad6836d19164310840816879980db21ed3fe",
+    "features.py": "08c5ad600e31503264049b6a99a3e3d0e900a75d5bd87ad5752c0ff95b5c9c87",
+    "prepare.py": "58f14298c2e2a33758e5de83912b1de3f50145e5f70cce4c7848ad3a3ccd877d",
+    "study.py": "b68f91c2c963247e056a55e04a33c7aac7890878ed56547a3624c76d3a48b84f",
+    "strict_reference.py": "01beb13181bd6793d8d1e0d212829f977dfdea7449aefaec9e73abe4f94070cd",
+    "score_external.py": "34fdae9c6694fcce4a3e34e72e5eb07ecc17e7b4522d0a5666dcf03b68272042",
+    "history_pre_cutoff.pkl": "998f85edcbe6140f85ee4f543effaeb7193a5f8d1823a71072a9f0c06ed1444f",
+    "historical_features.pkl": "32fb299659326b17e0d64a2383d50d4d7cbb81a2d538b2fb2e66f02deb3ce2e1",
+    "frozen_challenger.joblib": "2d65e58054085a24e20e1ce42212b19d10c47c4aebd9fe905ba6872792bd9649",
+    "development_metrics.json": "4787fa311768f1bb3ce8d1a1cc02d5ae869686266c903249209cc4f9674c3adc"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "evaluation_policy": "strict April 25 fight and result history cap",
+  "date_min": "2026-05-02",
+  "date_max": "2026-11-21",
+  "events": 28,
+  "predictions_before_labels_sha256": "cba84cbe63c1fa3cf8d7116d6b5d8ba5d6c47f8a4fd93d18f038e84ce0d55f39",
+  "models": {
+    "challenger": {
+      "n": 304,
+      "correct": 182,
+      "accuracy": 0.5986842105263158,
+      "brier": 0.23588749766349792,
+      "log_loss": 0.6701911374716567,
+      "auc": 0.6555569993069992
+    },
+    "historical_elo": {
+      "n": 304,
+      "correct": 161,
+      "accuracy": 0.5296052631578947,
+      "brier": 0.24847764364689853,
+      "log_loss": 0.6901689106744481,
+      "auc": 0.5518451143451144
+    },
+    "coin_flip": {
+      "n": 304,
+      "correct": 148,
+      "accuracy": 0.4868421052631579,
+      "brier": 0.25,
+      "log_loss": 0.6931471805599453,
+      "auc": 0.5
+    },
+    "incumbent_ensemble_raw": {
+      "n": 304,
+      "correct": 169,
+      "accuracy": 0.555921052631579,
+      "brier": 0.24501989315409511,
+      "log_loss": 0.6835455304737197,
+      "auc": 0.5949627512127512
+    },
+    "incumbent_ensemble_calibrated": {
+      "n": 304,
+      "correct": 165,
+      "accuracy": 0.5427631578947368,
+      "brier": 0.25021784042657474,
+      "log_loss": 0.7702710630847325,
+      "auc": 0.5936850311850312
+    },
+    "incumbent_single_raw": {
+      "n": 304,
+      "correct": 168,
+      "accuracy": 0.5526315789473685,
+      "brier": 0.24298457193882061,
+      "log_loss": 0.678908682473748,
+      "auc": 0.6011997574497574
+    },
+    "incumbent_single_calibrated": {
+      "n": 304,
+      "correct": 170,
+      "accuracy": 0.5592105263157895,
+      "brier": 0.24747111594924923,
+      "log_loss": 0.762707658970232,
+      "auc": 0.5980162855162855
+    }
+  },
+  "confidence": {
+    "cutoffs": {
+      "0.55": {
+        "n": 245,
+        "coverage": 0.805921052631579,
+        "correct": 156,
+        "accuracy": 0.636734693877551,
+        "mean_confidence": 0.7000692486763
+      },
+      "0.6": {
+        "n": 203,
+        "coverage": 0.6677631578947368,
+        "correct": 132,
+        "accuracy": 0.6502463054187192,
+        "mean_confidence": 0.7257348299026489
+      },
+      "0.65": {
+        "n": 147,
+        "coverage": 0.48355263157894735,
+        "correct": 103,
+        "accuracy": 0.7006802721088435,
+        "mean_confidence": 0.764276921749115
+      },
+      "0.7": {
+        "n": 108,
+        "coverage": 0.35526315789473684,
+        "correct": 79,
+        "accuracy": 0.7314814814814815,
+        "mean_confidence": 0.7953829765319824
+      }
+    },
+    "bins": {
+      "0.50-0.55": {
+        "n": 59,
+        "coverage": 0.19407894736842105,
+        "correct": 26,
+        "accuracy": 0.4406779661016949,
+        "mean_confidence": 0.5171159505844116
+      },
+      "0.55-0.60": {
+        "n": 42,
+        "coverage": 0.13815789473684212,
+        "correct": 24,
+        "accuracy": 0.5714285714285714,
+        "mean_confidence": 0.5760185718536377
+      },
+      "0.60-0.70": {
+        "n": 95,
+        "coverage": 0.3125,
+        "correct": 53,
+        "accuracy": 0.5578947368421052,
+        "mean_confidence": 0.6465559005737305
+      },
+      "0.70-1.01": {
+        "n": 108,
+        "coverage": 0.35526315789473684,
+        "correct": 79,
+        "accuracy": 0.7314814814814815,
+        "mean_confidence": 0.7953829765319824
+      }
+    }
+  },
+  "paired_95_intervals_challenger_minus_reference": {
+    "incumbent_ensemble_raw": {
+      "brier": [
+        -0.019764216181710464,
+        0.002589071165568009
+      ],
+      "log_loss": [
+        -0.03958979500837179,
+        0.016969717566628663
+      ],
+      "accuracy": [
+        -0.006803956730491121,
+        0.08960845535457936
+      ]
+    },
+    "incumbent_ensemble_calibrated": {
+      "brier": [
+        -0.024707888479558914,
+        -0.003023039257873975
+      ],
+      "log_loss": [
+        -0.23301361048600097,
+        -0.008912798451939498
+      ],
+      "accuracy": [
+        0.009580951408738261,
+        0.09822614863706484
+      ]
+    },
+    "incumbent_single_raw": {
+      "brier": [
+        -0.018544867711471444,
+        0.004970814815823535
+      ],
+      "log_loss": [
+        -0.03599512978391592,
+        0.021286330753921417
+      ],
+      "accuracy": [
+        0.006493506493506494,
+        0.0859106529209622
+      ]
+    },
+    "incumbent_single_calibrated": {
+      "brier": [
+        -0.023626751320038306,
+        0.0007649957887787805
+      ],
+      "log_loss": [
+        -0.2270799447120319,
+        -0.0007364759477946497
+      ],
+      "accuracy": [
+        -0.0032691814764183183,
+        0.08320686900958463
+      ]
+    }
+  },
+  "coverage": {
+    "eligible": 304,
+    "scored": 304,
+    "source_completed": 353
+  }
+}

@@ -1,5 +1,8 @@
 # Phase 4D: ensemble research and frozen evaluation
 
+> Historical implementation record. The frozen backtest, follow-up experiments,
+> and current results are in [UKAB research results](RESEARCH_RESULTS.md).
+
 Implementation is complete in this working copy. Full-dataset training and
 walk-forward research have NOT been run: this session cannot connect to the
 local PostgreSQL server. No post-April-25 fights were ingested or evaluated.

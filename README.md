@@ -6,10 +6,15 @@ and Alembic, historical pre-fight snapshots, neutral matchup features, logistic
 and XGBoost baselines, probability calibration, ensemble disagreement, and
 chronological evaluation tooling.
 
-See [Phase 4D workflows](docs/PHASE4D.md) and the
-[model audit](docs/MODEL_AUDIT.md) for implementation status, limitations, and the
-frozen evaluation protocol for newer fights. Full-data ensemble results are pending.
-Market integration and trading remain outside the implemented scope.
+See the [research results and reproduction guide](docs/RESEARCH_RESULTS.md) for
+the frozen backtests, historical feedback experiments, market benchmark, and
+market blend study. The 75% Kalshi / 25% UKAB blend picked 189 of 277 winners
+versus 184 for Kalshi alone. It added one correct pick in the later 2026 slice,
+but the aggregate log-loss improvement did not repeat there. Market analysis is
+offline, and there is no demonstrated trading edge.
+
+The [Phase 4D workflow](docs/PHASE4D.md) and [original model audit](docs/MODEL_AUDIT.md)
+document the underlying implementation and historical limitations.
 
 ## Requirements
 

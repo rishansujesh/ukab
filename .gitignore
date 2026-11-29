@@ -32,3 +32,12 @@ dist/
 
 # Misc
 .idea/
+
+# Local backtest database backups, source caches, and inflated study snapshots
+/artifacts/backtests/*/database_before.dump
+/artifacts/backtests/*/completed_events.html
+/artifacts/backtests/*/development_v2.json
+/artifacts/research/*/historical_features.pkl
+/artifacts/research/*/history_pre_cutoff.pkl
+/artifacts/research/*/source/bfo/
+/artifacts/research/*/source/candles/
