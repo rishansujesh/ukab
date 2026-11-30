@@ -1,0 +1,6 @@
+{
+  "predictions_sha256": "1f32ffee3a00754842966df3870c4600fcc24fc91ea4e4d8b95a3b2b04e314d8",
+  "feature_snapshot_sha256": "85eb1c282571f84f092db268067a4a0090f9aff228b4dbcb342984cdada7e508",
+  "research_lock_sha256": "dbaa8de069dc4307e363e136076bb91749da306e3139a1e81908d8c61d9da0c6",
+  "frozen_models_sha256": "eed49011915acaca1a5ec9c608a3cbf49dad4ecf3a1ae25e5936c987c822f7c4"
+}

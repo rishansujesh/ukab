@@ -6,12 +6,30 @@ and Alembic, historical pre-fight snapshots, neutral matchup features, logistic
 and XGBoost baselines, probability calibration, ensemble disagreement, and
 chronological evaluation tooling.
 
-See the [research results and reproduction guide](docs/RESEARCH_RESULTS.md) for
-the frozen backtests, historical feedback experiments, market benchmark, and
-market blend study. The 75% Kalshi / 25% UKAB blend picked 189 of 277 winners
-versus 184 for Kalshi alone. It added one correct pick in the later 2026 slice,
-but the aggregate log-loss improvement did not repeat there. Market analysis is
-offline, and there is no demonstrated trading edge.
+## Backtest highlights
+
+The **75% Kalshi / 25% original UKAB probability blend** offered the best balance
+of winner picks and probability quality. On 269 newer fights with pre-card
+Kalshi quotes, it picked **190 winners (70.6%)**, two more than Kalshi alone,
+with nearly the same log loss. The **50/50 log-odds blend** had the highest
+winner-pick accuracy at **191/269 (71.0%)**, with slightly higher Brier and log loss.
+
+| Forecast on the same 269 fights | Correct | Brier ↓ | Log loss ↓ |
+| --- | ---: | ---: | ---: |
+| **75% Kalshi / 25% original UKAB** | **190** | 0.20837 | 0.60650 |
+| **50/50 Kalshi and tuned UKAB in log-odds** | **191** | 0.21207 | 0.61453 |
+| Kalshi alone | 188 | **0.20801** | **0.60624** |
+
+On a separate 277-fight historical sample, the original 75/25 blend picked
+**189 vs. 184** for Kalshi and lowered log loss from **0.60842 to 0.60585**
+in aggregate. Using UKAB's heuristic composites in that blend picked **190 vs.
+184** on those same older fights.
+
+The follow-up ran **564 XGBoost configurations** across fighter-only, odds-input,
+and market-correction models. The newer outcomes were reserved for scoring.
+These retrospective comparisons leave a repeatable market advantage open.
+See the [research and reproduction guide](docs/RESEARCH_RESULTS.md) and
+[full autoresearch results](artifacts/research/ukab_autoresearch_v1/README.md).
 
 The [Phase 4D workflow](docs/PHASE4D.md) and [original model audit](docs/MODEL_AUDIT.md)
 document the underlying implementation and historical limitations.

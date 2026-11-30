@@ -1,0 +1,18 @@
+{
+  "2023": {
+    "endpoint_rows": 1434,
+    "returned_year_counts": {
+      "2026": 1002,
+      "2025": 432
+    },
+    "rows_with_requested_year": 0
+  },
+  "2024": {
+    "endpoint_rows": 1434,
+    "returned_year_counts": {
+      "2026": 1002,
+      "2025": 432
+    },
+    "rows_with_requested_year": 0
+  }
+}
