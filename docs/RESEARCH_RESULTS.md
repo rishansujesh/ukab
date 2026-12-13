@@ -2,6 +2,10 @@
 
 ## What the market comparison showed
 
+On 269 newer fights with matched Kalshi quotes, the **75% Kalshi / 25% original UKAB** probability blend was the best balance of correct picks and probability scores among the blends. It picked **190/269** versus **188/269** for Kalshi alone, with log loss **0.60650** versus **0.60624**. The **50/50 log-odds blend** with tuned standalone UKAB picked **191/269**, the most on that sample, with Brier **0.21207** and log loss **0.61453** versus **0.20837** and **0.60650** for 75/25. The blends disagreed on 15 fights, with eight for 50/50 and seven for 75/25. See the [full newer comparison](../artifacts/research/ukab_autoresearch_v1/README.md#kalshi-on-a-shared-set-of-fights).
+
+### Separate historical archive
+
 A fixed **75% Kalshi / 25% UKAB** probability blend improved winner picks from **184/277 (66.4%) to 189/277 (68.2%)** on retrospective matched quotes. Log loss also improved in aggregate, from **0.6084 to 0.6058**. This is the clearest reason to investigate UKAB as a small adjustment to market odds. The paired interval for the log-loss improvement included zero.
 
 | Kalshi dates | Fights | Market picks right | 75/25 picks right | Market log loss | 75/25 log loss |
@@ -21,6 +25,16 @@ Four of the five added winners came in 2025. The blend added one correct pick in
 5. **Market benchmark.** Used the saved feedback forecasts, with matched ESPN event schedules and Kalshi pre-card bid/ask candles, plus a separate Best Fight Odds sportsbook closing-price proxy. On 277 matched Kalshi fights, UKAB alone picked 181 versus the market's 184, with log loss 0.6377 versus 0.6084. On 557 sportsbook matches, UKAB picked 370 versus 378, with log loss 0.6319 versus 0.5943. On the 69 Kalshi disagreements UKAB was right 33 times and the market 36 times. Estimated one-contract returns from buying every model pick were +1.3%, turning negative with one cent more per entry. The 10-point value filter returned +11.4%, with a wide −13.6% to +39.6% interval and worse results in 2026. These are simulations at archived asks and estimated fees. Actual fills and any edge remain unverified. See the [benchmark summary](../artifacts/research/ukab_market_benchmark_v1/benchmark_summary.txt) and [per-bout odds and predictions](../artifacts/research/ukab_market_benchmark_v1/fight_by_fight_market_comparison.csv).
 6. **Market blend experiments.** Compared 10%, 25%, and 50% probability and log-odds blends, confidence-dependent weights, fitted weights, market-only recalibration, residual models with a disagreement gate, and direct Elo and opponent-adjusted stat overlays. Selected using earlier 2025 dates and evaluated on January–April 25, 2026. The selected Kalshi hybrid gave 50% weight to UKAB in log-odds space and scored 0.5992 vs the raw market's 0.5879 (87 vs 88 correct), with −18.0% simulated return on 40 entries. The sportsbook disagreement model scored 0.5772 vs 0.5753 (94 vs 96 correct). A 10% log-odds blend happened to nearly match the market on the later Kalshi sample (0.5883, 89 correct). This was observed after evaluating alternatives and is an exploratory lead. See the [comparison of all variants](../artifacts/research/ukab_market_blend_study_v1/findings.txt) and [locked selection](../artifacts/research/ukab_market_blend_study_v1/selection_lock.json).
 
+## Original heuristic feature retest
+
+The original Phase 3 pipeline and frozen ensemble retained the three heuristic composites. The newer challenger omitted them when its separate feature builder was created. A controlled 2×2 study restored the three composite differences and five matchup interactions as separate groups. The unchanged challenger still led the historical rolling confirmation (378/571; log loss 0.63474). Composites alone picked five more winners under the strict newer-fight freeze (187/304 vs 182/304), but slightly worsened probability scores. No variant passed the historical gate for a Kalshi blend retest. See the [feature ablation report](../artifacts/research/ukab_composite_ablation_v1/README.md).
+
+The follow-up calibration and market study compared seven probability transforms and retested blends on the archived odds. Pulling the composite model's raw probabilities 10% toward 50% gave the best newer-fight Brier and log loss (0.23239 and 0.65727, 185/304 correct). The historical selection still favored the original sigmoid. The 75% Kalshi and 25% composites blend picked 190/277 winners, up from 184 for Kalshi alone and 189 for the previous blend. On the later 128 matched fights it picked 89 versus Kalshi's 88, and Kalshi alone had better Brier and log loss. See the [calibration and market blend report](../artifacts/research/ukab_composite_calibration_v1/README.md).
+
+## Autoresearch for tree tuning and odds inputs
+
+The follow-up evaluated 564 configurations with a shared chronological scorer. On the same 304 newer fights, the tuned standalone/composites average picked 189 winners versus 182 for the archived sigmoid and lowered Brier and log loss. The archived raw model still had lower probability losses. The tuned composites model alone picked 192 with worse probability scores. The pooled market-offset tree improved both probability scores and tied Kalshi on early 2026 picks. On the 269 odds-matched newer fights it picked one more winner, and Kalshi had better Brier and log loss. See the [autoresearch report and frozen evidence](../artifacts/research/ukab_autoresearch_v1/README.md).
+
 ## Next experiment
 
 Keep raw market odds as the control and shadow-score a fixed low-weight UKAB blend on future cards. Define the quote timestamp, probability weight, pass criteria, and cost assumptions before outcomes. Save timestamped forecasts for both before each card. Add settled fight results to fighter histories after the card, separately from model fitting. Compare paired log loss and Brier first, then winner picks and a cost-aware execution replay. Historical fighter profiles are not versioned, archived quotes can be thin, and aggregate results on the existing cohorts were already inspected. This archive does not establish live profitability or include a live market scoring or order execution system.
@@ -36,7 +50,7 @@ uv run pytest -q
 python3 scripts/verify_research_archive.py --inflate
 ```
 
-The verifier checks all recorded freeze and selection digests and basic evidence row counts. Inflation restores byte-exact local files from the gzip snapshots. The pickle/joblib files come from this local research run; only load trusted model and feature files.
+The verifier checks the earlier studies' recorded freeze and selection digests and basic evidence row counts. The [autoresearch audit](../artifacts/research/ukab_autoresearch_v1/README.md#reproduce-the-archived-audit) independently checks the newer round's sealed forecasts, quote timing, and metrics. Inflation restores byte-exact local files from the gzip snapshots. Load only trusted pickle and joblib files.
 
 To recalculate the published metrics from saved predictions, activate the root environment and include the repository root on the Python path:
 

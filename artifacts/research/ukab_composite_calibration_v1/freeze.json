@@ -1,0 +1,20 @@
+{
+  "cutoff": "2026-04-25",
+  "chosen": {
+    "log_loss": "sigmoid",
+    "brier": "sigmoid"
+  },
+  "final_calibration_bouts": 201,
+  "calibration_end": "2026-04-25",
+  "composite_ablation_lock": "56a48bf0d5aa30c71a95720f6abd37c336a5553996ba275e08ccf690b37d1625",
+  "files": {
+    "protocol.txt": "a14d0a16249250ecdc10be9ac23942375bc256680fc38cd1020baab0199ece38",
+    "calibrate.py": "4368f6c52d2db981c20f85f8849275fee3f587a5ec8abed1bb114692375810ad",
+    "mix.py": "b65e5b1ef449fd3b025b916a3f86a3b592a1a04ae10b4b4e8c999fb47b2098a7",
+    "calibrators.joblib": "2ddcaf525c332bb34a8fac2922ba0449db877ba52778905360062b060852a93d",
+    "historical_metrics.json": "ed35fa21f2aaa3c594074276d22b9d0c7238f757d69b55cd43264bbf6026985a",
+    "selection.csv": "dc878d345f049523384897645a1560279f002cb753044e467b075b62a916c933",
+    "confirm_strict.csv": "13a8655c6243bbcb3123301016520c8e633f62793cb8502bf1e89d9fbaaab551",
+    "confirm_rolling.csv": "68a59457b5920f7ec0f514ed27bd04bb79efc57951867e1480e2c368842dd072"
+  }
+}

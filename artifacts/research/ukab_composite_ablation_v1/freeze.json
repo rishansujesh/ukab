@@ -1,0 +1,29 @@
+{
+  "cutoff": "2026-04-25",
+  "inputs": {
+    "historical_features.pkl": "32fb299659326b17e0d64a2383d50d4d7cbb81a2d538b2fb2e66f02deb3ce2e1",
+    "history_pre_cutoff.pkl": "998f85edcbe6140f85ee4f543effaeb7193a5f8d1823a71072a9f0c06ed1444f",
+    "frozen_challenger.joblib": "2d65e58054085a24e20e1ce42212b19d10c47c4aebd9fe905ba6872792bd9649"
+  },
+  "files": {
+    "composites.joblib": "b86aec6a5b6cf39dda2ed4d2754e812905934a0ec433c3c55d617696d278d171",
+    "interactions.joblib": "8d1715863c82c8531c78befdfb437b7c638c400220af11a3ad817c39dc272f62",
+    "both.joblib": "93b4cec253f408cff31dad5ee0211d0b515518423076c4e637d13d819f4019d2",
+    "historical_metrics.json": "253dfdde3ac80b4639591d586966c4347d4fb51a0163fe83e4f4b64f3a901739",
+    "historical_predictions.csv": "9fc15a78b8869df2f9c04f7ee39d814fac18084cbb9d96e8e0b76615f15aab58",
+    "protocol.txt": "c9d935594843e55c1694ed66d8a86c0fd255a540b8bd469252ae4b8c8b4872c6",
+    "legacy_features.py": "374c37ffbc23ff02123eb5892dccc987118b0d7de9b7e624f2bc448da8e35dc6",
+    "ablation.py": "b62544ca1bcbfc0159a04a3946ccd4fac1a506dae53703c957e1bf91e9c3a024"
+  },
+  "market_gate": {
+    "candidate": "both",
+    "criteria": {
+      "historical_selection_log_loss_improves": true,
+      "rolling_confirmation_log_loss_improves_by_0.002": false,
+      "rolling_confirmation_brier_does_not_worsen": false
+    },
+    "passed": false,
+    "chosen_fighter_model": "challenger",
+    "rolling_log_loss_improvement": -0.0026422485867183543
+  }
+}
