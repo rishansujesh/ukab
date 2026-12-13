@@ -84,10 +84,49 @@ make db-upgrade
 uv run uvicorn ukab.app.main:app --reload --port 8000
 ```
 
+Open [the fight dashboard](http://127.0.0.1:8000/) to choose a UFCStats card,
+inspect a matchup, and compare the archived UKAB model with the 75% Kalshi /
+25% UKAB blend. **Get Kalshi odds** fetches the current matching two-sided
+winner quotes and saves the resulting forecast. UFCStats supplies the cards,
+fighter history, results, and training rows. The app caches verified pages and
+uses local Chrome to render UFCStats when the site requires JavaScript.
+
+**Update model** checks for completed UFCStats cards and scores saved forecasts
+against settled results. The refit keeps the archived model's XGBoost settings,
+builds each training row from strictly earlier cards, and fits probability
+calibration on forward-only predictions. The refreshed tree is then fitted on
+all eligible completed bouts. The previous model stays available while the job
+runs. The active dashboard model and forecast ledger are saved locally under
+`artifacts/live_dashboard/`.
+
+UFCStats lists card dates. Same-day snapshots can have an unverified start
+time, so only forecasts saved before the card date count in the aggregate
+forecast scores. The aggregate uses the first eligible forecast per matchup
+for each method. The matchup view shows the latest saved prediction, its
+confidence, and the actual outcome when available. The dashboard shows its
+latest verified fighter-history date.
+
 Health checks:
 
 - `GET http://127.0.0.1:8000/health`
 - `GET http://127.0.0.1:8000/db/health`
+
+## Install UKAB for macOS
+
+On macOS 13 or later, with the Xcode Command Line Tools and the project's Python
+environment available, run from the repository:
+
+```bash
+./scripts/install_macos_app.sh
+open "$HOME/Applications/UKAB.app"
+```
+
+The installer creates `UKAB.app` in your personal Applications folder. The app
+opens the dashboard in its own window and starts a local server on port `8765`
+as needed. It uses this checkout and its `.venv`, and loads the checkout's `.env`
+if present. Pass `--env-file /path/to/.env` to use an existing file elsewhere.
+Run the installer again if you move the repository or change the env-file path.
+Startup errors link to `~/Library/Logs/UKAB/backend.log`.
 
 ## UFCStats Ingestion Commands
 

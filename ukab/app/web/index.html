@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111114">
+  <title>UKAB · Fight forecasts</title>
+  <link rel="stylesheet" href="/dashboard-assets/dashboard.css">
+  <script src="/dashboard-assets/dashboard.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="top-inner">
+      <a class="brand" href="/" aria-label="UKAB home"><span class="mark">U</span><strong>UKAB</strong></a>
+      <span class="app-title">Fight forecasts</span>
+      <div class="top-actions">
+        <span id="history" class="history"></span>
+        <button id="update" class="update" type="button"><span aria-hidden="true">↻</span> Update model</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="event">
+      <div class="event-content">
+        <div class="event-status"><span id="event-state" class="tag">UFC</span><span id="event-meta"></span></div>
+        <h1 id="event-title">Fight card</h1>
+        <label class="schedule-label" for="event-select">Select a card</label>
+        <div class="select-frame"><select id="event-select" disabled><option>Loading UFCStats…</option></select></div>
+      </div>
+      <div class="cage" aria-hidden="true"><div></div><div></div><div></div></div>
+    </section>
+    <p id="feed-message" class="notice" hidden></p>
+    <p id="update-status" class="notice job" role="status" hidden></p>
+    <div class="desk">
+      <aside class="panel card-list" aria-labelledby="fight-label">
+        <div class="list-heading"><h2 id="fight-label">Fight card</h2><span id="fight-count"></span></div>
+        <div id="fights" class="fight-list"><p class="soft padded">Loading matchups…</p></div>
+      </aside>
+      <section id="matchup" class="panel matchup" aria-label="Matchup details" aria-busy="true">
+        <div id="details"><p class="soft padded">Choose a matchup to view the forecast.</p></div>
+      </section>
+    </div>
+    <section id="feedback" class="feedback" aria-labelledby="feedback-title"></section>
+    <footer><span>UFCStats fight data</span><span>Kalshi market quotes</span><span>UKAB forecasting model</span></footer>
+  </main>
+</body>
+</html>

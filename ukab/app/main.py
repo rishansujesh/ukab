@@ -2,10 +2,14 @@ from __future__ import annotations
 
 from fastapi import FastAPI
 from fastapi.responses import JSONResponse
+from fastapi.staticfiles import StaticFiles
 
 from ukab.app.core.db import db_select_one
+from ukab.app.dashboard.routes import WEB, router
 
 app = FastAPI()
+app.include_router(router)
+app.mount("/dashboard-assets", StaticFiles(directory=WEB), name="dashboard-assets")
 
 
 @app.get("/health")

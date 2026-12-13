@@ -3,6 +3,7 @@ from __future__ import annotations
 import re
 from datetime import date, datetime
 from typing import TypedDict
+from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
 from bs4.element import Tag
@@ -131,7 +132,7 @@ def parse_event_details(html: str) -> ParsedEventDetails:
             if row_tag is None:
                 continue
 
-            row_link = row_tag.get("data-link")
+            row_link = row_tag.get("data-link") or row_tag.get("data-href")
             if not isinstance(row_link, str):
                 continue
             if "/fight-details/" not in row_link:
@@ -151,10 +152,15 @@ def parse_event_details(html: str) -> ParsedEventDetails:
                 text = _clean_text(cells[weight_idx].get_text(" ", strip=True))
                 weight_class = text or None
 
-            is_title_fight = bool(weight_class and "title" in weight_class.lower())
+            title_badge = (
+                cells[weight_idx].select_one("img[alt*='Title' i]")
+                if 0 <= weight_idx < len(cells)
+                else None
+            )
+            is_title_fight = bool(title_badge or (weight_class and "title" in weight_class.lower()))
             fights.append(
                 {
-                    "fight_url": row_link,
+                    "fight_url": urljoin("http://ufcstats.com/", row_link),
                     "fight_ufcstats_id": fight_ufcstats_id,
                     "fighter_a_name": fighter_a_name,
                     "fighter_b_name": fighter_b_name,

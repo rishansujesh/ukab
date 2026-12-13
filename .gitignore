@@ -41,3 +41,4 @@ dist/
 /artifacts/research/*/history_pre_cutoff.pkl
 /artifacts/research/*/source/bfo/
 /artifacts/research/*/source/candles/
+/artifacts/live_dashboard/
